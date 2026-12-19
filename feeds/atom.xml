@@ -1,0 +1,1735 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+    <id>https://jser.info/watch-list-rss/</id>
+    <title>JSer.info Watch List</title>
+    <updated>2026-12-19T17:28:18.183Z</updated>
+    <generator>jser/watch-list-rss</generator>
+    <link rel="alternate" href="https://jser.info/watch-list-rss/"/>
+    <link rel="self" href="https://jser.info/watch-list-rss/feeds/atom.xml"/>
+    <subtitle>JSer.infoの情報源となるサイトをまとめたRSSフィード</subtitle>
+    <logo>https://jser.info/watch-list-rss/images/icon.png</logo>
+    <icon>https://jser.info/watch-list-rss/images/favicon.ico</icon>
+    <rights>jser/watch-list-rss</rights>
+    <entry>
+        <title type="html"><![CDATA[Bun 1.5 | bun.com]]></title>
+        <id>https://bun.com/blog/bun-v1.5</id>
+        <link href="https://bun.com/blog/bun-v1.5"/>
+        <updated>2026-12-18T21:50:00.000Z</updated>
+        <summary type="html"><![CDATA[Bun 1.5 compiles TypeScript and JavaScript to machine code, ahead of time. It also has a built-in type checker, linter and formatter, and runs Vitest tests.]]></summary>
+        <content type="html"><![CDATA[Bun 1.5 compiles TypeScript and JavaScript to machine code, ahead of time. It also has a built-in type checker, linter and formatter, and runs Vitest tests.]]></content>
+        <published>2026-12-18T21:50:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Holiday bundle: $10 for Pro and Token Pass | Vercel News]]></title>
+        <id>https://vercel.com/changelog/holiday-bundle-10-for-pro-and-token-pass</id>
+        <link href="https://vercel.com/changelog/holiday-bundle-10-for-pro-and-token-pass"/>
+        <updated>2026-12-18T21:35:00.000Z</updated>
+        <summary type="html"><![CDATA[Eligible teams can get their first month of and for $10Vercel ProToken Pass.The offer includes: After the first month, the offer renews automatically at $25/month unless canceled. Additional usage, se]]></summary>
+        <content type="html"><![CDATA[Eligible teams can get their first month of and for $10Vercel ProToken Pass.The offer includes: After the first month, the offer renews automatically at $25/month unless canceled. Additional usage, seats, and add-ons bill separately. Token credits only apply to eligible Token Pass models on AI Gateway. The offer runs from 1:30pm PST on December 18, 2026 through 11:59pm PST on January 3, 2027. Teams new to both Token Pass and Pro are eligible. . See the for details.Check your team's eligibility a]]></content>
+        <published>2026-12-18T21:35:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Search open data portals and import data into Datasette (Datasette Advent Day 18) | Simon Willison's Weblog]]></title>
+        <id>https://simonwillison.net/2026/Dec/18/search-open-data-portals/</id>
+        <link href="https://simonwillison.net/2026/Dec/18/search-open-data-portals/"/>
+        <updated>2026-12-18T21:31:00.000Z</updated>
+        <summary type="html"><![CDATA[ &amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;&amp;lt;a href="https://datasette.io/videos/day-18-search-open-data-portals"&amp;gt;Search open data portals and import data into Datasette (Datasette Advent Day 18)&amp;lt;/a&amp;gt;&amp;lt;/strong&amp;gt;&amp;lt;/p&amp;gt;Two new plugins for ]]></summary>
+        <content type="html"><![CDATA[ &amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;&amp;lt;a href="https://datasette.io/videos/day-18-search-open-data-portals"&amp;gt;Search open data portals and import data into Datasette (Datasette Advent Day 18)&amp;lt;/a&amp;gt;&amp;lt;/strong&amp;gt;&amp;lt;/p&amp;gt;Two new plugins for Datasette Advent today:&amp;lt;/p&amp;gt;&amp;lt;ul&amp;gt;&amp;lt;li&amp;gt;&amp;lt;a href="https://github.com/datasette/datasette-import-from-url"&amp;gt;datasette-import-from-url&amp;lt;/a&amp;gt; provides a UI for pasting in a URL to CSV, TSV, and JSON data to import into a table&amp;lt;/li&amp;gt;&amp;lt;li&amp;gt;&amp;lt;a href="https://github.com/datasette/datasette-open-data-search"&amp;gt;datasette-o]]></content>
+        <published>2026-12-18T21:31:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Token Pass now starts at $5 for up to $100 in tokens | Vercel News]]></title>
+        <id>https://vercel.com/changelog/token-pass-now-starts-at-5-for-up-to-100-in-tokens</id>
+        <link href="https://vercel.com/changelog/token-pass-now-starts-at-5-for-up-to-100-in-tokens"/>
+        <updated>2026-12-18T21:30:00.000Z</updated>
+        <summary type="html"><![CDATA[is a monthly, per-team subscription for through . It now comes in two tiers, available on Hobby and Pro:Vercel Token Passfeatured open-weight modelsAI GatewayToken Pass works in any coding agent or ap]]></summary>
+        <content type="html"><![CDATA[is a monthly, per-team subscription for through . It now comes in two tiers, available on Hobby and Pro:Vercel Token Passfeatured open-weight modelsAI GatewayToken Pass works in any coding agent or app connected to AI Gateway, including , , , , and apps built with the . Every request served through Token Pass has .fxPiClineCommand CodeAI SDKZero Data RetentionThese tiers replace the previous Token Pass plan, which is no longer available to new customers. Existing subscribers keep their current p]]></content>
+        <published>2026-12-18T21:30:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[datasette-import-from-url 0.1a1 | Simon Willison's Weblog]]></title>
+        <id>https://simonwillison.net/2026/Dec/18/datasette-import-from-url/</id>
+        <link href="https://simonwillison.net/2026/Dec/18/datasette-import-from-url/"/>
+        <updated>2026-12-18T19:58:31.000Z</updated>
+        <summary type="html"><![CDATA[ &amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Release:&amp;lt;/strong&amp;gt; &amp;lt;a href="https://github.com/datasette/datasette-import-from-url/releases/tag/0.1a1"&amp;gt;datasette-import-from-url 0.1a1&amp;lt;/a&amp;gt;&amp;lt;/p&amp;gt; &amp;lt;p&amp;gt;The other of the two new plugins demonstrat]]></summary>
+        <content type="html"><![CDATA[ &amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Release:&amp;lt;/strong&amp;gt; &amp;lt;a href="https://github.com/datasette/datasette-import-from-url/releases/tag/0.1a1"&amp;gt;datasette-import-from-url 0.1a1&amp;lt;/a&amp;gt;&amp;lt;/p&amp;gt; &amp;lt;p&amp;gt;The other of the two new plugins demonstrated in &amp;lt;a href="https://simonwillison.net/2026/Dec/18/search-open-data-portals/"&amp;gt;today's advent video&amp;lt;/a&amp;gt;.&amp;lt;/p&amp;gt; &amp;lt;p&amp;gt;Tags: &amp;lt;a href="https://simonwillison.net/tags/datasette"&amp;gt;datasette&amp;lt;/a&amp;gt;&amp;lt;/p&amp;gt; ]]></content>
+        <published>2026-12-18T19:58:31.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[datasette-open-data-search 0.1a0 | Simon Willison's Weblog]]></title>
+        <id>https://simonwillison.net/2026/Dec/18/datasette-open-data-search/</id>
+        <link href="https://simonwillison.net/2026/Dec/18/datasette-open-data-search/"/>
+        <updated>2026-12-18T19:54:46.000Z</updated>
+        <summary type="html"><![CDATA[ &amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Release:&amp;lt;/strong&amp;gt; &amp;lt;a href="https://github.com/datasette/datasette-open-data-search/releases/tag/0.1a0"&amp;gt;datasette-open-data-search 0.1a0&amp;lt;/a&amp;gt;&amp;lt;/p&amp;gt; &amp;lt;p&amp;gt;One of the two new plugins demonstrated i]]></summary>
+        <content type="html"><![CDATA[ &amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Release:&amp;lt;/strong&amp;gt; &amp;lt;a href="https://github.com/datasette/datasette-open-data-search/releases/tag/0.1a0"&amp;gt;datasette-open-data-search 0.1a0&amp;lt;/a&amp;gt;&amp;lt;/p&amp;gt; &amp;lt;p&amp;gt;One of the two new plugins demonstrated in &amp;lt;a href="https://simonwillison.net/2026/Dec/18/search-open-data-portals/"&amp;gt;today's advent video&amp;lt;/a&amp;gt;.&amp;lt;/p&amp;gt; &amp;lt;p&amp;gt;Tags: &amp;lt;a href="https://simonwillison.net/tags/datasette"&amp;gt;datasette&amp;lt;/a&amp;gt;&amp;lt;/p&amp;gt; ]]></content>
+        <published>2026-12-18T19:54:46.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Introducing  ❮img controls❯ for Spatial Photos and Panoramas | WebKit]]></title>
+        <id>https://webkit.org/?p=18691</id>
+        <link href="https://webkit.org/blog/18691/introducing-img-controls-for-spatial-photos-and-panoramas/"/>
+        <updated>2026-12-18T19:30:08.000Z</updated>
+        <summary type="html"><![CDATA[Displaying spatial photos and immersive panoramas on the web is a lot easier in visionOS 27.]]></summary>
+        <content type="html"><![CDATA[Displaying spatial photos and immersive panoramas on the web is a lot easier in visionOS 27.]]></content>
+        <category label="Spatial"/>
+        <published>2026-12-18T19:30:08.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Security by deception is back. Was it ever gone? | Aikido Security's Blog]]></title>
+        <id>https://www.aikido.dev/blog/deception-technology-history-honeypots</id>
+        <link href="https://www.aikido.dev/blog/deception-technology-history-honeypots"/>
+        <updated>2026-12-18T18:42:00.000Z</updated>
+        <summary type="html"><![CDATA[Cyber deception stalled because decoys were expensive and easy to spot. AI made deception technology cheap for defenders and a drain on attackers.Category: News]]></summary>
+        <content type="html"><![CDATA[Cyber deception stalled because decoys were expensive and easy to spot. AI made deception technology cheap for defenders and a drain on attackers.Category: News]]></content>
+        <published>2026-12-18T18:42:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ijson-pyodide 3.6.0.post1 | Simon Willison's Weblog]]></title>
+        <id>https://simonwillison.net/2026/Dec/18/ijson-pyodide/</id>
+        <link href="https://simonwillison.net/2026/Dec/18/ijson-pyodide/"/>
+        <updated>2026-12-18T17:30:39.000Z</updated>
+        <summary type="html"><![CDATA[ &amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Release:&amp;lt;/strong&amp;gt; &amp;lt;a href="https://github.com/simonw/ijson-pyodide/releases/tag/3.6.0.post1"&amp;gt;ijson-pyodide 3.6.0.post1&amp;lt;/a&amp;gt;&amp;lt;/p&amp;gt; &amp;lt;p&amp;gt;See alse &amp;lt;a href="https://simonwillison.net/2026/Dec/17/re]]></summary>
+        <content type="html"><![CDATA[ &amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Release:&amp;lt;/strong&amp;gt; &amp;lt;a href="https://github.com/simonw/ijson-pyodide/releases/tag/3.6.0.post1"&amp;gt;ijson-pyodide 3.6.0.post1&amp;lt;/a&amp;gt;&amp;lt;/p&amp;gt; &amp;lt;p&amp;gt;See alse &amp;lt;a href="https://simonwillison.net/2026/Dec/17/re2-pyodide/"&amp;gt;re2-pyodide&amp;lt;/a&amp;gt; the other day - the &amp;lt;a href="https://github.com/ICRAR/ijson"&amp;gt;ijson&amp;lt;/a&amp;gt; Python streaming JSON parser library doesn't yet have a WebAssembly/Pyodide wheel on PyPI, so I've published this one as a stop-gap until they have their own.&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;You can use it in &amp;lt;code&amp;gt;pyproject.to]]></content>
+        <published>2026-12-18T17:30:39.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Observing BGP during an RPKI outage | Cloudflare Blog]]></title>
+        <id>01MA505FZ1S49TWEDH20JJ4TQK</id>
+        <link href="https://blog.cloudflare.com/bgp-during-rpki-outage/"/>
+        <updated>2026-12-18T16:45:08.000Z</updated>
+        <summary type="html"><![CDATA[On November 18, 2026, the RIPE NCC published a renewed RPKI Trust Anchor certificate that caused an RPKI outage for some networks. Here we take a look at how this RPKI outage impacted BGP, and suggest]]></summary>
+        <content type="html"><![CDATA[On November 18, 2026, the RIPE NCC published a renewed RPKI Trust Anchor certificate that caused an RPKI outage for some networks. Here we take a look at how this RPKI outage impacted BGP, and suggest mitigations for the future.]]></content>
+        <author>
+            <name>Bryton Herdes</name>
+        </author>
+        <category label="BGP"/>
+        <category label="Routing Security"/>
+        <category label="RPKI"/>
+        <published>2026-12-18T16:45:08.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Beyond Tool Sprawl: Why Agents Should Write Their Own Tools | Blog posts | RSS Feed]]></title>
+        <id>https://www.apollographql.com/blog/beyond-tool-sprawl-why-agents-should-write-their-own-tools</id>
+        <link href="https://www.apollographql.com/blog/beyond-tool-sprawl-why-agents-should-write-their-own-tools"/>
+        <updated>2026-12-18T16:43:07.000Z</updated>
+        <author>
+            <name>Keith Halsall</name>
+        </author>
+        <published>2026-12-18T16:43:07.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Adding custom CodeQL queries to Code Scanning | The GitHub Blog]]></title>
+        <id>https://github.blog/adding-custom-codeql-queries-to-code-scanning</id>
+        <link href="https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/"/>
+        <updated>2026-12-18T16:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Learn how to configure options in the advanced setup and add custom CodeQL queries.The post Adding custom CodeQL queries to Code Scanning appeared first on The GitHub Blog.]]></summary>
+        <content type="html"><![CDATA[Learn how to configure options in the advanced setup and add custom CodeQL queries.The post Adding custom CodeQL queries to Code Scanning appeared first on The GitHub Blog.]]></content>
+        <author>
+            <name>Sylwia Budzynska</name>
+        </author>
+        <category label="Security"/>
+        <category label="GitHub Security Lab"/>
+        <category label="CodeQL"/>
+        <published>2026-12-18T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[datasette-unsafe-root-for-all 0.1a0 | Simon Willison's Weblog]]></title>
+        <id>https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/</id>
+        <link href="https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/"/>
+        <updated>2026-12-18T15:33:37.000Z</updated>
+        <summary type="html"><![CDATA[ &amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Release:&amp;lt;/strong&amp;gt; &amp;lt;a href="https://github.com/datasette/datasette-unsafe-root-for-all/releases/tag/0.1a0"&amp;gt;datasette-unsafe-root-for-all 0.1a0&amp;lt;/a&amp;gt;&amp;lt;/p&amp;gt; &amp;lt;p&amp;gt;A really simple Datasette plugin - ]]></summary>
+        <content type="html"><![CDATA[ &amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Release:&amp;lt;/strong&amp;gt; &amp;lt;a href="https://github.com/datasette/datasette-unsafe-root-for-all/releases/tag/0.1a0"&amp;gt;datasette-unsafe-root-for-all 0.1a0&amp;lt;/a&amp;gt;&amp;lt;/p&amp;gt; &amp;lt;p&amp;gt;A really simple Datasette plugin - here's the full implementation:&amp;lt;/p&amp;gt;&amp;lt;pre&amp;gt;&amp;lt;span class="pl-k"&amp;gt;from&amp;lt;/span&amp;gt; &amp;lt;span class="pl-s1"&amp;gt;datasette&amp;lt;/span&amp;gt; &amp;lt;span class="pl-k"&amp;gt;import&amp;lt;/span&amp;gt; &amp;lt;span class="pl-s1"&amp;gt;hookimpl&amp;lt;/span&amp;gt;&amp;lt;span class="pl-en"&amp;gt;@&amp;lt;span class="pl-en"&amp;gt;hookimpl&amp;lt;/span&amp;gt;&amp;lt;/span&amp;gt;&amp;lt;span class="pl-k"&amp;gt;def&amp;lt;/span&amp;gt; &amp;lt;span class="pl-en"&amp;gt;actor_from_]]></content>
+        <published>2026-12-18T15:33:37.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Versioning SQLite Schemas in Cloudflare Durable Objects | Master.dev Blog RSS Feed]]></title>
+        <id>https://blog.master.dev/?p=12493</id>
+        <link href="https://blog.master.dev/versioning-sqlite-schemas-in-cloudflare-durable-objects/"/>
+        <updated>2026-12-18T15:21:32.000Z</updated>
+        <summary type="html"><![CDATA[Durable Objects each get their own persistent SQLite database, but instances that were hibernating can wake up several schema updates behind. Here's how to use their strongly consistent key-value stor]]></summary>
+        <content type="html"><![CDATA[Durable Objects each get their own persistent SQLite database, but instances that were hibernating can wake up several schema updates behind. Here's how to use their strongly consistent key-value storage to track a schema version and apply missing migrations in a transactionally safe way.The post Versioning SQLite Schemas in Cloudflare Durable Objects appeared first on Master.dev Blog.]]></content>
+        <author>
+            <name>Adam Rackis</name>
+        </author>
+        <category label="Blog Post"/>
+        <category label="Cloudflare"/>
+        <category label="Database"/>
+        <category label="Durable Objects"/>
+        <category label="SQLite"/>
+        <published>2026-12-18T15:21:32.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Vlad Kachur Show: The Race to Secure AI-Powered Software Development | Socket]]></title>
+        <id>https://socket.dev/blog/vlad-kachur-securing-ai-development</id>
+        <link href="https://socket.dev/blog/vlad-kachur-securing-ai-development"/>
+        <updated>2026-12-18T14:54:26.900Z</updated>
+        <summary type="html"><![CDATA[Socket founder and CEO Feross Aboukhadijeh joins Vlad Kachur to discuss why attackers get a head start with AI, how coding agents are changing software supply chain security, and what it takes to keep]]></summary>
+        <content type="html"><![CDATA[Socket founder and CEO Feross Aboukhadijeh joins Vlad Kachur to discuss why attackers get a head start with AI, how coding agents are changing software supply chain security, and what it takes to keep a growing startup moving fast.]]></content>
+        <published>2026-12-18T14:54:26.900Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Viget’s Favorite Books of 2026 | Viget Insights]]></title>
+        <id>https://www.viget.com/articles/vigets-favorite-books-of-2026/</id>
+        <link href="https://www.viget.com/articles/vigets-favorite-books-of-2026/"/>
+        <updated>2026-12-18T14:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Books we read and enjoyed in 2026.]]></summary>
+        <content type="html"><![CDATA[Books we read and enjoyed in 2026.]]></content>
+        <author>
+            <name>Laura Sweltz</name>
+        </author>
+        <published>2026-12-18T14:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Quoting Hang Xu | Simon Willison's Weblog]]></title>
+        <id>https://simonwillison.net/2026/Dec/18/hang-xu/</id>
+        <link href="https://simonwillison.net/2026/Dec/18/hang-xu/"/>
+        <updated>2026-12-18T08:03:51.000Z</updated>
+        <summary type="html"><![CDATA[ &amp;lt;blockquote cite="https://www.linkedin.com/posts/haxuco_the-biggest-mindset-shift-ive-seen-with-share-7336093182977318913-TMV8/"&amp;gt;&amp;lt;p&amp;gt;Unlike previous methods of building products from simple MVPs to bi]]></summary>
+        <content type="html"><![CDATA[ &amp;lt;blockquote cite="https://www.linkedin.com/posts/haxuco_the-biggest-mindset-shift-ive-seen-with-share-7336093182977318913-TMV8/"&amp;gt;&amp;lt;p&amp;gt;Unlike previous methods of building products from simple MVPs to big and complex products, Al design tools go broad and complex first, thus requiring the designer to actively scale it back down. [...]&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;&amp;lt;img alt="Meme comparing three software development approaches as rows of cartoon vehicles, each ending in the same plain pink four-door sedan. WATERFALL: a sin]]></content>
+        <published>2026-12-18T08:03:51.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[llm-openai-via-codex 0.1a1 | Simon Willison's Weblog]]></title>
+        <id>https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/</id>
+        <link href="https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/"/>
+        <updated>2026-12-18T07:10:13.000Z</updated>
+        <summary type="html"><![CDATA[ &amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Release:&amp;lt;/strong&amp;gt; &amp;lt;a href="https://github.com/simonw/llm-openai-via-codex/releases/tag/0.1a1"&amp;gt;llm-openai-via-codex 0.1a1&amp;lt;/a&amp;gt;&amp;lt;/p&amp;gt; &amp;lt;p&amp;gt;I fixed this plugin for compatibility with the latest LL]]></summary>
+        <content type="html"><![CDATA[ &amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Release:&amp;lt;/strong&amp;gt; &amp;lt;a href="https://github.com/simonw/llm-openai-via-codex/releases/tag/0.1a1"&amp;gt;llm-openai-via-codex 0.1a1&amp;lt;/a&amp;gt;&amp;lt;/p&amp;gt; &amp;lt;p&amp;gt;I fixed this plugin for compatibility with the latest LLM releases. It uses your existing OpenAI Codex/ChatGPT session to provide access to models that are then billed to your existing subscription.&amp;lt;/p&amp;gt; &amp;lt;p&amp;gt;Tags: &amp;lt;a href="https://simonwillison.net/tags/openai"&amp;gt;openai&amp;lt;/a&amp;gt;, &amp;lt;a href="https://simonwillison.net/tags/llm"&amp;gt;llm&amp;lt;/a&amp;gt;&amp;lt;/p&amp;gt; ]]></content>
+        <published>2026-12-18T07:10:13.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Redis CI Compromise: Secret-Dumping Workflows Pushed From Two Engineer Accounts | Step Security Blog]]></title>
+        <id>https://www.stepsecurity.io/blog/redis-ci-account-compromise-timeline</id>
+        <link href="https://www.stepsecurity.io/blog/redis-ci-account-compromise-timeline"/>
+        <updated>2026-12-18T06:40:01.000Z</updated>
+        <summary type="html"><![CDATA[27 workflows pushed to nine Redis repos on Dec 14, 26 of them secret-dumping. Two added a job in an unprotected environment that signs packages.redis.io.]]></summary>
+        <content type="html"><![CDATA[27 workflows pushed to nine Redis repos on Dec 14, 26 of them secret-dumping. Two added a job in an unprotected environment that signs packages.redis.io.]]></content>
+        <published>2026-12-18T06:40:01.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[常時稼働エージェントを内製したら公開初週で PR 数が 2 倍になった | Dinii Tech Blogのフィード]]></title>
+        <id>https://zenn.dev/dinii/articles/labor-is-done</id>
+        <link href="https://zenn.dev/dinii/articles/labor-is-done"/>
+        <updated>2026-12-18T05:09:52.000Z</updated>
+        <summary type="html"><![CDATA[この記事は ダイニー Advent Calendar 2026 の 14 日目の記事です。 こんにちは、ダイニーの ogino です。 ダイニーでは先日、Dino という社内用の常時稼働 AI エージェントをリリースしました。 職種を問わず社内の誰もが、個々のタスクだけでなく、計画や意思決定も含めてプロジェクトを丸ごと AI に任せられるようにするのが目標です。 Dino では、ユーザーの認知負荷]]></summary>
+        <content type="html"><![CDATA[この記事は ダイニー Advent Calendar 2026 の 14 日目の記事です。 こんにちは、ダイニーの ogino です。 ダイニーでは先日、Dino という社内用の常時稼働 AI エージェントをリリースしました。 職種を問わず社内の誰もが、個々のタスクだけでなく、計画や意思決定も含めてプロジェクトを丸ごと AI に任せられるようにするのが目標です。 Dino では、ユーザーの認知負荷を減らすために極力シンプルな UX を追求しました。AI 自身で判断・実行できることは、ユーザーに意識させないようにしています。 社員それぞれに専属のアシスタントがいます。裏で何体の AI が並...]]></content>
+        <author>
+            <name>ogino</name>
+        </author>
+        <published>2026-12-18T05:09:52.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Deterministic preemption in Rewind | Farid Zakaria’s Blog]]></title>
+        <id>https://fzakaria.com/2026/12/17/deterministic-preemption-in-rewind</id>
+        <link href="https://fzakaria.com/2026/12/17/deterministic-preemption-in-rewind"/>
+        <updated>2026-12-18T02:00:00.000Z</updated>
+        <summary type="html"><![CDATA[A deterministic VM is only as useful as the workloads it can reliably run correctly, to completion and crucially deterministically.]]></summary>
+        <content type="html"><![CDATA[A deterministic VM is only as useful as the workloads it can reliably run correctly, to completion and crucially deterministically.]]></content>
+        <published>2026-12-18T02:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Quoting Gilad Edelman | Simon Willison's Weblog]]></title>
+        <id>https://simonwillison.net/2026/Dec/18/gilad-edelman/</id>
+        <link href="https://simonwillison.net/2026/Dec/18/gilad-edelman/"/>
+        <updated>2026-12-18T00:27:27.000Z</updated>
+        <summary type="html"><![CDATA[ &amp;lt;blockquote cite="https://www.theatlantic.com/ideas/2026/12/pangram-ai-literature-denial/689790/"&amp;gt;&amp;lt;p&amp;gt;The victims here are the writers who don’t cheat, the ones who choose their own words the old-fash]]></summary>
+        <content type="html"><![CDATA[ &amp;lt;blockquote cite="https://www.theatlantic.com/ideas/2026/12/pangram-ai-literature-denial/689790/"&amp;gt;&amp;lt;p&amp;gt;The victims here are the writers who don’t cheat, the ones who choose their own words the old-fashioned way—which is to say, at excruciating emotional cost—and set them down, one after the other, until finally, maybe, they’ve got something good enough to send out into the world … only to lose their shot at an audience, recognition, their big break, to someone who prompted ChatGPT for some hollow]]></content>
+        <published>2026-12-18T00:27:27.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Safari 27.3 | Master.dev Blog RSS Feed]]></title>
+        <id>https://blog.master.dev/?p=12527</id>
+        <link href="https://blog.master.dev/safari-27-3/"/>
+        <updated>2026-12-18T00:14:54.000Z</updated>
+        <summary type="html"><![CDATA[Looks like a banger release for Safari to close out the year. There is tons more than this, but these stood out to me: Users can force a site into Dark Mode even if it doesn’t have one. I’m for it. Po]]></summary>
+        <content type="html"><![CDATA[Looks like a banger release for Safari to close out the year. There is tons more than this, but these stood out to me: Users can force a site into Dark Mode even if it doesn’t have one. I’m for it. Power to the user. And if you don’t like how it looks, do a […]The post Safari 27.3 appeared first on Master.dev Blog.]]></content>
+        <author>
+            <name>Chris Coyier</name>
+        </author>
+        <category label="The Beat"/>
+        <category label="::marker"/>
+        <category label="Browsers"/>
+        <category label="Dark Theme"/>
+        <category label="random()"/>
+        <published>2026-12-18T00:14:54.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[tsrs 7.1: TypeScript in Rust | The Oxidation Compiler Blog]]></title>
+        <id>https://oxc.rs/blog/2026-12-18-tsrs-7-1</id>
+        <link href="https://oxc.rs/blog/2026-12-18-tsrs-7-1"/>
+        <updated>2026-12-18T00:00:00.000Z</updated>
+        <author>
+            <name>Cameron</name>
+        </author>
+        <published>2026-12-18T00:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The Index: Issue #211 | Piccalilli - Everything]]></title>
+        <id>https://piccalil.li/the-index/211/?ref=main-rss-feed</id>
+        <link href="https://piccalil.li/the-index/211/"/>
+        <updated>2026-12-18T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Howdy! Before we get into the links, I just wanted to take the opportunity to thank everyone to reading The Index this year. Your support and feedback are really appreciated.It's been a really difficu]]></summary>
+        <content type="html"><![CDATA[Howdy! Before we get into the links, I just wanted to take the opportunity to thank everyone to reading The Index this year. Your support and feedback are really appreciated.It's been a really difficult year for a lot of people and it's hard to feel positive as the year closes. The momentum has definitely shifted back in the right direction though and we at Piccalilli certainly feel like better things are coming, along with a lot of change.So, rest up, and get ready to make 2027 a much better ye]]></content>
+        <author>
+            <name>Andy Bell</name>
+        </author>
+        <published>2026-12-18T00:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[What is a honeypot? How AI honeypots trap AI attackers | Aikido Security's Blog]]></title>
+        <id>https://www.aikido.dev/blog/what-is-a-honeypot</id>
+        <link href="https://www.aikido.dev/blog/what-is-a-honeypot"/>
+        <updated>2026-12-18T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[What a honeypot is in cybersecurity, how it compares to honeytokens and canary tokens, and how AI honeypots waste AI attackers' time and tokens.Category: News]]></summary>
+        <content type="html"><![CDATA[What a honeypot is in cybersecurity, how it compares to honeytokens and canary tokens, and how AI honeypots waste AI attackers' time and tokens.Category: News]]></content>
+        <published>2026-12-18T00:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Run Android in Vercel Sandbox | Vercel News]]></title>
+        <id>https://vercel.com/changelog/run-android-in-vercel-sandbox</id>
+        <link href="https://vercel.com/changelog/run-android-in-vercel-sandbox"/>
+        <updated>2026-12-18T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[You can now run Android 16 in with a public image from Vercel Labs. Android runs natively on in , so you don’t need an emulator.Vercel Sandboxarm64 sandboxesiad1The image uses to stream the phone’s sc]]></summary>
+        <content type="html"><![CDATA[You can now run Android 16 in with a public image from Vercel Labs. Android runs natively on in , so you don’t need an emulator.Vercel Sandboxarm64 sandboxesiad1The image uses to stream the phone’s screen to your browser, where you can control it with your mouse and keyboard.screen-relayIt also includes (), so you or your agent can install apps, simulate taps and swipes, and take screenshots from the terminal.Android Debug BridgeadbEach example runs to boot Android and start screen-relay. When t]]></content>
+        <published>2026-12-18T00:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Seedance 2.6 now available on AI Gateway | Vercel News]]></title>
+        <id>https://vercel.com/changelog/seedance-2-6-now-available-on-ai-gateway</id>
+        <link href="https://vercel.com/changelog/seedance-2-6-now-available-on-ai-gateway"/>
+        <updated>2026-12-18T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[from ByteDance () is now available on AI Gateway. Building on Seedance 2.5's capabilities, it brings quality improvements across prompt following, fast-motion stability, visual consistency, video edit]]></summary>
+        <content type="html"><![CDATA[from ByteDance () is now available on AI Gateway. Building on Seedance 2.5's capabilities, it brings quality improvements across prompt following, fast-motion stability, visual consistency, video editing, and clip extension.Seedance 2.6bytedance/seedance-2.6Use as the model name:bytedance/seedance-2.6Pass reference images, videos, and audio with , and refer to them in the prompt by position:inputReferencesTry Seedance 2.6 in the .model playgroundAI Gateway provides a unified API for calling mode]]></content>
+        <published>2026-12-18T00:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Observability Plus no longer counts cache writes as CDN Requests | Vercel News]]></title>
+        <id>https://vercel.com/changelog/observability-plus-no-longer-counts-cache-writes-as-cdn-requests</id>
+        <link href="https://vercel.com/changelog/observability-plus-no-longer-counts-cache-writes-as-cdn-requests"/>
+        <updated>2026-12-18T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[To align with CDN billing, no longer counts ISR or Image Optimization cache writes as events:Observability PlusCDN RequestsFor Pro teams using Flat Rate CDN, these ISR Writes events remain included th]]></summary>
+        <content type="html"><![CDATA[To align with CDN billing, no longer counts ISR or Image Optimization cache writes as events:Observability PlusCDN RequestsFor Pro teams using Flat Rate CDN, these ISR Writes events remain included through January 19, 2027. Starting January 20, they will be billed separately through Observability Plus at $1.20 per million events. Any remaining monthly Pro credit applies.For teams not using Flat Rate CDN, ISR-event charges are unchanged.For most teams on Flat Rate CDN, the Observability Plus bill]]></content>
+        <published>2026-12-18T00:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Timelines and audit logs for Vercel Alerts | Vercel News]]></title>
+        <id>https://vercel.com/changelog/timelines-and-audit-logs-for-vercel-alerts</id>
+        <link href="https://vercel.com/changelog/timelines-and-audit-logs-for-vercel-alerts"/>
+        <updated>2026-12-18T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[You can now follow an issue from start to resolution in .Vercel AlertsEach alert has a timeline, so you can see when an issue started, how long it took us to detect it, and when we published the alert]]></summary>
+        <content type="html"><![CDATA[You can now follow an issue from start to resolution in .Vercel AlertsEach alert has a timeline, so you can see when an issue started, how long it took us to detect it, and when we published the alert. If Vercel Agent investigated the issue, you can also see when it finished.Expand or to see your monitor’s current notification destinations. On Enterprise, Audit Logs now record which destinations we targeted when we published the alert.Alert PublishedCritical Alert PublishedFor example, if you’ve]]></content>
+        <published>2026-12-18T00:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Gemini Helium now available on AI Gateway | Vercel News]]></title>
+        <id>https://vercel.com/changelog/gemini-helium-now-available-on-ai-gateway</id>
+        <link href="https://vercel.com/changelog/gemini-helium-now-available-on-ai-gateway"/>
+        <updated>2026-12-18T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[from Google () is now available on AI Gateway. It succeeds Gemini Hydrogen as a faster, more token-efficient option at the same token price for coding agents, parallel subagent tasks, and high-volume ]]></summary>
+        <content type="html"><![CDATA[from Google () is now available on AI Gateway. It succeeds Gemini Hydrogen as a faster, more token-efficient option at the same token price for coding agents, parallel subagent tasks, and high-volume automation.Gemini Heliumgoogle/gemini-heliumUse as the model name:google/gemini-heliumTo use it in Claude Code, Codex, Cursor, and more, install the latest Vercel CLI and run setup:Then select in the agent. See the for details.google/gemini-heliumcoding agents guideTry Gemini Helium in the .model pl]]></content>
+        <published>2026-12-18T00:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[raven-1 now available on AI Gateway for free | Vercel News]]></title>
+        <id>https://vercel.com/changelog/raven-1-now-available-on-ai-gateway-for-free</id>
+        <link href="https://vercel.com/changelog/raven-1-now-available-on-ai-gateway-for-free"/>
+        <updated>2026-12-18T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[r is now available on AI Gateway, free through December 31, 2026. It is a trajectory model, a decision model built to evaluate entire agent trajectories: the full record of an agent run, including its]]></summary>
+        <content type="html"><![CDATA[r is now available on AI Gateway, free through December 31, 2026. It is a trajectory model, a decision model built to evaluate entire agent trajectories: the full record of an agent run, including its messages, tool calls, and tool results.aven-1 from LangChainWith a 5M-token context window, it takes long runs whole instead of making you truncate or summarize them, answers yes/no, multiple-choice, and score questions about them in one call, and returns probabilities rather than generated text.Ea]]></content>
+        <published>2026-12-18T00:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[イベント登壇：TOPPANホールディングス株式会社の社内セミナーに登壇 | Mitsue-Links [ミツエーリンクス]]]></title>
+        <id>https://www.mitsue.co.jp/news/events/20261218.html</id>
+        <link href="https://www.mitsue.co.jp/news/events/20261218.html"/>
+        <updated>2026-12-18T00:00:00.000Z</updated>
+        <published>2026-12-18T00:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ナレッジ：Mitsue-Links News Vol.296 発行 | Mitsue-Links [ミツエーリンクス]]]></title>
+        <id>https://www.mitsue.co.jp/knowledge/mailnews_backnumber.html</id>
+        <link href="https://www.mitsue.co.jp/knowledge/mailnews_backnumber.html"/>
+        <updated>2026-12-18T00:00:00.000Z</updated>
+        <published>2026-12-18T00:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[コラム：「Webサステナビリティ元年」にしたい2027年 / 木達 | Mitsue-Links [ミツエーリンクス]]]></title>
+        <id>https://www.mitsue.co.jp/knowledge/column/20261218.html</id>
+        <link href="https://www.mitsue.co.jp/knowledge/column/20261218.html"/>
+        <updated>2026-12-18T00:00:00.000Z</updated>
+        <published>2026-12-18T00:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Node.js Patches Critical Remote Code Execution Vulnerability in JSON.parse() | Socket]]></title>
+        <id>https://socket.dev/blog/nodejs-json-parse-rce</id>
+        <link href="https://socket.dev/blog/nodejs-json-parse-rce"/>
+        <updated>2026-12-17T23:34:57.669Z</updated>
+        <summary type="html"><![CDATA[The emergency release addresses a V8 memory corruption flaw discovered through AI-assisted research, with exposure extending to routine JSON request processing.]]></summary>
+        <content type="html"><![CDATA[The emergency release addresses a V8 memory corruption flaw discovered through AI-assisted research, with exposure extending to routine JSON request processing.]]></content>
+        <published>2026-12-17T23:34:57.669Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day | The GitHub Blog]]></title>
+        <id>https://github.blog/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day</id>
+        <link href="https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/"/>
+        <updated>2026-12-17T23:34:10.000Z</updated>
+        <summary type="html"><![CDATA[Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable.The post How GitHub ]]></summary>
+        <content type="html"><![CDATA[Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable.The post How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day appeared first on The GitHub Blog.]]></content>
+        <author>
+            <name>Cami Williams</name>
+        </author>
+        <category label="AI &amp;amp; ML"/>
+        <category label="GitHub Copilot"/>
+        <category label="AI"/>
+        <category label="AI models"/>
+        <category label="code review"/>
+        <category label="automation"/>
+        <published>2026-12-17T23:34:10.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[UK mountains in the Grand Canyon | Simon Willison's Weblog]]></title>
+        <id>https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/</id>
+        <link href="https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/"/>
+        <updated>2026-12-17T22:32:19.000Z</updated>
+        <summary type="html"><![CDATA[ &amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Tool:&amp;lt;/strong&amp;gt; &amp;lt;a href="https://tools.simonwillison.net/fits-in-grand-canyon"&amp;gt;UK mountains in the Grand Canyon&amp;lt;/a&amp;gt;&amp;lt;/p&amp;gt; &amp;lt;p&amp;gt;When I visited the Grand Canyon in Arizona a few years ago and loo]]></summary>
+        <content type="html"><![CDATA[ &amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Tool:&amp;lt;/strong&amp;gt; &amp;lt;a href="https://tools.simonwillison.net/fits-in-grand-canyon"&amp;gt;UK mountains in the Grand Canyon&amp;lt;/a&amp;gt;&amp;lt;/p&amp;gt; &amp;lt;p&amp;gt;When I visited the Grand Canyon in Arizona a few years ago and looked down into the South Rim one of my first thoughts was to ponder if the &amp;lt;a href="https://en.wikipedia.org/wiki/Brecon_Beacons"&amp;gt;Brecon Beacons&amp;lt;/a&amp;gt; in Wales - the largest mountain range near where I grew up in Gloucestershire - would fit into the hole.&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;Thanks to GPT-6.3 Astra and &amp;lt;a href="http]]></content>
+        <published>2026-12-17T22:32:19.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Release Notes for Safari Technology Preview 259 | WebKit]]></title>
+        <id>https://webkit.org/?p=18688</id>
+        <link href="https://webkit.org/blog/18688/release-notes-for-safari-technology-preview-259/"/>
+        <updated>2026-12-17T22:21:09.000Z</updated>
+        <summary type="html"><![CDATA[Safari Technology Preview Release 259 is now available for download for macOS Golden Gate and macOS Tahoe.]]></summary>
+        <content type="html"><![CDATA[Safari Technology Preview Release 259 is now available for download for macOS Golden Gate and macOS Tahoe.]]></content>
+        <category label="Safari Technology Preview"/>
+        <published>2026-12-17T22:21:09.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Vercel Cron Jobs will migrate to Schedules | Vercel News]]></title>
+        <id>https://vercel.com/changelog/vercel-cron-jobs-will-migrate-to-schedules</id>
+        <link href="https://vercel.com/changelog/vercel-cron-jobs-will-migrate-to-schedules"/>
+        <updated>2026-12-17T21:50:00.000Z</updated>
+        <summary type="html"><![CDATA[Vercel Cron Jobs are becoming .SchedulesWith Schedules, you can set a timezone for each job and test changes in Preview or a custom environment before deploying to production. Each job has its own run]]></summary>
+        <content type="html"><![CDATA[Vercel Cron Jobs are becoming .SchedulesWith Schedules, you can set a timezone for each job and test changes in Preview or a custom environment before deploying to production. Each job has its own run history in the dashboard, and you can pause it or run it on demand without redeploying. You can also via SDK, CLI, or API.create Schedules dynamicallyExisting jobs will migrate automatically after June 30, 2027, once Schedules is generally available. Scheduled runs will continue uninterrupted, with]]></content>
+        <published>2026-12-17T21:50:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17) | Simon Willison's Weblog]]></title>
+        <id>https://simonwillison.net/2026/Dec/17/datasette-paper/</id>
+        <link href="https://simonwillison.net/2026/Dec/17/datasette-paper/"/>
+        <updated>2026-12-17T21:14:21.000Z</updated>
+        <summary type="html"><![CDATA[ &amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;&amp;lt;a href="https://datasette.io/videos/day-17-datasette-paper"&amp;gt;Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)&amp;lt;/a&amp;gt;&amp;lt;/strong&amp;gt;&amp;lt;/p&amp;gt;Today's &amp;lt;a href]]></summary>
+        <content type="html"><![CDATA[ &amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;&amp;lt;a href="https://datasette.io/videos/day-17-datasette-paper"&amp;gt;Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)&amp;lt;/a&amp;gt;&amp;lt;/strong&amp;gt;&amp;lt;/p&amp;gt;Today's &amp;lt;a href="https://datasette.io/advent"&amp;gt;Datasette Advent&amp;lt;/a&amp;gt; video is the first by a guest presenter: frequent collaborator &amp;lt;a href="https://alexgarcia.xyz"&amp;gt;Alex Garcia&amp;lt;/a&amp;gt; demonstrates his collaborative document editing plugin for Datasette, &amp;lt;a href="https://github.com/datasette/datasette-paper"&amp;gt;Datasette P]]></content>
+        <published>2026-12-17T21:14:21.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Workflow SDK now supports unlimited events per run | Vercel News]]></title>
+        <id>https://vercel.com/changelog/workflow-sdk-now-supports-unlimited-events-per-run</id>
+        <link href="https://vercel.com/changelog/workflow-sdk-now-supports-unlimited-events-per-run"/>
+        <updated>2026-12-17T20:12:00.000Z</updated>
+        <summary type="html"><![CDATA[Workflow SDK runs can now opt into the , which snapshots and restores run state instead of replaying the full event log. With snapshotting enabled, resumes stay fast as the log grows, and the default ]]></summary>
+        <content type="html"><![CDATA[Workflow SDK runs can now opt into the , which snapshots and restores run state instead of replaying the full event log. With snapshotting enabled, resumes stay fast as the log grows, and the default on Vercel no longer applies.QuickJS runtime25,000-event limitThis fits runs that accumulate events without a natural end, like agents and chat sessions that process one message at a time, or workflows that poll in a loop.Durable execution engines have long limited how much history a single run can a]]></content>
+        <published>2026-12-17T20:12:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Critical Node.js JSON.parse() RCE (CVE-2026-143945) | Aikido Security's Blog]]></title>
+        <id>https://www.aikido.dev/blog/nodejs-json-parse-rce-cve-2026-143945</id>
+        <link href="https://www.aikido.dev/blog/nodejs-json-parse-rce-cve-2026-143945"/>
+        <updated>2026-12-17T20:10:00.000Z</updated>
+        <summary type="html"><![CDATA[CVE-2026-143945 is a critical Node.js JSON.parse() flaw that can crash apps or allow RCE. See affected Node.js 26 and 27 versions and how to fix it.Category: Vulnerabilities &amp;amp; Threats]]></summary>
+        <content type="html"><![CDATA[CVE-2026-143945 is a critical Node.js JSON.parse() flaw that can crash apps or allow RCE. See affected Node.js 26 and 27 versions and how to fix it.Category: Vulnerabilities &amp;amp; Threats]]></content>
+        <published>2026-12-17T20:10:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Node.js 27.0.0-alpha.0.4.0 (Alpha) | Node.js Blog]]></title>
+        <id>/blog/release/v27.0.0-alpha.0.4.0?1797528577550</id>
+        <link href="https://nodejs.org/en/blog/release/v27.0.0-alpha.0.4.0"/>
+        <updated>2026-12-17T17:29:37.000Z</updated>
+        <published>2026-12-17T17:29:37.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Audited ZDR is now live on AI Gateway | Vercel News]]></title>
+        <id>https://vercel.com/changelog/audited-zdr-is-now-live-on-ai-gateway</id>
+        <link href="https://vercel.com/changelog/audited-zdr-is-now-live-on-ai-gateway"/>
+        <updated>2026-12-17T17:00:00.000Z</updated>
+        <summary type="html"><![CDATA[is now live on . This new tier adds the option to route and fail over requests only to providers with published, independent audits.Audited ZDRAI Gatewayzero data retention (ZDR)Enable Audited ZDR for]]></summary>
+        <content type="html"><![CDATA[is now live on . This new tier adds the option to route and fail over requests only to providers with published, independent audits.Audited ZDRAI Gatewayzero data retention (ZDR)Enable Audited ZDR for your team in under with two modes:AI Gateway SettingsRestrictionsIndependent security firms test providers’ zero data retention claims against their code, infrastructure, and live traffic, then publish the results. Their reports cover the same :six requirementsEach report describes what the audit c]]></content>
+        <published>2026-12-17T17:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Introducing the Socket Shield Partner Program | Socket]]></title>
+        <id>https://socket.dev/blog/socket-shield-partner-program</id>
+        <link href="https://socket.dev/blog/socket-shield-partner-program"/>
+        <updated>2026-12-17T16:56:19.901Z</updated>
+        <summary type="html"><![CDATA[Our new channel program launches with 15 strategic partners, including GuidePoint Security, and three tiers of commercial and technical benefits.]]></summary>
+        <content type="html"><![CDATA[Our new channel program launches with 15 strategic partners, including GuidePoint Security, and three tiers of commercial and technical benefits.]]></content>
+        <published>2026-12-17T16:56:19.901Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Node.js 26.15.1 (LTS) | Node.js Blog]]></title>
+        <id>/blog/release/v26.15.1?1797520729512</id>
+        <link href="https://nodejs.org/en/blog/release/v26.15.1"/>
+        <updated>2026-12-17T15:18:49.000Z</updated>
+        <published>2026-12-17T15:18:49.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Meet the first Apollo Champion Award winners | Blog posts | RSS Feed]]></title>
+        <id>https://www.apollographql.com/blog/meet-the-first-apollo-champion-award-winners</id>
+        <link href="https://www.apollographql.com/blog/meet-the-first-apollo-champion-award-winners"/>
+        <updated>2026-12-17T14:55:01.000Z</updated>
+        <author>
+            <name>Dan Boerner</name>
+        </author>
+        <published>2026-12-17T14:55:01.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[PHP critical security release, 17 December (CVE-2026-151070, CVE-2026-151113, CVE-2026-150630) | Aikido Security's Blog]]></title>
+        <id>https://www.aikido.dev/blog/php-security-release-17-december-2026</id>
+        <link href="https://www.aikido.dev/blog/php-security-release-17-december-2026"/>
+        <updated>2026-12-17T14:00:00.000Z</updated>
+        <summary type="html"><![CDATA[PHP shipped critical fixes for all supported versions on 17 December 2026, including CVE-2026-151070. Check if you're affected and patch with Aikido Images.Category: Vulnerabilities &amp;amp; Threats]]></summary>
+        <content type="html"><![CDATA[PHP shipped critical fixes for all supported versions on 17 December 2026, including CVE-2026-151070. Check if you're affected and patch with Aikido Images.Category: Vulnerabilities &amp;amp; Threats]]></content>
+        <published>2026-12-17T14:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Threaded Animations in Safari 27.3 | WebKit]]></title>
+        <id>https://webkit.org/?p=18684</id>
+        <link href="https://webkit.org/blog/18684/threaded-animations-in-safari-27-3/"/>
+        <updated>2026-12-17T13:00:44.000Z</updated>
+        <summary type="html"><![CDATA[Safari 27.3 changes how WebKit runs CSS Animations, CSS Transitions and the Web Animations API.]]></summary>
+        <content type="html"><![CDATA[Safari 27.3 changes how WebKit runs CSS Animations, CSS Transitions and the Web Animations API.]]></content>
+        <category label="CSS"/>
+        <published>2026-12-17T13:00:44.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[vlt v1.10.1: bug fixes | vlt /vōlt/ | blog]]></title>
+        <id>https://vlt.io/blog/vlt-1-10-1</id>
+        <link href="https://vlt.io/blog/vlt-1-10-1"/>
+        <updated>2026-12-17T12:00:00.000Z</updated>
+        <summary type="html"><![CDATA[vlt v1.10.1 is a maintenance release with fixes for graph modifiers, frozen lockfile installs and the way package.json is saved and packed.]]></summary>
+        <content type="html"><![CDATA[vlt v1.10.1 is a maintenance release with fixes for graph modifiers, frozen lockfile installs and the way package.json is saved and packed.]]></content>
+        <author>
+            <name>ruy@vlt.sh (Ruy Adorno)</name>
+        </author>
+        <category label="Client"/>
+        <published>2026-12-17T12:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Wrapping up 2026 | Piccalilli - Everything]]></title>
+        <id>https://piccalil.li/blog/wrapping-up-2026/?ref=main-rss-feed</id>
+        <link href="https://piccalil.li/blog/wrapping-up-2026/"/>
+        <updated>2026-12-17T11:00:00.000Z</updated>
+        <summary type="html"><![CDATA[It's been a heck of a year, huh? It's likely one of the most transformative years in our industry's history and I think the vast majority of us can agree, that transformation has not been for the bett]]></summary>
+        <content type="html"><![CDATA[It's been a heck of a year, huh? It's likely one of the most transformative years in our industry's history and I think the vast majority of us can agree, that transformation has not been for the better overall. There's been an explosion of AI mandates on workers, "tokenmaxxing", a huge increase in lay-offs and a huge dip in standards. Choices have been made to either run towards AI or away from it and each of us has a responsibility to own that choice. I'm sure glad we stood by our principles, ]]></content>
+        <author>
+            <name>Andy Bell</name>
+        </author>
+        <published>2026-12-17T11:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The Accessibility Debt Of Vibe Coding | Articles on Smashing Magazine — For Web Designers And Developers]]></title>
+        <id>https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/</id>
+        <link href="https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/"/>
+        <updated>2026-12-17T08:00:00.000Z</updated>
+        <summary type="html"><![CDATA[As vibe coding speeds up development, accessibility debt can quickly pile up. Learn why AI tools reproduce inaccessible design patterns, what automated testing can and can’t detect, and how to build a]]></summary>
+        <content type="html"><![CDATA[As vibe coding speeds up development, accessibility debt can quickly pile up. Learn why AI tools reproduce inaccessible design patterns, what automated testing can and can’t detect, and how to build accessibility into every stage of your workflow.]]></content>
+        <author>
+            <name>hello@smashingmagazine.com (Eleanor Hecks)</name>
+        </author>
+        <published>2026-12-17T08:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[LINE iOSにおけるExplicitly Built ModulesとCompilation Cacheの活用（第1回） | LINEヤフー Tech Blog (LY Corporation Tech Blog]]></title>
+        <id>https://techblog.lycorp.co.jp/ja/20261217b</id>
+        <link href="https://techblog.lycorp.co.jp/ja/20261217b"/>
+        <updated>2026-12-17T04:30:00.000Z</updated>
+        <summary type="html"><![CDATA[こんにちは、モバイルエクスペリエンス開発ディビジョンのYuhan Chenです。私たちのチームでは、主にLINEアプリのビルドシステムの開発・運用と、開発環境の整備を担当しています。ビルド時間の短縮は...]]></summary>
+        <content type="html"><![CDATA[こんにちは、モバイルエクスペリエンス開発ディビジョンのYuhan Chenです。私たちのチームでは、主にLINEアプリのビルドシステムの開発・運用と、開発環境の整備を担当しています。ビルド時間の短縮は...]]></content>
+        <published>2026-12-17T04:30:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[2027年1月の技術系イベント予定 | LINEヤフー Tech Blog (LY Corporation Tech Blog]]></title>
+        <id>https://techblog.lycorp.co.jp/ja/20261217a</id>
+        <link href="https://techblog.lycorp.co.jp/ja/20261217a"/>
+        <updated>2026-12-17T02:00:00.000Z</updated>
+        <summary type="html"><![CDATA[LINEヤフー株式会社では、技術に関するイベントや勉強会の主催・協賛などを行っています。最新情報は各リンク先でご確認ください。タイミングによっては、申し込み開始前や既に満席となっていることがあります。...]]></summary>
+        <content type="html"><![CDATA[LINEヤフー株式会社では、技術に関するイベントや勉強会の主催・協賛などを行っています。最新情報は各リンク先でご確認ください。タイミングによっては、申し込み開始前や既に満席となっていることがあります。...]]></content>
+        <published>2026-12-17T02:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[datasette-enrichments-re2 0.2a0 | Simon Willison's Weblog]]></title>
+        <id>https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/</id>
+        <link href="https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/"/>
+        <updated>2026-12-17T01:02:01.000Z</updated>
+        <summary type="html"><![CDATA[ &amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Release:&amp;lt;/strong&amp;gt; &amp;lt;a href="https://github.com/datasette/datasette-enrichments-re2/releases/tag/0.2a0"&amp;gt;datasette-enrichments-re2 0.2a0&amp;lt;/a&amp;gt;&amp;lt;/p&amp;gt; &amp;lt;p&amp;gt;Enrichment plugin for running regular expre]]></summary>
+        <content type="html"><![CDATA[ &amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Release:&amp;lt;/strong&amp;gt; &amp;lt;a href="https://github.com/datasette/datasette-enrichments-re2/releases/tag/0.2a0"&amp;gt;datasette-enrichments-re2 0.2a0&amp;lt;/a&amp;gt;&amp;lt;/p&amp;gt; &amp;lt;p&amp;gt;Enrichment plugin for running regular expression transformations against data stored in SQLite, using Google's &amp;lt;a href=""&amp;gt;re2&amp;lt;/a&amp;gt; library.&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;This version adds hints for Datasette Agent (see &amp;lt;a href="https://simonwillison.net/2026/Dec/16/datasette-enrichments/"&amp;gt;recent video&amp;lt;/a&amp;gt;), a preview of the expected edits, and uses my new &amp;lt;a href="h]]></content>
+        <published>2026-12-17T01:02:01.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Why AI Agents Need Your APIs, and How to Connect Them | Blog posts | RSS Feed]]></title>
+        <id>https://www.apollographql.com/blog/why-ai-agents-need-your-apis</id>
+        <link href="https://www.apollographql.com/blog/why-ai-agents-need-your-apis"/>
+        <updated>2026-12-17T01:00:44.000Z</updated>
+        <author>
+            <name>Kaitlyn Barnard</name>
+        </author>
+        <published>2026-12-17T01:00:44.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[re2-pyodide v1.1.20261208 | Simon Willison's Weblog]]></title>
+        <id>https://simonwillison.net/2026/Dec/17/re2-pyodide/</id>
+        <link href="https://simonwillison.net/2026/Dec/17/re2-pyodide/"/>
+        <updated>2026-12-17T00:42:42.000Z</updated>
+        <summary type="html"><![CDATA[ &amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Release:&amp;lt;/strong&amp;gt; &amp;lt;a href="https://github.com/simonw/re2-pyodide/releases/tag/v1.1.20261208"&amp;gt;re2-pyodide v1.1.20261208&amp;lt;/a&amp;gt;&amp;lt;/p&amp;gt; &amp;lt;p&amp;gt;Google's &amp;lt;a href="https://github.com/google/re2"&amp;gt;re2&amp;lt;/a&amp;gt; l]]></summary>
+        <content type="html"><![CDATA[ &amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Release:&amp;lt;/strong&amp;gt; &amp;lt;a href="https://github.com/simonw/re2-pyodide/releases/tag/v1.1.20261208"&amp;gt;re2-pyodide v1.1.20261208&amp;lt;/a&amp;gt;&amp;lt;/p&amp;gt; &amp;lt;p&amp;gt;Google's &amp;lt;a href="https://github.com/google/re2"&amp;gt;re2&amp;lt;/a&amp;gt; library provides a fast and safe regular expression implementation, designed to handle regular expressions from untrusted sources (user-provided expressions, for example) without risk of catastrophic performance edge-cases.&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;It's published as &amp;lt;a href="https://pypi.org/project/google-re2/#files"&amp;gt;]]></content>
+        <published>2026-12-17T00:42:42.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ESLint now officially supports linting of Dockerfiles | ESLint Blog]]></title>
+        <id>https://eslint.org/blog/2026/12/eslint-docker-plugin-announcement/</id>
+        <link href="https://eslint.org/blog/2026/12/eslint-docker-plugin-announcement/"/>
+        <updated>2026-12-17T00:00:00.000Z</updated>
+        <published>2026-12-17T00:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Announcing Lynxtron | Lynx Blog]]></title>
+        <id>/blog/lynxtron</id>
+        <link href="https://lynxjs.org/blog/lynxtron"/>
+        <updated>2026-12-17T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Build lightweight desktop apps with Electron-style main-process APIs, Lynx, and native extensions.]]></summary>
+        <content type="html"><![CDATA[Build lightweight desktop apps with Electron-style main-process APIs, Lynx, and native extensions.]]></content>
+        <published>2026-12-17T00:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Node.js 26.15.1 fixes a critical vulnerability in JSON.parse | Node.js Blog]]></title>
+        <id>/blog/vulnerability/december-2026-json-parse-vulnerability?1797465600000</id>
+        <link href="https://nodejs.org/en/blog/vulnerability/december-2026-json-parse-vulnerability"/>
+        <updated>2026-12-17T00:00:00.000Z</updated>
+        <published>2026-12-17T00:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[pnpm 12.30.1 | pnpm Blog]]></title>
+        <id>https://pnpm.io/blog/releases/12.30.1</id>
+        <link href="https://pnpm.io/blog/releases/12.30.1"/>
+        <updated>2026-12-17T00:00:00.000Z</updated>
+        <author>
+            <name>Zoltan Kochan</name>
+        </author>
+        <published>2026-12-17T00:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Webpack 5.114 | webpack Blog]]></title>
+        <id>https://webpack.js.org/blog/2026-12-17-webpack-5-114/</id>
+        <link href="https://webpack.js.org/blog/2026-12-17-webpack-5-114/"/>
+        <updated>2026-12-17T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[A faster built-in JavaScript minifier, loaders on worker threads, smaller CSS, and native imports between chunks.]]></summary>
+        <content type="html"><![CDATA[A faster built-in JavaScript minifier, loaders on worker threads, smaller CSS, and native imports between chunks.]]></content>
+        <published>2026-12-17T00:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Muse Realtime Voice 1.0 now available on AI Gateway | Vercel News]]></title>
+        <id>https://vercel.com/changelog/muse-realtime-voice-1-0-now-available-on-ai-gateway</id>
+        <link href="https://vercel.com/changelog/muse-realtime-voice-1-0-now-available-on-ai-gateway"/>
+        <updated>2026-12-17T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[from Meta () is now available on AI Gateway. It is a speech-to-speech model for agentic voice conversations that listens, replies in a natural voice, and transcribes both sides.Muse Realtime Voice 1.0]]></summary>
+        <content type="html"><![CDATA[from Meta () is now available on AI Gateway. It is a speech-to-speech model for agentic voice conversations that listens, replies in a natural voice, and transcribes both sides.Muse Realtime Voice 1.0meta/muse-realtime-voice-1.0Mint a short-lived token on your server, so your AI Gateway API key never reaches the browser:Then start a voice session from the browser:The model replies when the user stops speaking, and transcripts of both sides appear in .realtime.messagesMuse Realtime Voice can hand]]></content>
+        <published>2026-12-17T00:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Mistral 5 Flash and Nano now available on AI Gateway | Vercel News]]></title>
+        <id>https://vercel.com/changelog/mistral-5-flash-and-nano-now-available-on-ai-gateway</id>
+        <link href="https://vercel.com/changelog/mistral-5-flash-and-nano-now-available-on-ai-gateway"/>
+        <updated>2026-12-17T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[and from Mistral are now available on AI Gateway in preview. Both are mixture-of-experts reasoning models with a 1M-token context window. Flash has 422B total and 24B active parameters, and Nano has 9]]></summary>
+        <content type="html"><![CDATA[and from Mistral are now available on AI Gateway in preview. Both are mixture-of-experts reasoning models with a 1M-token context window. Flash has 422B total and 24B active parameters, and Nano has 95B total and 7B active parameters.Mistral 5 FlashMistral 5 NanoBoth models always reason, with low, high, or max reasoning effort. They accept image and PDF input and support tool calling, structured outputs, and prompt caching.Use or as the model name:mistral/mistral-5-flashmistral/mistral-5-nanoTo]]></content>
+        <published>2026-12-17T00:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Polypane 32.1: Annotations, CSS mixins, Scrollshots and new accessibility testing features | Polypane Blog]]></title>
+        <id>https://polypane.app/blog/polypane-32-1-annotations-css-mixins-scrollshots-and-new-accessibility-testing-features/</id>
+        <link href="https://polypane.app/blog/polypane-32-1-annotations-css-mixins-scrollshots-and-new-accessibility-testing-features/"/>
+        <updated>2026-12-17T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Polypane 32.1 has improvements and new features across many of its core areas: page editing, accessibility, automation, screenshotting…]]></summary>
+        <content type="html"><![CDATA[Polypane 32.1 has improvements and new features across many of its core areas: page editing, accessibility, automation, screenshotting…]]></content>
+        <published>2026-12-17T00:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Datasette Enrichments (Datasette Advent Day 16) | Simon Willison's Weblog]]></title>
+        <id>https://simonwillison.net/2026/Dec/16/datasette-enrichments/</id>
+        <link href="https://simonwillison.net/2026/Dec/16/datasette-enrichments/"/>
+        <updated>2026-12-16T23:54:15.000Z</updated>
+        <summary type="html"><![CDATA[ &amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;&amp;lt;a href="https://www.youtube.com/watch?v=WpLscCvXOCg"&amp;gt;Datasette Enrichments (Datasette Advent Day 16)&amp;lt;/a&amp;gt;&amp;lt;/strong&amp;gt;&amp;lt;/p&amp;gt;Datasette Enrichments provides a way to apply row-by-row transformatio]]></summary>
+        <content type="html"><![CDATA[ &amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;&amp;lt;a href="https://www.youtube.com/watch?v=WpLscCvXOCg"&amp;gt;Datasette Enrichments (Datasette Advent Day 16)&amp;lt;/a&amp;gt;&amp;lt;/strong&amp;gt;&amp;lt;/p&amp;gt;Datasette Enrichments provides a way to apply row-by-row transformations to a table, for things like Geocoding or extracting data using regular expressions.&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;The latest release adds support for Datasette Agent, so your agent can now suggest and configure enrichments for you to run against your data.&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;&amp;lt;lite-youtube videoid="WpLscCvXOCg" js-api="js-api" title=]]></content>
+        <published>2026-12-16T23:54:15.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[React Routerのmiddlewareで返したエラーは途中で形を変える ― single-fetchの内側で起きていること | カミナシ エンジニアブログ]]></title>
+        <id>https://kaminashi-developer.hatenablog.jp/entry/2026/12/17/react-router-middleware-errors</id>
+        <link href="https://kaminashi-developer.hatenablog.jp/entry/2026/12/17/react-router-middleware-errors"/>
+        <updated>2026-12-16T23:00:00.000Z</updated>
+        <summary type="html"><![CDATA[こんにちは。カミナシで「カミナシ 設備保全」サービスの開発を行っている澤木です。今回はReact Routerのmiddleware、特に「サーバーのmiddlewareで返した401は、クライアントのどこに届くのか」という話を書いていこうと思います。 React Routerのmiddlewareはv8で標準の機能になり、ルートの手前に認証のような共通の処理を置きやすくなりました。私たちのアプリ]]></summary>
+        <content type="html"><![CDATA[こんにちは。カミナシで「カミナシ 設備保全」サービスの開発を行っている澤木です。今回はReact Routerのmiddleware、特に「サーバーのmiddlewareで返した401は、クライアントのどこに届くのか」という話を書いていこうと思います。 React Routerのmiddlewareはv8で標準の機能になり、ルートの手前に認証のような共通の処理を置きやすくなりました。私たちのアプリケーションでも、ログインが必要なルートをまとめたpathless layoutのmiddlewareで認証を確かめていて、セッションが切れていたら401を返し、クライアントでそれを拾ってセッションを張…]]></content>
+        <published>2026-12-16T23:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[datasette-enrichments 0.7a0 | Simon Willison's Weblog]]></title>
+        <id>https://simonwillison.net/2026/Dec/16/datasette-enrichments/</id>
+        <link href="https://simonwillison.net/2026/Dec/16/datasette-enrichments/"/>
+        <updated>2026-12-16T22:37:40.000Z</updated>
+        <summary type="html"><![CDATA[ &amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Release:&amp;lt;/strong&amp;gt; &amp;lt;a href="https://github.com/datasette/datasette-enrichments/releases/tag/0.7a0"&amp;gt;datasette-enrichments 0.7a0&amp;lt;/a&amp;gt;&amp;lt;/p&amp;gt; &amp;lt;p&amp;gt;Datasette Enrichments provides a platform for enric]]></summary>
+        <content type="html"><![CDATA[ &amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Release:&amp;lt;/strong&amp;gt; &amp;lt;a href="https://github.com/datasette/datasette-enrichments/releases/tag/0.7a0"&amp;gt;datasette-enrichments 0.7a0&amp;lt;/a&amp;gt;&amp;lt;/p&amp;gt; &amp;lt;p&amp;gt;Datasette Enrichments provides a platform for enriching tables in Datasette - by performing actions that work against every row in a table or filtered table, such as geocoding.&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;This new release of the base plugin upgrades enrichments for Datasette's new design, in particular by moving the enrichments interface into a modal dialog similar to ho]]></content>
+        <published>2026-12-16T22:37:40.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[xkcd 3338: Internet Friends | Simon Willison's Weblog]]></title>
+        <id>https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/</id>
+        <link href="https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/"/>
+        <updated>2026-12-16T22:17:40.000Z</updated>
+        <summary type="html"><![CDATA[ &amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;&amp;lt;a href="https://xkcd.com/3338/"&amp;gt;xkcd 3338: Internet Friends&amp;lt;/a&amp;gt;&amp;lt;/strong&amp;gt;&amp;lt;/p&amp;gt;Today's xkcd is beautiful, and worth spending some time with (it's a long one). &amp;lt;p&amp;gt;&amp;lt;small&amp;gt;&amp;lt;/small&amp;gt;Via &amp;lt;a href="]]></summary>
+        <content type="html"><![CDATA[ &amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;&amp;lt;a href="https://xkcd.com/3338/"&amp;gt;xkcd 3338: Internet Friends&amp;lt;/a&amp;gt;&amp;lt;/strong&amp;gt;&amp;lt;/p&amp;gt;Today's xkcd is beautiful, and worth spending some time with (it's a long one). &amp;lt;p&amp;gt;&amp;lt;small&amp;gt;&amp;lt;/small&amp;gt;Via &amp;lt;a href="https://lobste.rs/s/zxir67/internet_friends"&amp;gt;Lobste.rs&amp;lt;/a&amp;gt;&amp;lt;/small&amp;gt;&amp;lt;/p&amp;gt; &amp;lt;p&amp;gt;Tags: &amp;lt;a href="https://simonwillison.net/tags/internet-history"&amp;gt;internet-history&amp;lt;/a&amp;gt;, &amp;lt;a href="https://simonwillison.net/tags/xkcd"&amp;gt;xkcd&amp;lt;/a&amp;gt;, &amp;lt;a href="https://simonwillison.net/tags/ai"&amp;gt;ai&amp;lt;/a&amp;gt;, &amp;lt;a href="https://simonwillison.n]]></content>
+        <published>2026-12-16T22:17:40.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Overshooting 1.0 in linear() for Fun and Profit | Master.dev Blog RSS Feed]]></title>
+        <id>https://blog.master.dev/?p=12510</id>
+        <link href="https://blog.master.dev/overshooting-linear/"/>
+        <updated>2026-12-16T21:55:09.000Z</updated>
+        <summary type="html"><![CDATA[The numbers in a linear() easing function don't have to stay between 0 and 1. We can get all springy/wobbly with more, but we can also accomplish classy, simple movements in an efficient way.The post ]]></summary>
+        <content type="html"><![CDATA[The numbers in a linear() easing function don't have to stay between 0 and 1. We can get all springy/wobbly with more, but we can also accomplish classy, simple movements in an efficient way.The post Overshooting 1.0 in linear() for Fun and Profit appeared first on Master.dev Blog.]]></content>
+        <author>
+            <name>Chris Coyier</name>
+        </author>
+        <category label="Blog Post"/>
+        <category label="Animation"/>
+        <category label="CSS"/>
+        <category label="Easing"/>
+        <category label="Icons"/>
+        <category label="linear()"/>
+        <category label="transition"/>
+        <published>2026-12-16T21:55:09.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Agent Plugins 1.1 brings portable hooks to agents | Vercel News]]></title>
+        <id>https://vercel.com/changelog/agent-plugins-1-1-brings-portable-hooks-to-agents</id>
+        <link href="https://vercel.com/changelog/agent-plugins-1-1-brings-portable-hooks-to-agents"/>
+        <updated>2026-12-16T21:00:00.000Z</updated>
+        <summary type="html"><![CDATA[1.1 is now available, bringing portable hooks to agents. Plugin authors can package hooks alongside skills and MCP server configurations to run checks, supply context, and automate steps across compat]]></summary>
+        <content type="html"><![CDATA[1.1 is now available, bringing portable hooks to agents. Plugin authors can package hooks alongside skills and MCP server configurations to run checks, supply context, and automate steps across compatible clients.Agent PluginsVersion 1.1 launches with support in , , , , and .ChatGPT and CodexGitHub CopilotGoogle AntigravityGrok Build (formerly Cursor)KiroAgent Plugins defines a shared package format for plugins that work across compatible agent clients. A plugin can combine skills that explain h]]></content>
+        <published>2026-12-16T21:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Rhys Arkins Joins Socket as Head of Product, Autonomous Remediation | Socket]]></title>
+        <id>https://socket.dev/blog/rhys-arkins-joins-socket</id>
+        <link href="https://socket.dev/blog/rhys-arkins-joins-socket"/>
+        <updated>2026-12-16T18:18:14.970Z</updated>
+        <summary type="html"><![CDATA[The creator of Renovate shares his vision for autonomous remediation and how AI is transforming dependency management.]]></summary>
+        <content type="html"><![CDATA[The creator of Renovate shares his vision for autonomous remediation and how AI is transforming dependency management.]]></content>
+        <published>2026-12-16T18:18:14.970Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[How to use evals to make GitHub Copilot more effective | The GitHub Blog]]></title>
+        <id>https://github.blog/how-to-use-evals-to-make-github-copilot-more-effective</id>
+        <link href="https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/"/>
+        <updated>2026-12-16T17:31:44.000Z</updated>
+        <summary type="html"><![CDATA[This step-by-step guide will help you make and improve the skills you use every day.The post How to use evals to make GitHub Copilot more effective appeared first on The GitHub Blog.]]></summary>
+        <content type="html"><![CDATA[This step-by-step guide will help you make and improve the skills you use every day.The post How to use evals to make GitHub Copilot more effective appeared first on The GitHub Blog.]]></content>
+        <author>
+            <name>Ronnie Geraghty</name>
+        </author>
+        <category label="AI &amp;amp; ML"/>
+        <category label="GitHub Copilot"/>
+        <category label="VS Code"/>
+        <category label="AI agents"/>
+        <published>2026-12-16T17:31:44.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[California Brown Pelican | Simon Willison's Weblog]]></title>
+        <id>https://simonwillison.net/2026/Dec/16/sighting-420517649/</id>
+        <link href="https://simonwillison.net/2026/Dec/16/sighting-420517649/"/>
+        <updated>2026-12-16T16:35:00.000Z</updated>
+        <summary type="html"><![CDATA[ &amp;lt;p&amp;gt;&amp;lt;img src="https://static.inaturalist.org/photos/775173386/large.jpg" alt="California Brown Pelican"&amp;gt;&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;&amp;lt;img src="https://static.inaturalist.org/photos/775173409/large.jpg" alt="California Brow]]></summary>
+        <content type="html"><![CDATA[ &amp;lt;p&amp;gt;&amp;lt;img src="https://static.inaturalist.org/photos/775173386/large.jpg" alt="California Brown Pelican"&amp;gt;&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;&amp;lt;img src="https://static.inaturalist.org/photos/775173409/large.jpg" alt="California Brown Pelican"&amp;gt;&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;&amp;lt;img src="https://static.inaturalist.org/photos/775173444/large.jpg" alt="California Brown Pelican"&amp;gt;&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;&amp;lt;img src="https://static.inaturalist.org/photos/775173481/large.jpg" alt="California Brown Pelican"&amp;gt;&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;California Brown Pelican, in Pillar Point Harbor, CA, US&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;It's ]]></content>
+        <published>2026-12-16T16:35:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Remixable Scrollytelling With Animation Timelines | CSS-Tricks]]></title>
+        <id>https://css-tricks.com/?p=398716</id>
+        <link href="https://css-tricks.com/scrollytelling-css-animation-timelines/"/>
+        <updated>2026-12-16T15:12:41.000Z</updated>
+        <summary type="html"><![CDATA[A choose-your-own story that's as personal — or technical — as you want.Remixable Scrollytelling With Animation Timelines originally handwritten and published with love on CSS-Tricks. You should reall]]></summary>
+        <content type="html"><![CDATA[A choose-your-own story that's as personal — or technical — as you want.Remixable Scrollytelling With Animation Timelines originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></content>
+        <author>
+            <name>Lee Meyer</name>
+        </author>
+        <category label="Articles"/>
+        <category label="Scroll Driven Animation"/>
+        <category label="scroll-timeline"/>
+        <category label="Scroll-Triggered Animation"/>
+        <published>2026-12-16T15:12:41.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[まかすな危険？ Safariの適応型ダークモード | ICS MEDIA]]></title>
+        <id>https://ics.media/entry/261217/</id>
+        <link href="https://ics.media/entry/261217/"/>
+        <updated>2026-12-16T15:00:00.000Z</updated>
+        <summary type="html"><![CDATA[記事は ics.media へアクセスしてご覧ください。]]></summary>
+        <content type="html"><![CDATA[記事は ics.media へアクセスしてご覧ください。]]></content>
+        <published>2026-12-16T15:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[A year in milliseconds: 2026 Radar Year in Review | Cloudflare Blog]]></title>
+        <id>01M9XX5NJ8NNKGBV1F4T5F9V3H</id>
+        <link href="https://blog.cloudflare.com/radar-2026-year-in-review/"/>
+        <updated>2026-12-16T14:01:07.000Z</updated>
+        <summary type="html"><![CDATA[Bots became the majority of HTML requests, a World Cup final moved global traffic, Starlink reached remote corners of the map, and the Internet got more secure. Here's what Cloudflare Radar saw in 202]]></summary>
+        <content type="html"><![CDATA[Bots became the majority of HTML requests, a World Cup final moved global traffic, Starlink reached remote corners of the map, and the Internet got more secure. Here's what Cloudflare Radar saw in 2026.]]></content>
+        <author>
+            <name>Lai Yi Ohlsen</name>
+        </author>
+        <category label="AI"/>
+        <category label="Bots"/>
+        <category label="Internet Traffic"/>
+        <category label="Radar"/>
+        <category label="Security"/>
+        <category label="Trends"/>
+        <category label="Year in Review"/>
+        <published>2026-12-16T14:01:07.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers | Cloudflare Blog]]></title>
+        <id>01M9Y4A7T21ECY8XCR6D5JX4TQ</id>
+        <link href="https://blog.cloudflare.com/oidc-workers-bindings/"/>
+        <updated>2026-12-16T14:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Authenticate Workers to AWS, Google Cloud, Anthropic, and OpenAI with zero static keys, and without exposing OIDC JWTs or short-lived access tokens to your code, logs, or dependencies.]]></summary>
+        <content type="html"><![CDATA[Authenticate Workers to AWS, Google Cloud, Anthropic, and OpenAI with zero static keys, and without exposing OIDC JWTs or short-lived access tokens to your code, logs, or dependencies.]]></content>
+        <author>
+            <name>Eric Falcão</name>
+        </author>
+        <category label="Authentication"/>
+        <category label="Cloudflare Workers"/>
+        <category label="Developer Platform"/>
+        <category label="Identity"/>
+        <category label="Product News"/>
+        <category label="Security"/>
+        <published>2026-12-16T14:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[So much crawling goes to waste. We looked at how to make it smarter. | Cloudflare Blog]]></title>
+        <id>01M9XTXXDZWVABSFD09CHG3BWB</id>
+        <link href="https://blog.cloudflare.com/crawler-waste-freshness/"/>
+        <updated>2026-12-16T14:00:00.000Z</updated>
+        <summary type="html"><![CDATA[About one in three crawler requests fetches something the crawler already has. Here's what we measured, why it happens, and what would help crawlers come back only when something has changed.]]></summary>
+        <content type="html"><![CDATA[About one in three crawler requests fetches something the crawler already has. Here's what we measured, why it happens, and what would help crawlers come back only when something has changed.]]></content>
+        <author>
+            <name>Anant Jain</name>
+        </author>
+        <category label="AI"/>
+        <category label="AI Search"/>
+        <category label="Bots"/>
+        <category label="Crawlers"/>
+        <published>2026-12-16T14:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Why We Set fragmentMasking to false to Enable Data Masking | Nicolas Charpentier's Blog]]></title>
+        <id>https://charpeni.com/blog/why-we-set-fragmentmasking-to-false-to-enable-data-masking</id>
+        <link href="https://charpeni.com/blog/why-we-set-fragmentmasking-to-false-to-enable-data-masking"/>
+        <updated>2026-12-16T14:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Both Apollo Client and GraphQL Code Generator give you a useFragment function. Only one of them can update a breadcrumb when I rename a Story in Apollo's cache.]]></summary>
+        <content type="html"><![CDATA[Both Apollo Client and GraphQL Code Generator give you a useFragment function. Only one of them can update a breadcrumb when I rename a Story in Apollo's cache.]]></content>
+        <author>
+            <name>Nicolas Charpentier</name>
+        </author>
+        <category label="graphql"/>
+        <category label="apollo-client"/>
+        <category label="typescript"/>
+        <category label="react"/>
+        <published>2026-12-16T14:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Adopting Fragment Masking One Component at a Time | Nicolas Charpentier's Blog]]></title>
+        <id>https://charpeni.com/blog/adopting-fragment-masking-one-component-at-a-time</id>
+        <link href="https://charpeni.com/blog/adopting-fragment-masking-one-component-at-a-time"/>
+        <updated>2026-12-16T13:00:00.000Z</updated>
+        <summary type="html"><![CDATA[I first tried to enable fragment masking at Shortcut in 2023. A year later, I closed my draft PR. Here's what I did differently this time around.]]></summary>
+        <content type="html"><![CDATA[I first tried to enable fragment masking at Shortcut in 2023. A year later, I closed my draft PR. Here's what I did differently this time around.]]></content>
+        <author>
+            <name>Nicolas Charpentier</name>
+        </author>
+        <category label="graphql"/>
+        <category label="apollo-client"/>
+        <category label="typescript"/>
+        <published>2026-12-16T13:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Vercel Flags now shows SDK key usage | Vercel News]]></title>
+        <id>https://vercel.com/changelog/vercel-flags-now-shows-sdk-key-usage</id>
+        <link href="https://vercel.com/changelog/vercel-flags-now-shows-sdk-key-usage"/>
+        <updated>2026-12-16T12:33:00.000Z</updated>
+        <summary type="html"><![CDATA[now shows recent flag evaluations for each SDK key in the dashboard and Vercel CLI. Check a key’s usage before revoking it to avoid disrupting applications that still rely on it.Vercel FlagsWith Verce]]></summary>
+        <content type="html"><![CDATA[now shows recent flag evaluations for each SDK key in the dashboard and Vercel CLI. Check a key’s usage before revoking it to avoid disrupting applications that still rely on it.Vercel FlagsWith Vercel CLI or later, run this from a linked project directory, replacing with the full from :69.2.0&amp;lt;hash-key&amp;gt;hashKeyvercel flags sdk-keys list --jsontype: embedded-entry-inline id: ca37b00df2f8bb33a0d30840 also checks for evaluations in the last three days and warns if it finds usage.vercel flags sdk-key]]></content>
+        <published>2026-12-16T12:33:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ Build vs buy a rich text editor: how to decide when AI can write the code  | 
+				 CKEditor Ecosystem Blog 
+			]]></title>
+        <id>https://ckeditor.com/blog/build-vs-buy-rich-text-editor-when-ai-writes-code/</id>
+        <link href="https://ckeditor.com/blog/build-vs-buy-rich-text-editor-when-ai-writes-code/"/>
+        <updated>2026-12-16T12:25:59.000Z</updated>
+        <summary type="html"><![CDATA[AI coding tools can now produce a working rich text editor in a few evenings, so building your own looks cheaper than licensing one. For an internal notes field, it is. For a text editor your customer]]></summary>
+        <content type="html"><![CDATA[AI coding tools can now produce a working rich text editor in a few evenings, so building your own looks cheaper than licensing one. For an internal notes field, it is. For a text editor your customers write contracts, policies or client reports in, the first version is the cheap part.]]></content>
+        <published>2026-12-16T12:25:59.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Why I Want My GraphQL Client to Hide Data I Just Fetched | Nicolas Charpentier's Blog]]></title>
+        <id>https://charpeni.com/blog/why-i-want-my-graphql-client-to-hide-data-i-just-fetched</id>
+        <link href="https://charpeni.com/blog/why-i-want-my-graphql-client-to-hide-data-i-just-fetched"/>
+        <updated>2026-12-16T12:00:00.000Z</updated>
+        <summary type="html"><![CDATA[I like to think of GraphQL fragments as grocery lists for my React components. With fragment masking, if a field isn't on your list, you don't get to read it, even if we fetched it.]]></summary>
+        <content type="html"><![CDATA[I like to think of GraphQL fragments as grocery lists for my React components. With fragment masking, if a field isn't on your list, you don't get to read it, even if we fetched it.]]></content>
+        <author>
+            <name>Nicolas Charpentier</name>
+        </author>
+        <category label="graphql"/>
+        <category label="react"/>
+        <category label="typescript"/>
+        <published>2026-12-16T12:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AIと行政をつなぐ「MCP」。普段の言葉で、必要な手続にたどり着ける行政サービスへ | デジタル庁ニュース一覧]]></title>
+        <id>223bb62b-525b-471c-be17-ac424c01ca1c</id>
+        <link href="https://digital-agency-news.digital.go.jp/articles/2026-12-16-1"/>
+        <updated>2026-12-16T08:04:50.000Z</updated>
+        <author>
+            <name>デジタル庁</name>
+        </author>
+        <category label=""/>
+        <published>2026-12-16T08:04:50.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[【ガバメントクラウド】個人情報を守りながら生成AIを活用　税の問い合わせや保護者向けの文書づくりを支援【奈良市】 | デジタル庁ニュース一覧]]></title>
+        <id>965f3f57-16e4-4fdb-8edc-2395f661d903</id>
+        <link href="https://digital-agency-news.digital.go.jp/articles/2026-12-16-2"/>
+        <updated>2026-12-16T08:03:18.000Z</updated>
+        <author>
+            <name>デジタル庁</name>
+        </author>
+        <category label=""/>
+        <published>2026-12-16T08:03:18.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Chrome Web Store updates: API v2 expansion, dark mode, Editors' choice, and more | developer.chrome.com: Blog]]></title>
+        <id>https://developer.chrome.com/blog/cws-updates-dec-2026?hl=en</id>
+        <link href="https://developer.chrome.com/blog/cws-updates-dec-2026"/>
+        <updated>2026-12-16T08:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Explore the latest Chrome Web Store updates, including API v2 expansion, Editors' choice, dark mode, privacy changes, and expanded country support.]]></summary>
+        <content type="html"><![CDATA[Explore the latest Chrome Web Store updates, including API v2 expansion, Editors' choice, dark mode, privacy changes, and expanded country support.]]></content>
+        <published>2026-12-16T08:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Mark Mildenberger joins Vercel as Chief Legal Officer | Vercel News]]></title>
+        <id>https://vercel.com/blog/mark-mildenberger-joins-vercel-as-chief-legal-officer</id>
+        <link href="https://vercel.com/blog/mark-mildenberger-joins-vercel-as-chief-legal-officer"/>
+        <updated>2026-12-16T08:00:00.000Z</updated>
+        <summary type="html"><![CDATA[When our customers run agents on Vercel, they're trusting us with software that can write code, call models, and act on their behalf.Legal plays a central role in earning that trust, and today we're w]]></summary>
+        <content type="html"><![CDATA[When our customers run agents on Vercel, they're trusting us with software that can write code, call models, and act on their behalf.Legal plays a central role in earning that trust, and today we're welcoming to lead the team as our Chief Legal Officer.Mark MildenbergerMark joins us after more than 14 years at AWS, where he saw quarterly revenue grow from under $1 billion to $46 billion.He built the commercial legal team from a handful of lawyers into a global organization supporting sales and m]]></content>
+        <published>2026-12-16T08:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[HarnessAgent v2 adds durable execution | Vercel News]]></title>
+        <id>https://vercel.com/changelog/harnessagent-v2-durable-execution</id>
+        <link href="https://vercel.com/changelog/harnessagent-v2-durable-execution"/>
+        <updated>2026-12-16T07:00:00.000Z</updated>
+        <summary type="html"><![CDATA[The AI SDK’s v2 is now available, with native support for durable execution. With a durable backend, runs can recover from crashes and transient errors, and sessions can continue across processes.Harn]]></summary>
+        <content type="html"><![CDATA[The AI SDK’s v2 is now available, with native support for durable execution. With a durable backend, runs can recover from crashes and transient errors, and sessions can continue across processes.HarnessAgentv2 includes adapters for Claude Code, Codex, fx, OpenCode, and Pi, plus a new AI SDK harness built on a configurable .ToolLoopAgentTo enable durability, give the agent a stable and pass a durable to the constructor option. Without , runs remain non-durable.idWorldworldworld v2 uses the light]]></content>
+        <published>2026-12-16T07:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[datasette 1.0a49 | Simon Willison's Weblog]]></title>
+        <id>https://simonwillison.net/2026/Dec/16/datasette/</id>
+        <link href="https://simonwillison.net/2026/Dec/16/datasette/"/>
+        <updated>2026-12-16T05:30:37.000Z</updated>
+        <summary type="html"><![CDATA[ &amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Release:&amp;lt;/strong&amp;gt; &amp;lt;a href="https://github.com/simonw/datasette/releases/tag/1.0a49"&amp;gt;datasette 1.0a49&amp;lt;/a&amp;gt;&amp;lt;/p&amp;gt; &amp;lt;p&amp;gt;I covered the biggest feature in this release in &amp;lt;a href="https://simonwilli]]></summary>
+        <content type="html"><![CDATA[ &amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Release:&amp;lt;/strong&amp;gt; &amp;lt;a href="https://github.com/simonw/datasette/releases/tag/1.0a49"&amp;gt;datasette 1.0a49&amp;lt;/a&amp;gt;&amp;lt;/p&amp;gt; &amp;lt;p&amp;gt;I covered the biggest feature in this release in &amp;lt;a href="https://simonwillison.net/2026/Dec/14/refactoring-tables/"&amp;gt;this advent video&amp;lt;/a&amp;gt; a couple of days ago: column extraction, allowing you to select one or more columns in a table and extract them out to another table, referenced by a foreign key.&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;The release also features a new API explorer - &amp;lt;a href="https://late]]></content>
+        <published>2026-12-16T05:30:37.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Compromised Redis CI/CD environment puts Redis Stack users at risk | Aikido Security's Blog]]></title>
+        <id>https://www.aikido.dev/blog/redis-github-accounts-compromised</id>
+        <link href="https://www.aikido.dev/blog/redis-github-accounts-compromised"/>
+        <updated>2026-12-16T04:21:00.000Z</updated>
+        <summary type="html"><![CDATA[Two compromised Redis engineer accounts pushed secret-dumping GitHub Actions workflows to Redis repos. We assess credentials were likely taken. See what was exposed and how to protect your upgrades.Ca]]></summary>
+        <content type="html"><![CDATA[Two compromised Redis engineer accounts pushed secret-dumping GitHub Actions workflows to Redis repos. We assess credentials were likely taken. See what was exposed and how to protect your upgrades.Category: Vulnerabilities &amp;amp; Threats]]></content>
+        <published>2026-12-16T04:21:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Patching the Linux kernel for 99% faster build cache initialization | Vercel News]]></title>
+        <id>https://vercel.com/blog/patching-the-linux-kernel-for-99-faster-build-cache-initialization</id>
+        <link href="https://vercel.com/blog/patching-the-linux-kernel-for-99-faster-build-cache-initialization"/>
+        <updated>2026-12-16T03:02:00.000Z</updated>
+        <summary type="html"><![CDATA[We are obsessed with speed at Vercel. That means running fast apps and agent workloads, but it also means deploying code to production as quickly as possible. For example, artifact deployments from th]]></summary>
+        <content type="html"><![CDATA[We are obsessed with speed at Vercel. That means running fast apps and agent workloads, but it also means deploying code to production as quickly as possible. For example, artifact deployments from the Vercel CLI .are measured in millisecondsThe faster we turn code into a live URL, the faster you and your agents can verify it and ship it to your users. So, over the last 18 months, we have fixated on the performance of our build and deployment infrastructure: But our latest win came from an unexp]]></content>
+        <published>2026-12-16T03:02:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[LINEヤフー AI Guardrailsで実践する外部ガードレール完全ガイド | LINEヤフー Tech Blog (LY Corporation Tech Blog]]></title>
+        <id>https://techblog.lycorp.co.jp/ja/20261216a</id>
+        <link href="https://techblog.lycorp.co.jp/ja/20261216a"/>
+        <updated>2026-12-16T02:00:00.000Z</updated>
+        <summary type="html"><![CDATA[はじめにこんにちは。LINE PlusでAIサービスを安全に利用するためのガードレールを開発しているKim Younghyun、Han Jongwoo、Jang Hyukjae、Lee Sooahです...]]></summary>
+        <content type="html"><![CDATA[はじめにこんにちは。LINE PlusでAIサービスを安全に利用するためのガードレールを開発しているKim Younghyun、Han Jongwoo、Jang Hyukjae、Lee Sooahです...]]></content>
+        <published>2026-12-16T02:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[セキュリティプラットフォームにおける認可と証明書管理のAPI開発（インターンレポート） | LINEヤフー Tech Blog (LY Corporation Tech Blog]]></title>
+        <id>https://techblog.lycorp.co.jp/ja/20261216b</id>
+        <link href="https://techblog.lycorp.co.jp/ja/20261216b"/>
+        <updated>2026-12-16T02:00:00.000Z</updated>
+        <summary type="html"><![CDATA[こんにちは。LINEヤフーで証明書管理システムの開発・運用を担当し、今回のインターンでメンターを務めた片岡です。同じくメンターとして、プライベートクラウド向けのアクセス制御システムの新規開発を担当して...]]></summary>
+        <content type="html"><![CDATA[こんにちは。LINEヤフーで証明書管理システムの開発・運用を担当し、今回のインターンでメンターを務めた片岡です。同じくメンターとして、プライベートクラウド向けのアクセス制御システムの新規開発を担当して...]]></content>
+        <published>2026-12-16T02:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[pnpm 12.30.0 | pnpm Blog]]></title>
+        <id>https://pnpm.io/blog/releases/12.30.0</id>
+        <link href="https://pnpm.io/blog/releases/12.30.0"/>
+        <updated>2026-12-16T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[This release installs npm packages, runtimes, and crate:, aqua:, and gh-release: tools as tools that link only their commands into node_modules/.bin, and adds pnpm add --save-tool. A config dependency]]></summary>
+        <content type="html"><![CDATA[This release installs npm packages, runtimes, and crate:, aqua:, and gh-release: tools as tools that link only their commands into node_modules/.bin, and adds pnpm add --save-tool. A config dependency can now distribute security patches, and pnpm permissions accepts --capability and --status....]]></content>
+        <author>
+            <name>Zoltan Kochan</name>
+        </author>
+        <published>2026-12-16T00:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Muse Image 2.0 and Muse Video 2.0 now available on AI Gateway | Vercel News]]></title>
+        <id>https://vercel.com/changelog/muse-image-2-0-and-muse-video-2-0-now-available-on-ai-gateway</id>
+        <link href="https://vercel.com/changelog/muse-image-2-0-and-muse-video-2-0-now-available-on-ai-gateway"/>
+        <updated>2026-12-16T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[and from Meta are now available on AI Gateway.Muse Image 2.0Muse Video 2.0Use as the model name:meta/muse-image-2.0To combine images, pass them with the prompt and refer to each by position:Use :meta/]]></summary>
+        <content type="html"><![CDATA[and from Meta are now available on AI Gateway.Muse Image 2.0Muse Video 2.0Use as the model name:meta/muse-image-2.0To combine images, pass them with the prompt and refer to each by position:Use :meta/muse-video-2.0Try and in the model playground, or see the and guides.Muse Image 2.0Muse Video 2.0image generationvideo generationAI Gateway provides a unified API for calling models, tracking usage and cost, and configuring retries, failover, and performance optimizations for higher-than-provider up]]></content>
+        <published>2026-12-16T00:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Gemini Live 1 and Gemini Live Duplex 1 now available on AI Gateway | Vercel News]]></title>
+        <id>https://vercel.com/changelog/gemini-live-1-and-gemini-live-duplex-1-now-available-on-ai-gateway</id>
+        <link href="https://vercel.com/changelog/gemini-live-1-and-gemini-live-duplex-1-now-available-on-ai-gateway"/>
+        <updated>2026-12-16T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[and from Google are now available on AI Gateway. Both are real-time audio and video conversation models with more than 2,000 expressive voices, live camera and screen understanding, automatic implicit]]></summary>
+        <content type="html"><![CDATA[and from Google are now available on AI Gateway. Both are real-time audio and video conversation models with more than 2,000 expressive voices, live camera and screen understanding, automatic implicit context caching, Google Search grounding, and SynthID audio watermarks.Gemini Live 1Gemini Live Duplex 1 is built for production voice agents across 70+ languages, with stronger multilingual task completion, consistent speech over long sessions, and smooth narration while running multi-step tool ca]]></content>
+        <published>2026-12-16T00:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ECDSA P-384 is now the default for TLS certificates on Vercel | Vercel News]]></title>
+        <id>https://vercel.com/changelog/ecdsa-p-384-is-now-the-default-for-tls-certificates-on-vercel</id>
+        <link href="https://vercel.com/changelog/ecdsa-p-384-is-now-the-default-for-tls-certificates-on-vercel"/>
+        <updated>2026-12-16T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[We now use signing keys by default when issuing and renewing on Vercel. This move from RSA-2048 to P-384 is part of to the NSA's December 2026 guidance on post-quantum cryptography, which accepts P-38]]></summary>
+        <content type="html"><![CDATA[We now use signing keys by default when issuing and renewing on Vercel. This move from RSA-2048 to P-384 is part of to the NSA's December 2026 guidance on post-quantum cryptography, which accepts P-384 as a classical interim until post-quantum certificates are available.ECDSA P-384TLS certificates for custom domainsour responseBrowsers use these certificates to verify your site’s identity during the TLS handshake. P-384 raises your certificate key’s , making the signature harder to forge.classic]]></content>
+        <published>2026-12-16T00:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[TypeSafe AI's Jev 1.16 50% off on AI Gateway | Vercel News]]></title>
+        <id>https://vercel.com/changelog/typesafe-ais-jev-1-16-now-available-on-ai-gateway</id>
+        <link href="https://vercel.com/changelog/typesafe-ais-jev-1-16-now-available-on-ai-gateway"/>
+        <updated>2026-12-16T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[is now available on AI Gateway, with improved image and long-context handling.Jev 1.16 from TypeSafe AIThe model is 50% off through December 31, 2026. Pay $0.021 per million input tokens during the 50]]></summary>
+        <content type="html"><![CDATA[is now available on AI Gateway, with improved image and long-context handling.Jev 1.16 from TypeSafe AIThe model is 50% off through December 31, 2026. Pay $0.021 per million input tokens during the 50% off period , with output free. Jev 1.16 supports and .Zero Data RetentionNo TrainingJev 1.16 is TypeSafe's first long-term support release, supported through at least December 16, 2028. A new version can return different probabilities for the same input. If you act on thresholds tuned on Jev 1.14 ]]></content>
+        <published>2026-12-16T00:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[You can now sign in to Vercel with your Claude account | Vercel News]]></title>
+        <id>https://vercel.com/changelog/sign-in-with-claude-is-now-available-on-vercel</id>
+        <link href="https://vercel.com/changelog/sign-in-with-claude-is-now-available-on-vercel"/>
+        <updated>2026-12-16T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[You can now sign in to Vercel with your Claude account. To sign in, add the Vercel plugin in Claude, then sign up or sign in to Vercel with your Claude account as you connect. Signing in and approving]]></summary>
+        <content type="html"><![CDATA[You can now sign in to Vercel with your Claude account. To sign in, add the Vercel plugin in Claude, then sign up or sign in to Vercel with your Claude account as you connect. Signing in and approving the connection are separate steps, so after you sign in, Vercel asks you to approve the connection.Once the connection is approved, "Continue with Claude" appears as a sign-in option on the Vercel and v0 sign-in and sign-up pages.If you already have a Vercel account, adding the plugin takes you to ]]></content>
+        <published>2026-12-16T00:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15) | Simon Willison's Weblog]]></title>
+        <id>https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/</id>
+        <link href="https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/"/>
+        <updated>2026-12-15T23:54:07.000Z</updated>
+        <summary type="html"><![CDATA[ &amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;&amp;lt;a href="https://datasette.io/videos/day-15-fly-sprites"&amp;gt;Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)&amp;lt;/a&amp;gt;&amp;lt;/strong&amp;gt;&amp;lt;/p&amp;gt;&amp;lt;a href="https://fl]]></summary>
+        <content type="html"><![CDATA[ &amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;&amp;lt;a href="https://datasette.io/videos/day-15-fly-sprites"&amp;gt;Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)&amp;lt;/a&amp;gt;&amp;lt;/strong&amp;gt;&amp;lt;/p&amp;gt;&amp;lt;a href="https://fly.io/"&amp;gt;Fly.io&amp;lt;/a&amp;gt; released &amp;lt;a href="https://fly.io/blog/sprites-2/"&amp;gt;Sprites 2.0&amp;lt;/a&amp;gt; today - the upgraded version of their Sprites sandboxing product, which I first wrote about &amp;lt;a href="https://simonwillison.net/2026/Jan/9/sprites-dev/"&amp;gt;back in January&amp;lt;/a&amp;gt;.&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;I've been looking for ways to add san]]></content>
+        <published>2026-12-15T23:54:07.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[テストとデプロイを分けて GitHub Actions の待ち時間を縮めた話 | カミナシ エンジニアブログ]]></title>
+        <id>https://kaminashi-developer.hatenablog.jp/entry/2026/12/16/github-actions-split-test-and-deploy</id>
+        <link href="https://kaminashi-developer.hatenablog.jp/entry/2026/12/16/github-actions-split-test-and-deploy"/>
+        <updated>2026-12-15T23:00:00.000Z</updated>
+        <summary type="html"><![CDATA[こんにちは、ソフトウェアエンジニアの渡邉（匠）です。「カミナシ 設備保全」の開発に携わっています。 私たちのリポジトリでは、PR を出してから CI が通るまでに約 8 分、dev ブランチにマージしてから dev 環境へのデプロイが終わるまでに約 20 分かかっていました。レビューで指摘を受けて直すたびに、この待ちが挟まります。 この記事では、GitHub Actions のワークフローで、テス]]></summary>
+        <content type="html"><![CDATA[こんにちは、ソフトウェアエンジニアの渡邉（匠）です。「カミナシ 設備保全」の開発に携わっています。 私たちのリポジトリでは、PR を出してから CI が通るまでに約 8 分、dev ブランチにマージしてから dev 環境へのデプロイが終わるまでに約 20 分かかっていました。レビューで指摘を受けて直すたびに、この待ちが挟まります。 この記事では、GitHub Actions のワークフローで、テストとビルドをデプロイから切り離したことを中心に、この待ち時間を半分以下にした方法について書きます。 PR の待ちは約 8 分から約 3.5 分になった 所要時間（中央値）は、次のように変わりました。 …]]></content>
+        <published>2026-12-15T23:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[datasette-agent-sandbox-sprites 0.1a0 | Simon Willison's Weblog]]></title>
+        <id>https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/</id>
+        <link href="https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/"/>
+        <updated>2026-12-15T22:58:14.000Z</updated>
+        <summary type="html"><![CDATA[ &amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Release:&amp;lt;/strong&amp;gt; &amp;lt;a href="https://github.com/datasette/datasette-agent-sandbox-sprites/releases/tag/0.1a0"&amp;gt;datasette-agent-sandbox-sprites 0.1a0&amp;lt;/a&amp;gt;&amp;lt;/p&amp;gt; &amp;lt;p&amp;gt;A new plugin for &amp;lt;a href="https]]></summary>
+        <content type="html"><![CDATA[ &amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Release:&amp;lt;/strong&amp;gt; &amp;lt;a href="https://github.com/datasette/datasette-agent-sandbox-sprites/releases/tag/0.1a0"&amp;gt;datasette-agent-sandbox-sprites 0.1a0&amp;lt;/a&amp;gt;&amp;lt;/p&amp;gt; &amp;lt;p&amp;gt;A new plugin for &amp;lt;a href="https://agent.datasette.io/"&amp;gt;Datasette Agent&amp;lt;/a&amp;gt; that lets your agent sessions execute code in a sandbox powered by Fly's new &amp;lt;a href="https://fly.io/blog/sprites-2/"&amp;gt;Sprites 2.0&amp;lt;/a&amp;gt;. See &amp;lt;a href="https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/"&amp;gt;today's video demo&amp;lt;/a&amp;gt; for details.&amp;lt;/p&amp;gt; ]]></content>
+        <published>2026-12-15T22:58:14.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[datasette-agent-sandbox 0.1a0 | Simon Willison's Weblog]]></title>
+        <id>https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/</id>
+        <link href="https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/"/>
+        <updated>2026-12-15T22:50:58.000Z</updated>
+        <summary type="html"><![CDATA[ &amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Release:&amp;lt;/strong&amp;gt; &amp;lt;a href="https://github.com/datasette/datasette-agent-sandbox/releases/tag/0.1a0"&amp;gt;datasette-agent-sandbox 0.1a0&amp;lt;/a&amp;gt;&amp;lt;/p&amp;gt; &amp;lt;p&amp;gt;An underlying abstraction that currently powers]]></summary>
+        <content type="html"><![CDATA[ &amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Release:&amp;lt;/strong&amp;gt; &amp;lt;a href="https://github.com/datasette/datasette-agent-sandbox/releases/tag/0.1a0"&amp;gt;datasette-agent-sandbox 0.1a0&amp;lt;/a&amp;gt;&amp;lt;/p&amp;gt; &amp;lt;p&amp;gt;An underlying abstraction that currently powers just &amp;lt;a href="https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/"&amp;gt;datasette-agent-sandbox-sprites&amp;lt;/a&amp;gt;.&amp;lt;/p&amp;gt; &amp;lt;p&amp;gt;Tags: &amp;lt;a href="https://simonwillison.net/tags/datasette-agent"&amp;gt;datasette-agent&amp;lt;/a&amp;gt;, &amp;lt;a href="https://simonwillison.net/tags/sandboxing"&amp;gt;sandboxing&amp;lt;/a&amp;gt;, &amp;lt;a href="https://]]></content>
+        <published>2026-12-15T22:50:58.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[datasette-secrets 0.3a1 | Simon Willison's Weblog]]></title>
+        <id>https://simonwillison.net/2026/Dec/15/datasette-secrets/</id>
+        <link href="https://simonwillison.net/2026/Dec/15/datasette-secrets/"/>
+        <updated>2026-12-15T22:27:05.000Z</updated>
+        <summary type="html"><![CDATA[ &amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Release:&amp;lt;/strong&amp;gt; &amp;lt;a href="https://github.com/datasette/datasette-secrets/releases/tag/0.3a1"&amp;gt;datasette-secrets 0.3a1&amp;lt;/a&amp;gt;&amp;lt;/p&amp;gt; &amp;lt;p&amp;gt;This plugin allows you to manage secrets (API keys and such]]></summary>
+        <content type="html"><![CDATA[ &amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Release:&amp;lt;/strong&amp;gt; &amp;lt;a href="https://github.com/datasette/datasette-secrets/releases/tag/0.3a1"&amp;gt;datasette-secrets 0.3a1&amp;lt;/a&amp;gt;&amp;lt;/p&amp;gt; &amp;lt;p&amp;gt;This plugin allows you to manage secrets (API keys and suchlike) directly in the Datasette instance, storing them as encrypted values in your &amp;lt;code&amp;gt;internal.db&amp;lt;/code&amp;gt; database.&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;The new release fixes one minor bug and upgrades the UI.&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;&amp;lt;img alt="Not set (3) - then notes about adding SPRITES_API_KEY (for the Sprites 2 sandbox backend) and OPENAI_AP]]></content>
+        <published>2026-12-15T22:27:05.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[How we make Vercel Flags fast | Vercel News]]></title>
+        <id>https://vercel.com/blog/how-we-make-vercel-flags-fast</id>
+        <link href="https://vercel.com/blog/how-we-make-vercel-flags-fast"/>
+        <updated>2026-12-15T22:05:00.000Z</updated>
+        <summary type="html"><![CDATA[Over 25 billion flag evaluations run on every day. Each one happens in your application's memory and resolves in under a millisecond, and flag updates reach every region globally in about a second.Ver]]></summary>
+        <content type="html"><![CDATA[Over 25 billion flag evaluations run on every day. Each one happens in your application's memory and resolves in under a millisecond, and flag updates reach every region globally in about a second.Vercel FlagsEvaluations stay fast because they don't touch the network. Your application still needs the current rules before its first evaluation, though, and it needs to know when those rules change. Checking with the Flags service on every evaluation would make each request wait on the network, even]]></content>
+        <published>2026-12-15T22:05:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Vite CVE-2026-140097: Dev Server Flaw Lets Attackers Run Code and Steal Developer Credentials | Step Security Blog]]></title>
+        <id>https://www.stepsecurity.io/blog/vite-cve-2026-140097-dev-server-rce</id>
+        <link href="https://www.stepsecurity.io/blog/vite-cve-2026-140097-dev-server-rce"/>
+        <updated>2026-12-15T20:16:42.000Z</updated>
+        <summary type="html"><![CDATA[Vite 6.4.6, 7.3.8 and 8.x releases fix a dev server flaw that attackers are using to run code and steal AI coding tool and cloud credentials. See what we reproduced in our lab, why the Rolldown versio]]></summary>
+        <content type="html"><![CDATA[Vite 6.4.6, 7.3.8 and 8.x releases fix a dev server flaw that attackers are using to run code and steal AI coding tool and cloud credentials. See what we reproduced in our lab, why the Rolldown version decides exposure on Vite 8, and how to find, fix and hunt for it.]]></content>
+        <published>2026-12-15T20:16:42.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[DeepSeek V4.1 Flash 1214 is now available in Token Pass | Vercel News]]></title>
+        <id>https://vercel.com/changelog/deepseek-v4-1-flash-1214-is-now-available-in-token-pass</id>
+        <link href="https://vercel.com/changelog/deepseek-v4-1-flash-1214-is-now-available-in-token-pass"/>
+        <updated>2026-12-15T19:09:00.000Z</updated>
+        <summary type="html"><![CDATA[DeepSeek V4.1 Flash 1214 is now available as a featured model in , with parallel tool calling and a 1M-token context window.Vercel Token PassIf you already use , your requests now use the 1214 weights]]></summary>
+        <content type="html"><![CDATA[DeepSeek V4.1 Flash 1214 is now available as a featured model in , with parallel tool calling and a 1M-token context window.Vercel Token PassIf you already use , your requests now use the 1214 weights instead of 1017. No configuration changes are needed.deepseek/deepseek-v4.1-flash is an Early Access subscription for Pro teams. For $30 per team per month, you get $150 in monthly credit for . Token Passfeatured modelsUse it in any coding agent or app connected to , including , , , , and apps buil]]></content>
+        <published>2026-12-15T19:09:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Vercel now supports Git repositories hosted on Entire | Vercel News]]></title>
+        <id>https://vercel.com/changelog/vercel-now-supports-git-repositories-hosted-on-entire</id>
+        <link href="https://vercel.com/changelog/vercel-now-supports-git-repositories-hosted-on-entire"/>
+        <updated>2026-12-15T18:00:00.000Z</updated>
+        <summary type="html"><![CDATA[You can now connect repositories from to Vercel.EntireOnce connected, your project deploys automatically on every push. It also supports Vercel CI, which reports check results directly on commits in E]]></summary>
+        <content type="html"><![CDATA[You can now connect repositories from to Vercel.EntireOnce connected, your project deploys automatically on every push. It also supports Vercel CI, which reports check results directly on commits in Entire.Select as your Git provider when you . For an existing project, connect your repository in .Entirecreate a new projectProject Settings → GitLearn more in the .Vercel for Entire documentationRead more]]></content>
+        <published>2026-12-15T18:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[bex-co/bex Compromised: CI Secrets Exfiltrated Through Public GitHub Actions Logs | Step Security Blog]]></title>
+        <id>https://www.stepsecurity.io/blog/bex-co-bex-compromise</id>
+        <link href="https://www.stepsecurity.io/blog/bex-co-bex-compromise"/>
+        <updated>2026-12-15T16:15:45.000Z</updated>
+        <summary type="html"><![CDATA[On December 15, 2026, an attacker pushed commits directly to the main branch of bex-co/bex and used the project's own workflows to write production credentials and Kubernetes Secrets into public GitHu]]></summary>
+        <content type="html"><![CDATA[On December 15, 2026, an attacker pushed commits directly to the main branch of bex-co/bex and used the project's own workflows to write production credentials and Kubernetes Secrets into public GitHub Actions logs. We break down the three stages of the attack, the redactor bypass that made it work, and what to look for in your own CI.]]></content>
+        <published>2026-12-15T16:15:45.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[How GitHub Copilot Fusion can save energy on coding agent tasks | The GitHub Blog]]></title>
+        <id>https://github.blog/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks</id>
+        <link href="https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/"/>
+        <updated>2026-12-15T16:00:00.000Z</updated>
+        <summary type="html"><![CDATA[In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1.The post How GitHub Copilot Fusion can save en]]></summary>
+        <content type="html"><![CDATA[In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1.The post How GitHub Copilot Fusion can save energy on coding agent tasks appeared first on The GitHub Blog.]]></content>
+        <author>
+            <name>Paull Young</name>
+        </author>
+        <category label="AI &amp;amp; ML"/>
+        <category label="GitHub Copilot"/>
+        <category label="sustainability"/>
+        <published>2026-12-15T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Ask HN: How do I stop getting dumber | Simon Willison's Weblog]]></title>
+        <id>https://simonwillison.net/2026/Dec/15/hn-50906511/</id>
+        <link href="https://simonwillison.net/2026/Dec/15/hn-50906511/"/>
+        <updated>2026-12-15T15:58:40.000Z</updated>
+        <summary type="html"><![CDATA[ &amp;lt;p&amp;gt;&amp;lt;a href="https://news.ycombinator.com/item?id=50906074#50906511"&amp;gt;My comment&amp;lt;/a&amp;gt; on &amp;lt;a href="https://news.ycombinator.com/item?id=50906074"&amp;gt;Ask HN: How do I stop getting dumber&amp;lt;/a&amp;gt; &amp;amp;mdash; Hacker N]]></summary>
+        <content type="html"><![CDATA[ &amp;lt;p&amp;gt;&amp;lt;a href="https://news.ycombinator.com/item?id=50906074#50906511"&amp;gt;My comment&amp;lt;/a&amp;gt; on &amp;lt;a href="https://news.ycombinator.com/item?id=50906074"&amp;gt;Ask HN: How do I stop getting dumber&amp;lt;/a&amp;gt; &amp;amp;mdash; Hacker News.&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;Stay curious.&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;One of the most impactful pieces of programming advice I ever picked up was from Brad Fitzpatrick, who built LiveJournal (and memcached and much more).&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;In an interview in the "Coders at Work" book he said (paraphrasing) that he kept on finding that learning new, ]]></content>
+        <published>2026-12-15T15:58:40.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Future-Proof Your TLS: Adopting Post-Quantum Cryptography Today with NGINX | NGINX Community Blog]]></title>
+        <id>https://blog.nginx.org/?p=75441</id>
+        <link href="https://blog.nginx.org/blog/future-proof-your-tls-adopting-post-quantum-cryptography-today-with-nginx"/>
+        <updated>2026-12-15T15:02:29.000Z</updated>
+        <summary type="html"><![CDATA[NGINX users can begin adopting post-quantum TLS today. With OpenSSL 3.5 or later and compatible peers, NGINX Open Source and NGINX Enterprise can negotiate hybrid ML-KEM key exchange while retaining e]]></summary>
+        <content type="html"><![CDATA[NGINX users can begin adopting post-quantum TLS today. With OpenSSL 3.5 or later and compatible peers, NGINX Open Source and NGINX Enterprise can negotiate hybrid ML-KEM key exchange while retaining existing RSA or ECDSA certificates. This guide covers configuration, handshake verification, and logging to measure adoption. Start by checking the library your NGINX process actually […]]]></content>
+        <author>
+            <name>Marko Sluga</name>
+        </author>
+        <category label="Uncategorized"/>
+        <published>2026-12-15T15:02:29.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[frame-sizing | CSS-Tricks]]></title>
+        <id>https://css-tricks.com/?page_id=399644</id>
+        <link href="https://css-tricks.com/almanac/properties/f/frame-sizing/"/>
+        <updated>2026-12-15T14:50:05.000Z</updated>
+        <summary type="html"><![CDATA[The frame-sizing CSS property makes the horizontal or vertical size of an &amp;lt;iframe&amp;lt; that of its embedded document.frame-sizing originally handwritten and published with love on CSS-Tricks. You should r]]></summary>
+        <content type="html"><![CDATA[The frame-sizing CSS property makes the horizontal or vertical size of an &amp;lt;iframe&amp;lt; that of its embedded document.frame-sizing originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></content>
+        <author>
+            <name>Daniel Schwarz</name>
+        </author>
+        <published>2026-12-15T14:50:05.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Redefining the IDE: Intelligence, Delivered Everywhere | Company | The JetBrains Blog]]></title>
+        <id>https://blog.jetbrains.com/?post_type=blog&amp;amp;p=767348</id>
+        <link href="https://blog.jetbrains.com/blog/2026/12/15/redefining-the-ide-intelligence-delivered-everywhere/"/>
+        <updated>2026-12-15T13:57:37.000Z</updated>
+        <summary type="html"><![CDATA[Our strategy for the agentic software development lifecycle (SDLC): one code intelligence engine for you and your agents, and the tools to work with both, wherever they run. Developers are spending le]]></summary>
+        <content type="html"><![CDATA[Our strategy for the agentic software development lifecycle (SDLC): one code intelligence engine for you and your agents, and the tools to work with both, wherever they run. Developers are spending less and less time in their IDEs. As AI takes on much of what IDEs used to handle on their own, the traditional IDE […]]]></content>
+        <author>
+            <name>Anastasia Kazakova</name>
+        </author>
+        <category label="code-intelligence"/>
+        <category label="ide-cli"/>
+        <category label="jetbrains-focus"/>
+        <category label="jetbrains-ides"/>
+        <published>2026-12-15T13:57:37.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Bex Supply Chain Attack Exfiltrates Cloud and Kubernetes Credentials Through Public GitHub Actions Logs | Socket]]></title>
+        <id>https://socket.dev/blog/bex-compromise</id>
+        <link href="https://socket.dev/blog/bex-compromise"/>
+        <updated>2026-12-15T13:10:28.506Z</updated>
+        <summary type="html"><![CDATA[Malicious commits in AI-native deployment platform Bex bypass secret masking to exfiltrate credentials through public GitHub Actions logs.]]></summary>
+        <content type="html"><![CDATA[Malicious commits in AI-native deployment platform Bex bypass secret masking to exfiltrate credentials through public GitHub Actions logs.]]></content>
+        <published>2026-12-15T13:10:28.506Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Apollo Federation version and non-GA feature deprecations: What’s changing and how to upgrade | Blog posts | RSS Feed]]></title>
+        <id>https://www.apollographql.com/blog/apollo-federation-version-and-non-ga-feature-deprecations-whats-changing-and-how-to-upgrade</id>
+        <link href="https://www.apollographql.com/blog/apollo-federation-version-and-non-ga-feature-deprecations-whats-changing-and-how-to-upgrade"/>
+        <updated>2026-12-15T13:07:30.000Z</updated>
+        <author>
+            <name>David Walter</name>
+        </author>
+        <published>2026-12-15T13:07:30.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Making the web agent-native with WebMCP | Vercel News]]></title>
+        <id>https://vercel.com/blog/making-the-web-agent-native-with-webmcp</id>
+        <link href="https://vercel.com/blog/making-the-web-agent-native-with-webmcp"/>
+        <updated>2026-12-15T13:00:00.000Z</updated>
+        <summary type="html"><![CDATA[WebMCP is a proposed browser API that lets a web page expose its features as tools that AI agents can call directly. Each tool has a name, a natural-language description, and an optional JSON Schema f]]></summary>
+        <content type="html"><![CDATA[WebMCP is a proposed browser API that lets a web page expose its features as tools that AI agents can call directly. Each tool has a name, a natural-language description, and an optional JSON Schema for its inputs and outputs, so an agent calls , , or instead of guessing which button to click.searchcontact_supportadd_to_cartAs of December 2026, WebMCP is experimental and available through origin trials in Chrome and Edge.WebMCP tools run in the active tab's JavaScript runtime, using the visitor']]></content>
+        <published>2026-12-15T13:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Announcing Pragmatic Modern CSS Volume #1 | Piccalilli - Everything]]></title>
+        <id>https://piccalil.li/blog/announcing-pragmatic-modern-css-volume-1/?ref=main-rss-feed</id>
+        <link href="https://piccalil.li/blog/announcing-pragmatic-modern-css-volume-1/"/>
+        <updated>2026-12-15T11:55:00.000Z</updated>
+        <summary type="html"><![CDATA[As we wrap up what has been a very long, difficult 2026, I thought I'd finish on a high and announce a new short skills course, Pragmatic Modern CSS Volume #1, by me! It's going to be launching early ]]></summary>
+        <content type="html"><![CDATA[As we wrap up what has been a very long, difficult 2026, I thought I'd finish on a high and announce a new short skills course, Pragmatic Modern CSS Volume #1, by me! It's going to be launching early 2027, so sign up for updates.At the end of Complete CSS I said this:I also want to thank my family for again, putting up with me while I slowly lose my mind making a course. I promise, this is the last big one.I can certainly keep that promise because Pragmatic Modern CSS Volume #1 is not a big one.]]></content>
+        <author>
+            <name>Andy Bell</name>
+        </author>
+        <published>2026-12-15T11:55:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Debugging Mobile Applications On Real Devices | Articles on Smashing Magazine — For Web Designers And Developers]]></title>
+        <id>https://smashingmagazine.com/2026/12/debugging-mobile-applications-real-devices/</id>
+        <link href="https://smashingmagazine.com/2026/12/debugging-mobile-applications-real-devices/"/>
+        <updated>2026-12-15T10:00:00.000Z</updated>
+        <summary type="html"><![CDATA[A mobile app can behave differently depending on the device, OS version, or network conditions. Here are the most common mobile app debugging challenges, along with best practices and tools for findin]]></summary>
+        <content type="html"><![CDATA[A mobile app can behave differently depending on the device, OS version, or network conditions. Here are the most common mobile app debugging challenges, along with best practices and tools for finding and fixing bugs on real Android and iOS devices before they affect users.]]></content>
+        <author>
+            <name>hello@smashingmagazine.com (Vaishali Vatsayan)</name>
+        </author>
+        <published>2026-12-15T10:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Debug Chrome extensions end to end with Puppeteer and Chrome DevTools for agents | developer.chrome.com: Blog]]></title>
+        <id>https://developer.chrome.com/blog/debug-extensions-puppeteer-devtools-agents?hl=en</id>
+        <link href="https://developer.chrome.com/blog/debug-extensions-puppeteer-devtools-agents"/>
+        <updated>2026-12-15T08:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Use the latest Puppeteer and Chrome DevTools for agents capabilities to trigger extension actions and debug Chrome extensions end to end.]]></summary>
+        <content type="html"><![CDATA[Use the latest Puppeteer and Chrome DevTools for agents capabilities to trigger extension actions and debug Chrome extensions end to end.]]></content>
+        <published>2026-12-15T08:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[What's new in WebGPU (Chrome 157-160) | developer.chrome.com: Blog]]></title>
+        <id>https://developer.chrome.com/blog/new-in-webgpu-157-160?hl=en</id>
+        <link href="https://developer.chrome.com/blog/new-in-webgpu-157-160"/>
+        <updated>2026-12-15T08:00:00.000Z</updated>
+        <summary type="html"><![CDATA[64-bit atomic min and max, unsafe features in chrome://gpu, force WebGPU adapter flag, WebGPU opt-out for Android WebView apps, and more.]]></summary>
+        <content type="html"><![CDATA[64-bit atomic min and max, unsafe features in chrome://gpu, force WebGPU adapter flag, WebGPU opt-out for Android WebView apps, and more.]]></content>
+        <published>2026-12-15T08:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Workflow SDK adds concurrency controls | Vercel News]]></title>
+        <id>https://vercel.com/changelog/workflow-sdk-adds-concurrency-controls</id>
+        <link href="https://vercel.com/changelog/workflow-sdk-adds-concurrency-controls"/>
+        <updated>2026-12-15T07:00:00.000Z</updated>
+        <summary type="html"><![CDATA[The Workflow SDK now lets you limit how many workflow runs access a shared resource at once with . Runs using the same key wait their turn instead of all hitting the same account or service at once.ex]]></summary>
+        <content type="html"><![CDATA[The Workflow SDK now lets you limit how many workflow runs access a shared resource at once with . Runs using the same key wait their turn instead of all hitting the same account or service at once.experimental_lock()On Vercel, the limit is shared across workflows within a project and environment. Waiting runs suspend without using compute.By default, a lock allows one holder at a time:Set to allow multiple holders:concurrencyOn Vercel, supports values from 1 to 256. concurrency releases the slo]]></content>
+        <published>2026-12-15T07:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[A purely functional version control system | Farid Zakaria’s Blog]]></title>
+        <id>https://fzakaria.com/2026/12/14/a-purely-functional-version-control-system</id>
+        <link href="https://fzakaria.com/2026/12/14/a-purely-functional-version-control-system"/>
+        <updated>2026-12-15T02:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Let’s try something different this time. I remember reading @djb describe a system called redo: an alternative to Makefiles. It offered no source, but described the properties and user experience it a]]></summary>
+        <content type="html"><![CDATA[Let’s try something different this time. I remember reading @djb describe a system called redo: an alternative to Makefiles. It offered no source, but described the properties and user experience it aimed to provide. The lure had been cast. The pages were enough: @apenwarr took that inspiration and implemented his own version of it.]]></content>
+        <published>2026-12-15T02:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[セキュリティ基盤の開発と運用を経験した6週間（インターンレポート） | LINEヤフー Tech Blog (LY Corporation Tech Blog]]></title>
+        <id>https://techblog.lycorp.co.jp/ja/20261215c</id>
+        <link href="https://techblog.lycorp.co.jp/ja/20261215c"/>
+        <updated>2026-12-15T02:00:00.000Z</updated>
+        <summary type="html"><![CDATA[はじめにはじめまして。米国の大学院で情報工学を専攻する修士1年の平野圭祐といいます。この度、LINEヤフーのインターンシップにセキュリティエンジニアとして参加し、6週間就業させていただきました。業務内...]]></summary>
+        <content type="html"><![CDATA[はじめにはじめまして。米国の大学院で情報工学を専攻する修士1年の平野圭祐といいます。この度、LINEヤフーのインターンシップにセキュリティエンジニアとして参加し、6週間就業させていただきました。業務内...]]></content>
+        <published>2026-12-15T02:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[なぜ5.00秒は5秒より短く感じるのか：カウントダウン桁数の主観比較研究 | LINEヤフー Tech Blog (LY Corporation Tech Blog]]></title>
+        <id>https://techblog.lycorp.co.jp/ja/20261215b</id>
+        <link href="https://techblog.lycorp.co.jp/ja/20261215b"/>
+        <updated>2026-12-15T02:00:00.000Z</updated>
+        <summary type="html"><![CDATA[こんにちは。LINEヤフー研究所でヒューマンコンピュータインタラクション（HCI）分野の研究をしている山中です。ウェブページにアクセスしたり、大きなファイルをダウンロードするときなどに、下図のようなプ...]]></summary>
+        <content type="html"><![CDATA[こんにちは。LINEヤフー研究所でヒューマンコンピュータインタラクション（HCI）分野の研究をしている山中です。ウェブページにアクセスしたり、大きなファイルをダウンロードするときなどに、下図のようなプ...]]></content>
+        <published>2026-12-15T02:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Make Open Source Faster This Christmas: Your First xMas Performance Challenge | CodSpeed Blog]]></title>
+        <id>https://codspeed.io/blog/xmas-performance-challenge-guide</id>
+        <link href="https://codspeed.io/blog/xmas-performance-challenge-guide"/>
+        <updated>2026-12-15T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[A hands-on walkthrough of the xMas Performance Challenge on dav2d: profile the decoder, optimize a hotspot, measure the gain with CodSpeed, and submit it to the leaderboard.]]></summary>
+        <content type="html"><![CDATA[A hands-on walkthrough of the xMas Performance Challenge on dav2d: profile the decoder, optimize a hotspot, measure the gain with CodSpeed, and submit it to the leaderboard.]]></content>
+        <category label="Open-source"/>
+        <category label="Performance"/>
+        <category label="Profiling"/>
+        <published>2026-12-15T00:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[4 questions to ask before fixing an AI reviewer's findings, and the humanness of saying "no" | Evil Martians]]></title>
+        <id>https://evilmartians.com/chronicles/4-questions-to-ask-before-fixing-an-ai-reviewers-findings-and-the-humanness-of-saying-no</id>
+        <link href="https://evilmartians.com/chronicles/4-questions-to-ask-before-fixing-an-ai-reviewers-findings-and-the-humanness-of-saying-no"/>
+        <updated>2026-12-15T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[AI reviewers are worth running, but fixing everything they find isn't. 4 questions to ask before your coding agent fixes a finding, from several hundred PRs.]]></summary>
+        <content type="html"><![CDATA[AI reviewers are worth running, but fixing everything they find isn't. 4 questions to ask before your coding agent fixes a finding, from several hundred PRs.]]></content>
+        <published>2026-12-15T00:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[2026 in Review | e18e]]></title>
+        <id>https://e18e.dev/blog/year-in-review-2026.html</id>
+        <link href="https://e18e.dev/blog/year-in-review-2026.html"/>
+        <updated>2026-12-15T00:00:00.000Z</updated>
+        <author>
+            <name>Paul Valladares</name>
+        </author>
+        <published>2026-12-15T00:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Gemini Decision 2 now available on AI Gateway | Vercel News]]></title>
+        <id>https://vercel.com/changelog/gemini-decision-2-now-available-on-ai-gateway</id>
+        <link href="https://vercel.com/changelog/gemini-decision-2-now-available-on-ai-gateway"/>
+        <updated>2026-12-15T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[is now available on AI Gateway. The model returns Boolean probabilities, choices, and scores instead of generated text for classification, routing, clustering, ranking, and rubric-based scoring. highe]]></summary>
+        <content type="html"><![CDATA[is now available on AI Gateway. The model returns Boolean probabilities, choices, and scores instead of generated text for classification, routing, clustering, ranking, and rubric-based scoring. higher accuracy and lower latency than Gemini Decision 1.Gemini Decision 2 from GoogleGoogle reportsThe model supports:Gemini Decision 2 accepts the same request format as Gemini Decision 1, but Boolean probabilities now span the full 0 to 1 range, and Score confidence reflects how tightly predictions cl]]></content>
+        <published>2026-12-15T00:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Vercel blocks more malicious npm packages with OpenSSF reports | Vercel News]]></title>
+        <id>https://vercel.com/changelog/vercel-blocks-more-malicious-npm-packages-with-openssf-reports</id>
+        <link href="https://vercel.com/changelog/vercel-blocks-more-malicious-npm-packages-with-openssf-reports"/>
+        <updated>2026-12-15T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Vercel now blocks more malicious npm package versions using reports from the . Newly reported versions are typically blocked in new builds within minutes of appearing in the dataset.OpenSSF Malicious ]]></summary>
+        <content type="html"><![CDATA[Vercel now blocks more malicious npm package versions using reports from the . Newly reported versions are typically blocked in new builds within minutes of appearing in the dataset.OpenSSF Malicious Packages datasetThe reports are used in Vercel’s existing checks before and during installation and before deployment. This protection applies automatically across all plans, with no configuration required.If a blocked version is detected, the deployment fails with an error naming the package, versi]]></content>
+        <published>2026-12-15T00:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Security Review now supports scheduled Deep Scans | Vercel News]]></title>
+        <id>https://vercel.com/changelog/security-review-now-supports-scheduled-deep-scans</id>
+        <link href="https://vercel.com/changelog/security-review-now-supports-scheduled-deep-scans"/>
+        <updated>2026-12-15T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Vercel Security Review can now run Deep Scans on a schedule.A scheduled scan can cover an entire GitHub repository or just one Vercel project connected to it. Deep Scans skip groups of files that have]]></summary>
+        <content type="html"><![CDATA[Vercel Security Review can now run Deep Scans on a schedule.A scheduled scan can cover an entire GitHub repository or just one Vercel project connected to it. Deep Scans skip groups of files that haven’t changed since their last review, so repeat runs can cost less.Pro and Enterprise teams can have up to 20 schedules.Scheduled Deep Scans use the same rates as manual Deep Scans. Each run starts automatically, without a cost estimate to approve.Read the to learn more.Deep Scans documentationRead m]]></content>
+        <published>2026-12-15T00:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[QuiverAI Arrow 2.5 and Arrow 2.5 Telos now available on AI Gateway for free | Vercel News]]></title>
+        <id>https://vercel.com/changelog/quiverai-arrow-2-5-and-arrow-2-5-telos-now-available-on-ai-gateway-for-free</id>
+        <link href="https://vercel.com/changelog/quiverai-arrow-2-5-and-arrow-2-5-telos-now-available-on-ai-gateway-for-free"/>
+        <updated>2026-12-15T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[and from QuiverAI are now available on AI Gateway. Both are preview models that generate, edit, vectorize, and animate SVGs from text, images, or existing SVG code. Arrow 2.5 is free through Friday, D]]></summary>
+        <content type="html"><![CDATA[and from QuiverAI are now available on AI Gateway. Both are preview models that generate, edit, vectorize, and animate SVGs from text, images, or existing SVG code. Arrow 2.5 is free through Friday, December 18, 2026. Arrow 2.5Arrow 2.5 TelosBoth models have a 131K-token context window and support SVG icon generation and editing, tool calling, prompt caching, and reasoning. Arrow 2.5 can also use reference SVGs to create icons that match an existing set’s colors, line endings, and corner shapes.]]></content>
+        <published>2026-12-15T00:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Python 3.15 is now available on Vercel | Vercel News]]></title>
+        <id>https://vercel.com/changelog/python-3-15-is-now-available-on-vercel</id>
+        <link href="https://vercel.com/changelog/python-3-15-is-now-available-on-vercel"/>
+        <updated>2026-12-15T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[is now available for builds and Vercel Functions.Python 3.15 includes:This releaseYour project continues to use the Python version that you’ve already configured, or Python 3.12 by default. To switch ]]></summary>
+        <content type="html"><![CDATA[is now available for builds and Vercel Functions.Python 3.15 includes:This releaseYour project continues to use the Python version that you’ve already configured, or Python 3.12 by default. To switch to 3.15, set in and redeploy:requires-pythonpyproject.tomlPython 3.15 is also available as a .managed image for Vercel SandboxLearn more about .setting your project’s Python versionRead more Mark an import as and Python won’t load the module until your code first uses it.Lazy imports:lazy Once you h]]></content>
+        <published>2026-12-15T00:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Refactoring tables in Datasette with "extract columns" (Datasette Advent Day 14) | Simon Willison's Weblog]]></title>
+        <id>https://simonwillison.net/2026/Dec/14/refactoring-tables/</id>
+        <link href="https://simonwillison.net/2026/Dec/14/refactoring-tables/"/>
+        <updated>2026-12-14T23:52:55.000Z</updated>
+        <summary type="html"><![CDATA[ &amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;&amp;lt;a href="https://datasette.io/videos/day-14-extract-columns"&amp;gt;Refactoring tables in Datasette with &amp;amp;quot;extract columns&amp;amp;quot; (Datasette Advent Day 14)&amp;lt;/a&amp;gt;&amp;lt;/strong&amp;gt;&amp;lt;/p&amp;gt;Today's demo is a fe]]></summary>
+        <content type="html"><![CDATA[ &amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;&amp;lt;a href="https://datasette.io/videos/day-14-extract-columns"&amp;gt;Refactoring tables in Datasette with &amp;amp;quot;extract columns&amp;amp;quot; (Datasette Advent Day 14)&amp;lt;/a&amp;gt;&amp;lt;/strong&amp;gt;&amp;lt;/p&amp;gt;Today's demo is a feature that I just landed but have not yet released in an alpha - "extract columns" (&amp;lt;a href="https://github.com/simonw/datasette/pull/3225"&amp;gt;PR here&amp;lt;/a&amp;gt;), which adds a UI to Datasette for refactoring a denormalized table by extracting one or several columns into a separate foreign key relationship ta]]></content>
+        <published>2026-12-14T23:52:55.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Quoting Sarah Drasner | Simon Willison's Weblog]]></title>
+        <id>https://simonwillison.net/2026/Dec/14/sarah-drasner/</id>
+        <link href="https://simonwillison.net/2026/Dec/14/sarah-drasner/"/>
+        <updated>2026-12-14T23:01:10.000Z</updated>
+        <summary type="html"><![CDATA[ &amp;lt;blockquote cite="https://sarah.dev/blog/recalculating-how-we-use-webassembly/"&amp;gt;&amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;AI has changed things&amp;lt;/strong&amp;gt;: it absorbs a lot of the toolchain and FFI/binding friction that kept teams a]]></summary>
+        <content type="html"><![CDATA[ &amp;lt;blockquote cite="https://sarah.dev/blog/recalculating-how-we-use-webassembly/"&amp;gt;&amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;AI has changed things&amp;lt;/strong&amp;gt;: it absorbs a lot of the toolchain and FFI/binding friction that kept teams away from targeting WASM, while creating a massive new need for fast, portable sandboxes. [...]&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;You don't need a Google-sized platform team to care anymore. If you're building plugin systems, edge compute, multi-client shared logic, or sandboxes for agent-generated code, the math on WASM has ch]]></content>
+        <published>2026-12-14T23:01:10.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[GitHub Actions で復元した Go のビルドキャッシュが 5 日で消えていた話 | カミナシ エンジニアブログ]]></title>
+        <id>https://kaminashi-developer.hatenablog.jp/entry/2026/12/15/go-actions-build-cache</id>
+        <link href="https://kaminashi-developer.hatenablog.jp/entry/2026/12/15/go-actions-build-cache"/>
+        <updated>2026-12-14T23:00:00.000Z</updated>
+        <summary type="html"><![CDATA[こんにちは、ソフトウェアエンジニアの渡邉（匠）です。「カミナシ 設備保全」の開発に携わっています。 最近、GitHub Actions の CI の待ち時間を縮める作業をしていました。その途中で、Go のテストのステップが、キャッシュはヒットしているのに、日によって 2 倍以上の時間がかかっていることに気づきました。 この記事では、この遅れの確かめ方と原因、ワークフローに数行を足して止めた方法につ]]></summary>
+        <content type="html"><![CDATA[こんにちは、ソフトウェアエンジニアの渡邉（匠）です。「カミナシ 設備保全」の開発に携わっています。 最近、GitHub Actions の CI の待ち時間を縮める作業をしていました。その途中で、Go のテストのステップが、キャッシュはヒットしているのに、日によって 2 倍以上の時間がかかっていることに気づきました。 この記事では、この遅れの確かめ方と原因、ワークフローに数行を足して止めた方法について書きます。actions/setup-go の組み込みのキャッシュは既定で有効なので、気づかないまま同じことが起きているリポジトリもあると思います。 キャッシュはヒットしているのに、作成から 5 …]]></content>
+        <published>2026-12-14T23:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[sqlite-utils 4.4 | Simon Willison's Weblog]]></title>
+        <id>https://simonwillison.net/2026/Dec/14/sqlite-utils/</id>
+        <link href="https://simonwillison.net/2026/Dec/14/sqlite-utils/"/>
+        <updated>2026-12-14T22:41:58.000Z</updated>
+        <summary type="html"><![CDATA[ &amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Release:&amp;lt;/strong&amp;gt; &amp;lt;a href="https://github.com/simonw/sqlite-utils/releases/tag/4.4"&amp;gt;sqlite-utils 4.4&amp;lt;/a&amp;gt;&amp;lt;/p&amp;gt; &amp;lt;blockquote&amp;gt;&amp;lt;p&amp;gt;&amp;lt;code&amp;gt;table.transform()&amp;lt;/code&amp;gt; and &amp;lt;code&amp;gt;table.extract()&amp;lt;/code&amp;gt; ]]></summary>
+        <content type="html"><![CDATA[ &amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Release:&amp;lt;/strong&amp;gt; &amp;lt;a href="https://github.com/simonw/sqlite-utils/releases/tag/4.4"&amp;gt;sqlite-utils 4.4&amp;lt;/a&amp;gt;&amp;lt;/p&amp;gt; &amp;lt;blockquote&amp;gt;&amp;lt;p&amp;gt;&amp;lt;code&amp;gt;table.transform()&amp;lt;/code&amp;gt; and &amp;lt;code&amp;gt;table.extract()&amp;lt;/code&amp;gt; now accept a &amp;lt;code&amp;gt;before_swap=&amp;lt;/code&amp;gt; callback. You can use this to &amp;lt;a href="https://sqlite-utils.datasette.io/en/latest/python-api.html#python-api-before-swap"&amp;gt;inspect or modify the replacement table&amp;lt;/a&amp;gt; after the rows have been copied but before it takes the place of the original. (&amp;lt;a href="https]]></content>
+        <published>2026-12-14T22:41:58.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[19 Malicious Firefox Add-ons Steal Banking Credentials From Banco do Brasil Corporate Customers | Socket]]></title>
+        <id>https://socket.dev/blog/malicious-firefox-add-ons-banco-do-brasil</id>
+        <link href="https://socket.dev/blog/malicious-firefox-add-ons-banco-do-brasil"/>
+        <updated>2026-12-14T18:54:50.924Z</updated>
+        <summary type="html"><![CDATA[19 malicious Firefox add-ons posing as bank support tools steal passwords, session cookies and one-time codes from Banco do Brasil corporate customers.]]></summary>
+        <content type="html"><![CDATA[19 malicious Firefox add-ons posing as bank support tools steal passwords, session cookies and one-time codes from Banco do Brasil corporate customers.]]></content>
+        <published>2026-12-14T18:54:50.924Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[WebKit Features for Safari 27.3 | WebKit]]></title>
+        <id>https://webkit.org/?p=18661</id>
+        <link href="https://webkit.org/blog/18661/webkit-features-for-safari-27-3/"/>
+        <updated>2026-12-14T18:00:29.000Z</updated>
+        <summary type="html"><![CDATA[Safari 27.3 arrives today with support for Temporal in JavaScript; @function, if(), attr(), random-item(), and corner-shape in CSS; and popover="hint", closedby, and interactive-widget in HTML — and m]]></summary>
+        <content type="html"><![CDATA[Safari 27.3 arrives today with support for Temporal in JavaScript; @function, if(), attr(), random-item(), and corner-shape in CSS; and popover="hint", closedby, and interactive-widget in HTML — and much more, 90 new features and 435 bug fixes in all.]]></content>
+        <category label="News"/>
+        <published>2026-12-14T18:00:29.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Vercel Agent can now clean up Vercel Flags | Vercel News]]></title>
+        <id>https://vercel.com/changelog/vercel-agent-can-now-clean-up-vercel-flags</id>
+        <link href="https://vercel.com/changelog/vercel-agent-can-now-clean-up-vercel-flags"/>
+        <updated>2026-12-14T17:18:00.000Z</updated>
+        <summary type="html"><![CDATA[can now clean up rolled-out flags by opening a pull request that removes the flag from your code.Vercel AgentRun to list stale flags with a reason for each. Then run to check whether a flag is ready t]]></summary>
+        <content type="html"><![CDATA[can now clean up rolled-out flags by opening a pull request that removes the flag from your code.Vercel AgentRun to list stale flags with a reason for each. Then run to check whether a flag is ready to remove, and add to have Vercel Agent open the pull request for you to review and merge.vercel flags stalevercel flags cleanup--vercel-agentYou can also start a cleanup from the flag page in the dashboard once a flag has served a single value in production for 3 days.Vercel Agent never merges the p]]></content>
+        <published>2026-12-14T17:18:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements | Cloudflare Blog]]></title>
+        <id>01M9KZC2XCV7V0ACEXN93AHMQF</id>
+        <link href="https://blog.cloudflare.com/terms-and-privacy-policy-update/"/>
+        <updated>2026-12-14T17:16:25.000Z</updated>
+        <summary type="html"><![CDATA[AI-driven attacks now move in minutes. We’ve updated our agreements, including to clarify how we power real-time defenses while keeping our customer privacy commitments intact.]]></summary>
+        <content type="html"><![CDATA[AI-driven attacks now move in minutes. We’ve updated our agreements, including to clarify how we power real-time defenses while keeping our customer privacy commitments intact.]]></content>
+        <author>
+            <name>Halsey Bertenthal</name>
+        </author>
+        <category label="AI"/>
+        <category label="Bots"/>
+        <category label="Legal"/>
+        <category label="Security"/>
+        <published>2026-12-14T17:16:25.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Vercel Terraform provider supports OIDC token exchange | Vercel News]]></title>
+        <id>https://vercel.com/changelog/vercel-terraform-provider-supports-oidc-token-exchange</id>
+        <link href="https://vercel.com/changelog/vercel-terraform-provider-supports-oidc-token-exchange"/>
+        <updated>2026-12-14T16:49:00.000Z</updated>
+        <summary type="html"><![CDATA[You can now run Terraform against Vercel without storing a long-lived Vercel API token. With version 5.32.1 or later, the supports exchanging an OIDC token issued to your workload, such as a GitHub Ac]]></summary>
+        <content type="html"><![CDATA[You can now run Terraform against Vercel without storing a long-lived Vercel API token. With version 5.32.1 or later, the supports exchanging an OIDC token issued to your workload, such as a GitHub Actions job, for a short-lived Vercel access token.Vercel Terraform providerTo authenticate with OIDC, create a that matches your workload and grants the permissions Terraform needs. Set in the provider and pass the OIDC token with or .Vercel CLI OIDC policyteamoidc_tokenoidc_token_file_pathSee the fo]]></content>
+        <published>2026-12-14T16:49:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Clarifying random() Cache | CSS-Tricks]]></title>
+        <id>https://css-tricks.com/?p=398198</id>
+        <link href="https://css-tricks.com/css-random-cache/"/>
+        <updated>2026-12-14T14:48:55.000Z</updated>
+        <summary type="html"><![CDATA["Cache" is a loaded dev term and we have to put on a different mental hat to unpack what it means in the context of randomly-returned values in CSS, as opposed to say, serving a cached stylesheet.Clar]]></summary>
+        <content type="html"><![CDATA["Cache" is a loaded dev term and we have to put on a different mental hat to unpack what it means in the context of randomly-returned values in CSS, as opposed to say, serving a cached stylesheet.Clarifying random() Cache originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></content>
+        <author>
+            <name>Geoff Graham</name>
+        </author>
+        <category label="Articles"/>
+        <category label="CSS functions"/>
+        <category label="random"/>
+        <published>2026-12-14T14:48:55.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Introducing Sidequest | Aikido Security's Blog]]></title>
+        <id>https://www.aikido.dev/blog/aikido-sidequest-ai-attacker-decoys</id>
+        <link href="https://www.aikido.dev/blog/aikido-sidequest-ai-attacker-decoys"/>
+        <updated>2026-12-14T14:11:00.000Z</updated>
+        <summary type="html"><![CDATA[Aikido Sidequest feeds AI attackers fake leads like leaked .env files and exposed git repos, so automated probes burn their time and tokens on decoys.Category: Company Updates]]></summary>
+        <content type="html"><![CDATA[Aikido Sidequest feeds AI attackers fake leads like leaked .env files and exposed git repos, so automated probes burn their time and tokens on decoys.Category: Company Updates]]></content>
+        <published>2026-12-14T14:11:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Programmable Flow Protection is now generally available | Cloudflare Blog]]></title>
+        <id>01M9KRMJE5AXC1NN572CAWY64K</id>
+        <link href="https://blog.cloudflare.com/programmable-flow-protection-ga/"/>
+        <updated>2026-12-14T14:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Programmable Flow Protection is now GA for Magic Transit, letting you filter custom UDP traffic with C programs verified via pfp-verifier. Test logic locally, replay PCAPs, and roll out rules safely f]]></summary>
+        <content type="html"><![CDATA[Programmable Flow Protection is now GA for Magic Transit, letting you filter custom UDP traffic with C programs verified via pfp-verifier. Test logic locally, replay PCAPs, and roll out rules safely for gaming, media, QUIC, and VPNs.]]></content>
+        <author>
+            <name>Massi Gori</name>
+        </author>
+        <category label="Developers"/>
+        <category label="eBPF"/>
+        <category label="Magic Transit"/>
+        <category label="UDP"/>
+        <published>2026-12-14T14:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Key-Value Storage in Cloudflare Workers | Master.dev Blog RSS Feed]]></title>
+        <id>https://blog.master.dev/?p=12476</id>
+        <link href="https://blog.master.dev/key-value-storage-in-cloudflare-workers/"/>
+        <updated>2026-12-14T13:58:48.000Z</updated>
+        <summary type="html"><![CDATA[Cloudflare's KV storage gives Workers a globally available, low-latency way to look up values by key. Here's how to set it up, read and write values, keep the worker alive with waitUntil, and where ev]]></summary>
+        <content type="html"><![CDATA[Cloudflare's KV storage gives Workers a globally available, low-latency way to look up values by key. Here's how to set it up, read and write values, keep the worker alive with waitUntil, and where eventual consistency makes it the wrong tool.The post Key-Value Storage in Cloudflare Workers appeared first on Master.dev Blog.]]></content>
+        <author>
+            <name>Adam Rackis</name>
+        </author>
+        <category label="Blog Post"/>
+        <category label="Cloudflare"/>
+        <category label="Cloudflare Workers"/>
+        <category label="Storage"/>
+        <published>2026-12-14T13:58:48.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Test connections from Secure Compute networks | Vercel News]]></title>
+        <id>https://vercel.com/changelog/test-connections-from-secure-compute-networks</id>
+        <link href="https://vercel.com/changelog/test-connections-from-secure-compute-networks"/>
+        <updated>2026-12-14T13:00:00.000Z</updated>
+        <summary type="html"><![CDATA[You can now run DNS resolution and TCP connection tests on your network directly from the Vercel dashboard.Secure ComputePreviously, you had to deploy a workload inside your Secure Compute network to ]]></summary>
+        <content type="html"><![CDATA[You can now run DNS resolution and TCP connection tests on your network directly from the Vercel dashboard.Secure ComputePreviously, you had to deploy a workload inside your Secure Compute network to check whether it could reach a service. Now, when you start a test in the dashboard, Vercel runs it from each of the selected network's two private subnets. The subnets are in different Availability Zones, and you get a result from each.You can test a public host or a private service. For example, a]]></content>
+        <published>2026-12-14T13:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The Bun Lockfile Gap: When CI Passes With the Old Version | Nicolas Charpentier's Blog]]></title>
+        <id>https://charpeni.com/blog/the-bun-lockfile-gap-when-ci-passes-with-the-old-version</id>
+        <link href="https://charpeni.com/blog/the-bun-lockfile-gap-when-ci-passes-with-the-old-version"/>
+        <updated>2026-12-14T12:00:00.000Z</updated>
+        <summary type="html"><![CDATA[I updated a formatter and both apps passed CI. Then I realized they were still installing the old version.]]></summary>
+        <content type="html"><![CDATA[I updated a formatter and both apps passed CI. Then I realized they were still installing the old version.]]></content>
+        <author>
+            <name>Nicolas Charpentier</name>
+        </author>
+        <category label="bun"/>
+        <category label="dependencies"/>
+        <category label="tooling"/>
+        <category label="ci"/>
+        <published>2026-12-14T12:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Search logs across Vercel projects | Vercel News]]></title>
+        <id>https://vercel.com/changelog/search-your-team-s-logs-across-every-project-in-one-place</id>
+        <link href="https://vercel.com/changelog/search-your-team-s-logs-across-every-project-in-one-place"/>
+        <updated>2026-12-14T10:54:00.000Z</updated>
+        <summary type="html"><![CDATA[You can now search and inspect logs across all projects you have access to, right from your team dashboard.The updated includes runtime logs from Vercel Functions and , function invocations, and CDN r]]></summary>
+        <content type="html"><![CDATA[You can now search and inspect logs across all projects you have access to, right from your team dashboard.The updated includes runtime logs from Vercel Functions and , function invocations, and CDN requests.Logs tabDaemonsYou can also use in the Vercel CLI to view recent runtime logs across projects.vercel logs --allAvailable now on all plans. Read the to get started.Runtime Logs docsRead more]]></content>
+        <published>2026-12-14T10:54:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[New to the web platform in November | web.dev: Blog]]></title>
+        <id>https://web.dev/blog/web-platform-11-2026?hl=en</id>
+        <link href="https://web.dev/blog/web-platform-11-2026"/>
+        <updated>2026-12-14T08:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Discover some of the interesting features that have landed in stable and beta web browsers during November 2026.]]></summary>
+        <content type="html"><![CDATA[Discover some of the interesting features that have landed in stable and beta web browsers during November 2026.]]></content>
+        <published>2026-12-14T08:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Builds now finish 8s faster at P99 | Vercel News]]></title>
+        <id>https://vercel.com/changelog/builds-now-finish-8s-faster-at-p99</id>
+        <link href="https://vercel.com/changelog/builds-now-finish-8s-faster-at-p99"/>
+        <updated>2026-12-14T07:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Builds on Vercel now finish 600ms faster on average, 900ms faster at P90, and 8s faster at P99.We optimized the filesystem layout inside build containers to avoid unnecessary file copying. Projects wi]]></summary>
+        <content type="html"><![CDATA[Builds on Vercel now finish 600ms faster on average, 900ms faster at P90, and 8s faster at P99.We optimized the filesystem layout inside build containers to avoid unnecessary file copying. Projects with larger build outputs see the biggest time savings. For Vercel’s documentation site, for example, this reduced production build times by 1 minute 25 seconds.The improvement applies automatically across all plans. If your custom build scripts hardcode or , replace those references with paths relati]]></content>
+        <published>2026-12-14T07:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[DEF CON 34 CTF Finals参加レポート | LINEヤフー Tech Blog (LY Corporation Tech Blog]]></title>
+        <id>https://techblog.lycorp.co.jp/ja/20261214b</id>
+        <link href="https://techblog.lycorp.co.jp/ja/20261214b"/>
+        <updated>2026-12-14T02:00:00.000Z</updated>
+        <summary type="html"><![CDATA[はじめにこんにちは。LINEヤフー株式会社でサービスのセキュリティ診断と脆弱性分析を担当しているKim Jonghwan、Yang Sungjo、Lim Hongryeolです。私たちは今年、合同チー...]]></summary>
+        <content type="html"><![CDATA[はじめにこんにちは。LINEヤフー株式会社でサービスのセキュリティ診断と脆弱性分析を担当しているKim Jonghwan、Yang Sungjo、Lim Hongryeolです。私たちは今年、合同チー...]]></content>
+        <published>2026-12-14T02:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[LIFF（LINE Front-end Framework）browserのWebView再利用と「ホームへ戻る」導線設計 | LINEヤフー Tech Blog (LY Corporation Tech Blog]]></title>
+        <id>https://techblog.lycorp.co.jp/ja/20261214c</id>
+        <link href="https://techblog.lycorp.co.jp/ja/20261214c"/>
+        <updated>2026-12-14T02:00:00.000Z</updated>
+        <summary type="html"><![CDATA[こんにちは。LINE iOSアプリでLINEミニアプリの開発を担当している森久保です。LINEミニアプリには、商品の注文、予約、ゲームなど、途中の操作状態に意味があるサービスが数多くあります。例えば、...]]></summary>
+        <content type="html"><![CDATA[こんにちは。LINE iOSアプリでLINEミニアプリの開発を担当している森久保です。LINEミニアプリには、商品の注文、予約、ゲームなど、途中の操作状態に意味があるサービスが数多くあります。例えば、...]]></content>
+        <published>2026-12-14T02:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Help us fund ESLint's next chapter | ESLint Blog]]></title>
+        <id>https://eslint.org/blog/2026/12/fundraising-for-eslint-roadmap/</id>
+        <link href="https://eslint.org/blog/2026/12/fundraising-for-eslint-roadmap/"/>
+        <updated>2026-12-14T00:00:00.000Z</updated>
+        <published>2026-12-14T00:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[3 Mental Models for Agentic Engineering | Jad Joubran]]></title>
+        <id>https://jadjoubran.io/blog/agentic-engineering-mental-models</id>
+        <link href="https://jadjoubran.io/blog/agentic-engineering-mental-models"/>
+        <updated>2026-12-14T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Three mental models to drastically improve the quality of the code you get from AI agents, without losing control of your source code.]]></summary>
+        <content type="html"><![CDATA[Three mental models to drastically improve the quality of the code you get from AI agents, without losing control of your source code.]]></content>
+        <published>2026-12-14T00:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AI時代の開発生産性ダッシュボードを作ってみた | カミナシ エンジニアブログ]]></title>
+        <id>https://kaminashi-developer.hatenablog.jp/entry/ai-productivity-dashboard</id>
+        <link href="https://kaminashi-developer.hatenablog.jp/entry/ai-productivity-dashboard"/>
+        <updated>2026-12-14T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[こんにちは。息子と「ジングルベール、ジングルベール、鈴が鳴る〜♫」を歌っていた途中で「ベルは鳴らんのか〜い」と突っ込んでいた daipresents です。ベルと鈴は同じものをさしてますか？ さてさて、昨今のAI事情を鑑みますと、これまで見てきたチームの生産性といった指標が使いにくくなってきたように感じています。そこで、AI開発組織の情報や、有名人・有名企業の動向等を調べ、今風な開発生産性ダッシュ]]></summary>
+        <content type="html"><![CDATA[こんにちは。息子と「ジングルベール、ジングルベール、鈴が鳴る〜♫」を歌っていた途中で「ベルは鳴らんのか〜い」と突っ込んでいた daipresents です。ベルと鈴は同じものをさしてますか？ さてさて、昨今のAI事情を鑑みますと、これまで見てきたチームの生産性といった指標が使いにくくなってきたように感じています。そこで、AI開発組織の情報や、有名人・有名企業の動向等を調べ、今風な開発生産性ダッシュボードを作ってみました。 きっかけ もともとは、定期的なレポートでデプロイ数やPR数、リードタイム等を見ていました。 デプロイ数やリードタイムのダッシュボード。もう使っておらず。データはこちらもダミー…]]></content>
+        <published>2026-12-14T00:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[DeepSeek V4.1 Flash 1214 now available on AI Gateway | Vercel News]]></title>
+        <id>https://vercel.com/changelog/deepseek-v4-1-flash-1214-now-available-on-ai-gateway</id>
+        <link href="https://vercel.com/changelog/deepseek-v4-1-flash-1214-now-available-on-ai-gateway"/>
+        <updated>2026-12-14T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[is now available on AI Gateway. The December 14 update improves coding, computer use, and multi-step agent workflows.DeepSeek V4.1 Flash 1214The model supports parallel tool calls, allowing an agent t]]></summary>
+        <content type="html"><![CDATA[is now available on AI Gateway. The December 14 update improves coding, computer use, and multi-step agent workflows.DeepSeek V4.1 Flash 1214The model supports parallel tool calls, allowing an agent to request several operations in one turn. Compared with Flash 1017, DeepSeek reports shorter end-to-end task times with similar output lengths. Computer use requires an agent harness, computer-control tools, and the appropriate permissions.Zero Data Retention is available through some providers. See]]></content>
+        <published>2026-12-14T00:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13) | Simon Willison's Weblog]]></title>
+        <id>https://simonwillison.net/2026/Dec/13/shot-scraper-video/</id>
+        <link href="https://simonwillison.net/2026/Dec/13/shot-scraper-video/"/>
+        <updated>2026-12-13T23:45:15.000Z</updated>
+        <summary type="html"><![CDATA[ &amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;&amp;lt;a href="https://www.youtube.com/watch?v=jvSoHC_Phfg"&amp;gt;shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)&amp;lt;/a&amp;gt;&amp;lt;/strong&amp;gt;&amp;lt;/p&amp;gt;Earlier this year I added the &amp;lt;]]></summary>
+        <content type="html"><![CDATA[ &amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;&amp;lt;a href="https://www.youtube.com/watch?v=jvSoHC_Phfg"&amp;gt;shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)&amp;lt;/a&amp;gt;&amp;lt;/strong&amp;gt;&amp;lt;/p&amp;gt;Earlier this year I added the &amp;lt;code&amp;gt;shot-scraper video&amp;lt;/code&amp;gt; command to my &amp;lt;a href="https://shot-scraper.datasette.io/"&amp;gt;shot-scraper&amp;lt;/a&amp;gt; CLI tool for taking screenshots and interacting with web pages from the terminal.&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;&amp;lt;a href="https://shot-scraper.datasette.io/en/stable/video.html"&amp;gt;shot-scraper video&amp;lt;/a&amp;gt; uses a YAML forma]]></content>
+        <published>2026-12-13T23:45:15.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[GPT-6.3 Astra is a beast at video creation and 3D modeling | Simon Willison's Weblog]]></title>
+        <id>https://simonwillison.net/2026/Dec/13/astra-is-a-beast/</id>
+        <link href="https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"/>
+        <updated>2026-12-13T22:16:51.000Z</updated>
+        <summary type="html"><![CDATA[ &amp;lt;p&amp;gt;It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's &amp;lt;a href="https://openai.com/index/introducing-gpt]]></summary>
+        <content type="html"><![CDATA[ &amp;lt;p&amp;gt;It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's &amp;lt;a href="https://openai.com/index/introducing-gpt-6-3-astra/"&amp;gt;new GPT-6.3 Astra&amp;lt;/a&amp;gt; is its talent for 2D and 3D animation and modeling.&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;I'll share some of my own experiments and dig into how it achieved these results.&amp;lt;/p&amp;gt;&amp;lt;h4 id="2d-animated-ai-mega-slop"&amp;gt;2D animated AI mega-slop&amp;lt;/h4&amp;gt;&amp;lt;p&amp;gt;Matthew Berman &amp;lt;a href="https://twitter.com/matthewberma]]></content>
+        <published>2026-12-13T22:16:51.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12) | Simon Willison's Weblog]]></title>
+        <id>https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/</id>
+        <link href="https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/"/>
+        <updated>2026-12-12T23:54:53.000Z</updated>
+        <summary type="html"><![CDATA[ &amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;&amp;lt;a href="https://www.youtube.com/watch?v=f6HoRQdFVXw"&amp;gt;Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)&amp;lt;/a&amp;gt;&amp;lt;/strong&amp;gt;&amp;lt;/p&amp;gt;This video introduce]]></summary>
+        <content type="html"><![CDATA[ &amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;&amp;lt;a href="https://www.youtube.com/watch?v=f6HoRQdFVXw"&amp;gt;Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)&amp;lt;/a&amp;gt;&amp;lt;/strong&amp;gt;&amp;lt;/p&amp;gt;This video introduces the brand new &amp;lt;a href="https://github.com/datasette/datasette-auth-atproto"&amp;gt;datasette-auth-atproto&amp;lt;/a&amp;gt; plugin for Datasette, which adds the ability to "Sign in with Bluesky", or any other AT Protocol identity, to your Datasette instance.&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;Unlike &amp;lt;a href="https://github.com/simonw/datasette-au]]></content>
+        <published>2026-12-12T23:54:53.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[datasette-auth-atproto 0.1 | Simon Willison's Weblog]]></title>
+        <id>https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/</id>
+        <link href="https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/"/>
+        <updated>2026-12-12T23:35:39.000Z</updated>
+        <summary type="html"><![CDATA[ &amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Release:&amp;lt;/strong&amp;gt; &amp;lt;a href="https://github.com/datasette/datasette-auth-atproto/releases/tag/0.1"&amp;gt;datasette-auth-atproto 0.1&amp;lt;/a&amp;gt;&amp;lt;/p&amp;gt; &amp;lt;p&amp;gt;A new authentication plugin for Datasette, and the su]]></summary>
+        <content type="html"><![CDATA[ &amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Release:&amp;lt;/strong&amp;gt; &amp;lt;a href="https://github.com/datasette/datasette-auth-atproto/releases/tag/0.1"&amp;gt;datasette-auth-atproto 0.1&amp;lt;/a&amp;gt;&amp;lt;/p&amp;gt; &amp;lt;p&amp;gt;A new authentication plugin for Datasette, and the subject of &amp;lt;a href="https://github.com/datasette/datasette-auth-atproto"&amp;gt;today's advent video&amp;lt;/a&amp;gt;. It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier.&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;The experience feels a lot like OpenAI, even to the point of using a URL-like ident]]></content>
+        <published>2026-12-12T23:35:39.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Poor man’s dynamic derivations | Farid Zakaria’s Blog]]></title>
+        <id>https://fzakaria.com/2026/12/12/poor-mans-dynamic-derivations</id>
+        <link href="https://fzakaria.com/2026/12/12/poor-mans-dynamic-derivations"/>
+        <updated>2026-12-12T18:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Traditional Nix is all about derivations: pure functions from inputs to outputs. We refer to such systems as Applicative build systems, following the Build Systems à la Carte paper: you can compose de]]></summary>
+        <content type="html"><![CDATA[Traditional Nix is all about derivations: pure functions from inputs to outputs. We refer to such systems as Applicative build systems, following the Build Systems à la Carte paper: you can compose derivations, but you cannot have the structure of the build graph depend on the results of builds.1 Technically the paper classifies Nix as a Monadic build system with import-from-derivation, but in practice it behaves as an Applicative build system since Nixpkgs disables that feature. &amp;amp;#8617;]]></content>
+        <published>2026-12-12T18:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Top 7 Microsoft Defender for Cloud alternatives in 2026 | Aikido Security's Blog]]></title>
+        <id>https://www.aikido.dev/blog/microsoft-defender-alternatives</id>
+        <link href="https://www.aikido.dev/blog/microsoft-defender-alternatives"/>
+        <updated>2026-12-12T16:53:00.000Z</updated>
+        <summary type="html"><![CDATA[Compare seven Microsoft Defender for Cloud alternatives for container fixes, patched images and runtime protection, with clear deployment trade-offs.Category: DevSec Tools &amp;amp; Comparisons]]></summary>
+        <content type="html"><![CDATA[Compare seven Microsoft Defender for Cloud alternatives for container fixes, patched images and runtime protection, with clear deployment trade-offs.Category: DevSec Tools &amp;amp; Comparisons]]></content>
+        <published>2026-12-12T16:53:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Top Echo.ai alternatives for hardened container images in 2026  | Aikido Security's Blog]]></title>
+        <id>https://www.aikido.dev/blog/echo-alternatives</id>
+        <link href="https://www.aikido.dev/blog/echo-alternatives"/>
+        <updated>2026-12-12T15:41:00.000Z</updated>
+        <summary type="html"><![CDATA[Compare the top Echo alternatives in 2026, from tools that patch the base images you already run to hardened catalogs you'd migrate onto.Category: DevSec Tools &amp;amp; Comparisons]]></summary>
+        <content type="html"><![CDATA[Compare the top Echo alternatives in 2026, from tools that patch the base images you already run to hardened catalogs you'd migrate onto.Category: DevSec Tools &amp;amp; Comparisons]]></content>
+        <published>2026-12-12T15:41:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Secure Registry Now Supports the Terraform Registry: Protect Your Infrastructure from Compromised Providers and Modules  | Step Security Blog]]></title>
+        <id>https://www.stepsecurity.io/blog/secure-registry-now-supports-the-terraform-registry-protect-your-infrastructure-from-compromised-providers-and-modules</id>
+        <link href="https://www.stepsecurity.io/blog/secure-registry-now-supports-the-terraform-registry-protect-your-infrastructure-from-compromised-providers-and-modules"/>
+        <updated>2026-12-12T03:32:07.000Z</updated>
+        <summary type="html"><![CDATA[Secure Registry now supports the Terraform Registry. Protect your infrastructure from compromised providers and modules with cooldown and block list controls.]]></summary>
+        <content type="html"><![CDATA[Secure Registry now supports the Terraform Registry. Protect your infrastructure from compromised providers and modules with cooldown and block list controls.]]></content>
+        <published>2026-12-12T03:32:07.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) | Simon Willison's Weblog]]></title>
+        <id>https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/</id>
+        <link href="https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/"/>
+        <updated>2026-12-11T23:52:35.000Z</updated>
+        <summary type="html"><![CDATA[ &amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;&amp;lt;a href="https://www.youtube.com/watch?v=3t8vW4eu6eM"&amp;gt;Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)&amp;lt;/a&amp;gt;&amp;lt;/strong&amp;gt;&amp;lt;/p&amp;gt;The &amp;lt;a href="https://]]></summary>
+        <content type="html"><![CDATA[ &amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;&amp;lt;a href="https://www.youtube.com/watch?v=3t8vW4eu6eM"&amp;gt;Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)&amp;lt;/a&amp;gt;&amp;lt;/strong&amp;gt;&amp;lt;/p&amp;gt;The &amp;lt;a href="https://github.com/simonw/datasette-graphql"&amp;gt;datasette-graphql&amp;lt;/a&amp;gt; plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in SQLite.&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;The &amp;lt;a href="https://github.com/simonw/datasette-graphql/releases/tag/3.2a0"&amp;gt;latest release&amp;lt;/a&amp;gt; of that plugin adds support for &amp;lt;a]]></content>
+        <published>2026-12-11T23:52:35.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Zotero MCP Server Compromise Delivers Malfunctioning Windows and macOS Malware | Socket]]></title>
+        <id>https://socket.dev/blog/zotero-mcp-compromise</id>
+        <link href="https://socket.dev/blog/zotero-mcp-compromise"/>
+        <updated>2026-12-11T22:14:47.608Z</updated>
+        <summary type="html"><![CDATA[A compromised Zotero MCP server release on PyPI delivers Windows and macOS malware. Dynamic analysis reveals why both payloads failed to execute as intended.]]></summary>
+        <content type="html"><![CDATA[A compromised Zotero MCP server release on PyPI delivers Windows and macOS malware. Dynamic analysis reveals why both payloads failed to execute as intended.]]></content>
+        <published>2026-12-11T22:14:47.608Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[QEMU is wasting your time | Farid Zakaria’s Blog]]></title>
+        <id>https://fzakaria.com/2026/12/11/qemu-is-wasting-your-time</id>
+        <link href="https://fzakaria.com/2026/12/11/qemu-is-wasting-your-time"/>
+        <updated>2026-12-11T18:00:00.000Z</updated>
+        <summary type="html"><![CDATA[NixOS tests are one of the best parts of nixpkgs and heavily underutilized. You can define tests based on a set of declarative NixOS configurations and use a Python shell to interact with them through]]></summary>
+        <content type="html"><![CDATA[NixOS tests are one of the best parts of nixpkgs and heavily underutilized. You can define tests based on a set of declarative NixOS configurations and use a Python shell to interact with them through QEMU as the backend. It’s like Docker Compose but good.]]></content>
+        <published>2026-12-11T18:00:00.000Z</published>
+    </entry>
+</feed>
