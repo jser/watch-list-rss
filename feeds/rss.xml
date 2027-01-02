@@ -1,0 +1,568 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom">
+    <channel>
+        <title>JSer.info Watch List</title>
+        <link>https://jser.info/watch-list-rss/</link>
+        <description>JSer.infoの情報源となるサイトをまとめたRSSフィード</description>
+        <lastBuildDate>Sat, 02 Jan 2027 15:59:02 GMT</lastBuildDate>
+        <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
+        <generator>jser/watch-list-rss</generator>
+        <language>ja</language>
+        <image>
+            <title>JSer.info Watch List</title>
+            <url>https://jser.info/watch-list-rss/images/icon.png</url>
+            <link>https://jser.info/watch-list-rss/</link>
+        </image>
+        <copyright>jser/watch-list-rss</copyright>
+        <atom:link href="https://jser.info/watch-list-rss/feeds/rss.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[Dagster Supply Chain Attack: 16 Compromised PyPI Packages Steal Credentials on Python Startup | Step Security Blog]]></title>
+            <link>https://www.stepsecurity.io/blog/dagster-supply-chain-attack</link>
+            <guid>https://www.stepsecurity.io/blog/dagster-supply-chain-attack</guid>
+            <pubDate>Sat, 02 Jan 2027 15:10:55 GMT</pubDate>
+            <enclosure length="0" type="png" url="https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b390a76433c92b85b657625_Dagster%20PyPI%20Hero.png"/>
+        </item>
+        <item>
+            <title><![CDATA[ProjectDiscovery CI Compromise: Leaked Token, Backdoored GitHub Actions and Signed Probe Templates | Step Security Blog]]></title>
+            <link>https://www.stepsecurity.io/blog/projectdiscovery-ci-credential-exposure-ongoing</link>
+            <guid>https://www.stepsecurity.io/blog/projectdiscovery-ci-credential-exposure-ongoing</guid>
+            <pubDate>Sat, 02 Jan 2027 10:53:54 GMT</pubDate>
+            <description><![CDATA[ProjectDiscovery CI compromise: timeline, affected GitHub Actions and nuclei templates, and which secrets to rotate.]]></description>
+            <content:encoded><![CDATA[ProjectDiscovery CI compromise: timeline, affected GitHub Actions and nuclei templates, and which secrets to rotate.]]></content:encoded>
+            <enclosure length="0" type="png" url="https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b375c8e80a853e86a02c578_6b375c828fe44c470e7e64e4_projectdiscovery-cover-v2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[No more trivial problems | Simon Willison's Weblog]]></title>
+            <link>https://simonwillison.net/2027/Jan/2/trivial/</link>
+            <guid>https://simonwillison.net/2027/Jan/2/trivial/</guid>
+            <pubDate>Sat, 02 Jan 2027 09:01:52 GMT</pubDate>
+            <description><![CDATA[ &amp;lt;p&amp;gt;I used to joke that if a programmer said something was "trivial" it meant they knew how to build it, and "non-trivial" meant they did not know how to build it.&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;Sadly that joke doesn't work s]]></description>
+            <content:encoded><![CDATA[ &amp;lt;p&amp;gt;I used to joke that if a programmer said something was "trivial" it meant they knew how to build it, and "non-trivial" meant they did not know how to build it.&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;Sadly that joke doesn't work so well any more, because &amp;lt;a href="https://simonwillison.net/2027/Jan/1/2026-in-llms/#imagination-class-models"&amp;gt;imagination-class models&amp;lt;/a&amp;gt; make almost everything "trivial" by that definition.&amp;lt;/p&amp;gt; &amp;lt;p&amp;gt;Tags: &amp;lt;a href="https://simonwillison.net/tags/programming"&amp;gt;programming&amp;lt;/a&amp;gt;, &amp;lt;a href="https://simonwi]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[2026 in LLMs: The year of tools in a loop | Simon Willison's Weblog]]></title>
+            <link>https://simonwillison.net/2027/Jan/1/2026-in-llms/</link>
+            <guid>https://simonwillison.net/2027/Jan/1/2026-in-llms/</guid>
+            <pubDate>Fri, 01 Jan 2027 23:58:18 GMT</pubDate>
+            <description><![CDATA[ &amp;lt;p&amp;gt;2026 was an extraordinary year for LLMs. The AI labs found a business model which scored Anthropic a trillion dollar IPO. Agents are a useful category of software now. The practice of software dev]]></description>
+            <content:encoded><![CDATA[ &amp;lt;p&amp;gt;2026 was an extraordinary year for LLMs. The AI labs found a business model which scored Anthropic a trillion dollar IPO. Agents are a useful category of software now. The practice of software development has been transformed almost beyond recognition - saying that 95% of your code was written by AI is no longer surprising. Deep Blue came for mathematics, cryptography, and game development. We're seeing the first glimpses of Recursive Self-Improvement. It's a &amp;lt;em&amp;gt;lot&amp;lt;/em&amp;gt;.&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;This post is]]></content:encoded>
+            <enclosure length="0" type="webp" url="https://static.simonwillison.net/static/2027/imagination-class-models.webp"/>
+        </item>
+        <item>
+            <title><![CDATA[Animating a Navigational “Notch” | Master.dev Blog RSS Feed]]></title>
+            <link>https://blog.master.dev/animating-a-navigational-notch/</link>
+            <guid>https://blog.master.dev/?p=12671</guid>
+            <pubDate>Fri, 01 Jan 2027 16:53:47 GMT</pubDate>
+            <description><![CDATA[Imagine a bar shape with a notch smoothly carved out of it. Just for the looks of it, really. Then we'll animate its position with as much smarts as we can.The post Animating a Navigational “Notch” ap]]></description>
+            <content:encoded><![CDATA[Imagine a bar shape with a notch smoothly carved out of it. Just for the looks of it, really. Then we'll animate its position with as much smarts as we can.The post Animating a Navigational “Notch” appeared first on Master.dev Blog.]]></content:encoded>
+            <category>Blog Post</category>
+            <category>@property</category>
+            <category>Animation</category>
+            <category>border-shape</category>
+            <category>CSS</category>
+            <category>Custom Properties</category>
+            <category>shape()</category>
+            <enclosure length="0" type="image//wp-json/social-image-generator/v1/image/12671" height="630" url="https://blog.master.dev/wp-json/social-image-generator/v1/image/12671" width="1200"/>
+        </item>
+        <item>
+            <title><![CDATA[Malicious MCP Packages on PyPI and npm: Two Wallet Stealer Campaigns Within 48 Hours | Step Security Blog]]></title>
+            <link>https://www.stepsecurity.io/blog/malicious-mcp-packages-pypi-two-wallet-stealer-campaigns</link>
+            <guid>https://www.stepsecurity.io/blog/malicious-mcp-packages-pypi-two-wallet-stealer-campaigns</guid>
+            <pubDate>Fri, 01 Jan 2027 09:44:49 GMT</pubDate>
+            <description><![CDATA[23 malicious MCP packages on PyPI and npm steal crypto wallets and developer secrets. Package list, IOCs, and how to respond.]]></description>
+            <content:encoded><![CDATA[23 malicious MCP packages on PyPI and npm steal crypto wallets and developer secrets. Package list, IOCs, and how to respond.]]></content:encoded>
+            <enclosure length="0" type="png" url="https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b37354779986650c353a3c0_6b3734c3814c871e2f8f6e05_mcp-wallet-stealers-cover.png"/>
+        </item>
+        <item>
+            <title><![CDATA[Quoting Ben Collins | Simon Willison's Weblog]]></title>
+            <link>https://simonwillison.net/2027/Jan/1/ben-collins/</link>
+            <guid>https://simonwillison.net/2027/Jan/1/ben-collins/</guid>
+            <pubDate>Fri, 01 Jan 2027 01:39:12 GMT</pubDate>
+            <description><![CDATA[ &amp;lt;blockquote cite="https://bsky.app/profile/bencollins.bsky.social/post/3n5z27sjnvc2q"&amp;gt;&amp;lt;p&amp;gt;The best New Years Resolution I ever had was the year when I vowed if an article, song, joke, painting, TV sho]]></description>
+            <content:encoded><![CDATA[ &amp;lt;blockquote cite="https://bsky.app/profile/bencollins.bsky.social/post/3n5z27sjnvc2q"&amp;gt;&amp;lt;p&amp;gt;The best New Years Resolution I ever had was the year when I vowed if an article, song, joke, painting, TV show, movie, or anything moved me in some new or real way, I'd make a real effort to reach out to that person and let them know it made my life better. Many responded. It always made their day. &amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;A lot of people assume people making stuff are constantly getting drowned in compliments. It's actuall]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[River-1-Base now available on AI Gateway | Vercel News]]></title>
+            <link>https://vercel.com/changelog/river-1-base-now-available-on-ai-gateway</link>
+            <guid>https://vercel.com/changelog/river-1-base-now-available-on-ai-gateway</guid>
+            <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+            <description><![CDATA[is now available on AI Gateway and is 50% off through January 8, 2027. It is an open-weight pretrained base model with 2.66T total parameters, 52.8B of them active per token, and a native 1M-token con]]></description>
+            <content:encoded><![CDATA[is now available on AI Gateway and is 50% off through January 8, 2027. It is an open-weight pretrained base model with 2.66T total parameters, 52.8B of them active per token, and a native 1M-token context window. River trained it with a focus on code, math, science, and long documents.River-1-Base from River AIRiver-1-Base has no instruction tuning, so it continues the text you send rather than following instructions. Start a document or function and let the model finish it. It does not support ]]></content:encoded>
+            <enclosure length="0" type="png" url="https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/4VdvjOOI1azyaXeWnbUUrh/5487eac95db7f7e09894457985ea01ea/image.png"/>
+        </item>
+        <item>
+            <title><![CDATA[unkernel | Simon Willison's Weblog]]></title>
+            <link>https://simonwillison.net/2026/Dec/31/unkernel/</link>
+            <guid>https://simonwillison.net/2026/Dec/31/unkernel/</guid>
+            <pubDate>Thu, 31 Dec 2026 23:47:39 GMT</pubDate>
+            <description><![CDATA[ &amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;&amp;lt;a href="https://github.com/pithings/unkernel"&amp;gt;unkernel&amp;lt;/a&amp;gt;&amp;lt;/strong&amp;gt;&amp;lt;/p&amp;gt;unkernel describes itself as "a real Linux kernel, compiled to WebAssembly". It's a new project from &amp;lt;a href="https:]]></description>
+            <content:encoded><![CDATA[ &amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;&amp;lt;a href="https://github.com/pithings/unkernel"&amp;gt;unkernel&amp;lt;/a&amp;gt;&amp;lt;/strong&amp;gt;&amp;lt;/p&amp;gt;unkernel describes itself as "a real Linux kernel, compiled to WebAssembly". It's a new project from &amp;lt;a href="https://github.com/pi0"&amp;gt;Pooya Parsa&amp;lt;/a&amp;gt;, who has serious open source credentials as maintainer/creator of &amp;lt;a href="https://nitro.build/"&amp;gt;Nitro&amp;lt;/a&amp;gt;, &amp;lt;a href="https://h3.dev/"&amp;gt;H3&amp;lt;/a&amp;gt;, and &amp;lt;a href="https://github.com/unjs"&amp;gt;UnJS&amp;lt;/a&amp;gt;.&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;I've previously experimented with &amp;lt;a href=""&amp;gt;v86&amp;lt;/a&amp;gt; for running Linux]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[Grok 5 and River-1-Base | Simon Willison's Weblog]]></title>
+            <link>https://simonwillison.net/2026/Dec/31/grok-5-river-1/</link>
+            <guid>https://simonwillison.net/2026/Dec/31/grok-5-river-1/</guid>
+            <pubDate>Thu, 31 Dec 2026 23:33:36 GMT</pubDate>
+            <description><![CDATA[ &amp;lt;p&amp;gt;It's the last day of 2026 and two separate labs are rushing out one last model.&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;SpaceX Super Intelligence (they embraced the &amp;lt;a href="https://simonwillison.net/2026/Nov/2/census-bureau-super]]></description>
+            <content:encoded><![CDATA[ &amp;lt;p&amp;gt;It's the last day of 2026 and two separate labs are rushing out one last model.&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;SpaceX Super Intelligence (they embraced the &amp;lt;a href="https://simonwillison.net/2026/Nov/2/census-bureau-super-intelligence/"&amp;gt;"SI" embarrassment&amp;lt;/a&amp;gt; by renaming from SpaceXSI earlier this year - the name switched in their Terms of Service &amp;lt;a href="https://spacexsi.com/legal/terms-of-service/previous-2026-10-12"&amp;gt;on October 12th&amp;lt;/a&amp;gt;) just &amp;lt;a href="https://spacexsi.com/news/grok-5"&amp;gt;announced Grok 5&amp;lt;/a&amp;gt;.&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;]]></content:encoded>
+            <enclosure length="0" type="webp" url="https://static.simonwillison.net/static/2026/grok-5-pelican.webp"/>
+        </item>
+        <item>
+            <title><![CDATA[Next.js: fast on paper, slow in the field | Web Performance Calendar]]></title>
+            <link>https://calendar.perfplanet.com/2026/next-js-fast-on-paper-slow-in-the-field/</link>
+            <guid>https://calendar.perfplanet.com/?p=3244</guid>
+            <pubDate>Thu, 31 Dec 2026 23:15:42 GMT</pubDate>
+            <description><![CDATA[Only 35% of Next.js sites have good Core Web Vitals. For comparison, 53% of all sites do. If you look at the top 100k sites only, the gap is 24% against 42%. That number surprised me enough to dig int]]></description>
+            <content:encoded><![CDATA[Only 35% of Next.js sites have good Core Web Vitals. For comparison, 53% of all sites do. If you look at the top 100k sites only, the gap is 24% against 42%. That number surprised me enough to dig into it. Next.js ships with an impressive list of performance features: static generation, image and script […]]]></content:encoded>
+            <category>performance</category>
+            <enclosure length="0" type="png" url="https://calendar.perfplanet.com/wp-content/uploads/2026/12/og-e.png"/>
+        </item>
+        <item>
+            <title><![CDATA[Client performance in the age of AI | Web Performance Calendar]]></title>
+            <link>https://calendar.perfplanet.com/2026/client-performance-in-the-age-of-ai/</link>
+            <guid>https://calendar.perfplanet.com/?p=3242</guid>
+            <pubDate>Thu, 31 Dec 2026 23:00:52 GMT</pubDate>
+            <description><![CDATA[Keeping websites and apps loading and running smoothly is a perennial challenge and is essential for creating a great experience for our users and keeping them coming back. AI has changed the way we w]]></description>
+            <content:encoded><![CDATA[Keeping websites and apps loading and running smoothly is a perennial challenge and is essential for creating a great experience for our users and keeping them coming back. AI has changed the way we work, and it can feel like everything is new, performance problems included. So, what’s making performance even harder in the Age […]]]></content:encoded>
+            <category>performance</category>
+            <enclosure length="0" type="png" url="https://calendar.perfplanet.com/wp-content/uploads/2026/12/og-jenna.png"/>
+        </item>
+        <item>
+            <title><![CDATA[Safe for Google, risky for AI: what crawlers see of a streamed page | Web Performance Calendar]]></title>
+            <link>https://calendar.perfplanet.com/2026/safe-google-risky-ai-crawlers-streamed-page/</link>
+            <guid>https://calendar.perfplanet.com/?p=3240</guid>
+            <pubDate>Thu, 31 Dec 2026 22:49:55 GMT</pubDate>
+            <description><![CDATA[Next.js can stream a page. The server sends a static shell first, and the slower parts follow later in the same response, each in a Suspense boundary. For visitors this works well, because they see so]]></description>
+            <content:encoded><![CDATA[Next.js can stream a page. The server sends a static shell first, and the slower parts follow later in the same response, each in a Suspense boundary. For visitors this works well, because they see something quickly. But visitors are not the only ones reading the page. Googlebot reads it, and AI systems do too. […]]]></content:encoded>
+            <category>performance</category>
+            <enclosure length="0" type="png" url="https://calendar.perfplanet.com/images/2026/sander/crawler-visits.png"/>
+        </item>
+        <item>
+            <title><![CDATA[OpenTelemetry in the Browser: Bringing Frontend and Backend Together | Web Performance Calendar]]></title>
+            <link>https://calendar.perfplanet.com/2026/opentelemetry-browser-frontend-backend/</link>
+            <guid>https://calendar.perfplanet.com/?p=3239</guid>
+            <pubDate>Thu, 31 Dec 2026 21:28:47 GMT</pubDate>
+            <description><![CDATA[For years, frontend and backend observability have lived in reasonably comfortable parallel universes. Frontend engineers have their Core Web Vitals, waterfalls and JavaScript errors. Backend engineer]]></description>
+            <content:encoded><![CDATA[For years, frontend and backend observability have lived in reasonably comfortable parallel universes. Frontend engineers have their Core Web Vitals, waterfalls and JavaScript errors. Backend engineers have their distributed traces, service latency and database queries. And when something goes wrong? Everyone opens a different dashboard. The user, somewhat inconveniently, experiences them as one application. Imagine […]]]></content:encoded>
+            <category>performance</category>
+            <enclosure length="0" type="png" url="https://calendar.perfplanet.com/images/2026/michael-kozicki/image2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[RUM: a Basicrum review of the Web Performance Calendar | Web Performance Calendar]]></title>
+            <link>https://calendar.perfplanet.com/2026/rum-a-basicrum-review-of-the-web-performance-calendar/</link>
+            <guid>https://calendar.perfplanet.com/?p=3237</guid>
+            <pubDate>Thu, 31 Dec 2026 19:52:16 GMT</pubDate>
+            <description><![CDATA[In 2022, we connected Basicrum to the Web Performance Calendar, and we shared a few findings with the community in this blog post — https://calendar.perfplanet.com/2022/web-performance-calendar-meets-]]></description>
+            <content:encoded><![CDATA[In 2022, we connected Basicrum to the Web Performance Calendar, and we shared a few findings with the community in this blog post — https://calendar.perfplanet.com/2022/web-performance-calendar-meets-rum/ In this article, I would like to share a bit more about the latest iteration of Basicrum, what trends we see in the RUM data of the Web Performance Calendar […]]]></content:encoded>
+            <category>performance</category>
+            <enclosure length="0" type="png" url="https://calendar.perfplanet.com/wp-content/uploads/2026/12/og-ts-scaled.png"/>
+        </item>
+        <item>
+            <title><![CDATA[Node CPU Profiling | Web Performance Calendar]]></title>
+            <link>https://calendar.perfplanet.com/2026/node-cpu-profiling/</link>
+            <guid>https://calendar.perfplanet.com/?p=3235</guid>
+            <pubDate>Thu, 31 Dec 2026 19:39:07 GMT</pubDate>
+            <description><![CDATA[What is CPU profiling and why do we need it? CPU profiling is a technique used to analyze the performance of a program by collecting data about its CPU usage. It helps identify which parts of the code]]></description>
+            <content:encoded><![CDATA[What is CPU profiling and why do we need it? CPU profiling is a technique used to analyze the performance of a program by collecting data about its CPU usage. It helps identify which parts of the code consume the most CPU resources, allowing developers to optimize performance. Create a CPU Profile To create a […]]]></content:encoded>
+            <category>performance</category>
+            <enclosure length="0" type="png" url="https://calendar.perfplanet.com/wp-content/uploads/2026/12/Screenshot-2026-12-31-at-11.38.37-AM.png"/>
+        </item>
+        <item>
+            <title><![CDATA[Delivering WASM fast | Web Performance Calendar]]></title>
+            <link>https://calendar.perfplanet.com/2026/delivering-wasm-fast/</link>
+            <guid>https://calendar.perfplanet.com/?p=3233</guid>
+            <pubDate>Thu, 31 Dec 2026 19:09:38 GMT</pubDate>
+            <description><![CDATA[Hey folks, I’m here to share with you my experience of speeding up WASM modules from several perspectives: building, compressing, caching and loading. My experience can’t cover every small detail of t]]></description>
+            <content:encoded><![CDATA[Hey folks, I’m here to share with you my experience of speeding up WASM modules from several perspectives: building, compressing, caching and loading. My experience can’t cover every small detail of this pretty difficult flow, but when I was facing it for the first time, I found some quite counterintuitive things that can be helpful. […]]]></content:encoded>
+            <category>performance</category>
+            <enclosure length="0" type="png" url="https://calendar.perfplanet.com/wp-content/uploads/2026/12/og-sergeyp-scaled.png"/>
+        </item>
+        <item>
+            <title><![CDATA[What a third-party script really costs | Web Performance Calendar]]></title>
+            <link>https://calendar.perfplanet.com/2026/what-a-third-party-script-really-costs/</link>
+            <guid>https://calendar.perfplanet.com/?p=3231</guid>
+            <pubDate>Thu, 31 Dec 2026 18:51:12 GMT</pubDate>
+            <description><![CDATA[At LinkedIn, I designed the LinkedIn Insight Tag. The previous technique was to load a snippet that loaded a tracking image. I replaced it with a JavaScript library that site owners could drop into a ]]></description>
+            <content:encoded><![CDATA[At LinkedIn, I designed the LinkedIn Insight Tag. The previous technique was to load a snippet that loaded a tracking image. I replaced it with a JavaScript library that site owners could drop into a page. HTTP Archive’s 2025 crawl found this tag on 221,959 desktop sites. I have never seen most of those pages, […]]]></content:encoded>
+            <category>performance</category>
+            <enclosure length="0" type="png" url="https://calendar.perfplanet.com/wp-content/uploads/2026/12/om-og.png"/>
+        </item>
+        <item>
+            <title><![CDATA[ByteDance MCP Filesystem Server: Symlinks in a Cloned Git Repo Expose SSH Keys and .zshrc | Step Security Blog]]></title>
+            <link>https://www.stepsecurity.io/blog/bytedance-ui-tars-cve-2026-81735-filesystem-server-escape</link>
+            <guid>https://www.stepsecurity.io/blog/bytedance-ui-tars-cve-2026-81735-filesystem-server-escape</guid>
+            <pubDate>Thu, 31 Dec 2026 10:55:42 GMT</pubDate>
+            <description><![CDATA[Version 1.2.30 of ByteDance's UI-TARS MCP filesystem server still follows symlinks out of its allowed folder. What we tested, and how to find and replace it.]]></description>
+            <content:encoded><![CDATA[Version 1.2.30 of ByteDance's UI-TARS MCP filesystem server still follows symlinks out of its allowed folder. What we tested, and how to find and replace it.]]></content:encoded>
+            <enclosure length="0" type="png" url="https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b357a29cb90966c917ee0c1_6b3579bac322f660538b98d9_ui-tars-mcp-symlink-escape-cover.png"/>
+        </item>
+        <item>
+            <title><![CDATA[New Year, New Horizons (January 2027 Wallpapers Edition) | Articles on Smashing Magazine — For Web Designers And Developers]]></title>
+            <link>https://smashingmagazine.com/2026/12/desktop-wallpaper-calendars-january-2027/</link>
+            <guid>https://smashingmagazine.com/2026/12/desktop-wallpaper-calendars-january-2027/</guid>
+            <pubDate>Thu, 31 Dec 2026 09:00:00 GMT</pubDate>
+            <description><![CDATA[Whether 2027 has already begun as you’re reading this or you’re still waiting for the big countdown to start, how about some new wallpapers to get your desktop ready for the new year? We’ve got you co]]></description>
+            <content:encoded><![CDATA[Whether 2027 has already begun as you’re reading this or you’re still waiting for the big countdown to start, how about some new wallpapers to get your desktop ready for the new year? We’ve got you covered.]]></content:encoded>
+            <enclosure length="0" type="png" url="https://files.smashing.media/articles/desktop-wallpaper-calendars-january-2027/jan-27-ink-range-preview-opt.png"/>
+        </item>
+        <item>
+            <title><![CDATA[オープンソース活動の振り返り/GitHub Sponsorsの収入まとめ @ 2026 | Web Scratch]]></title>
+            <link>https://efcl.info/2026/12/31/open-source-in-2026/</link>
+            <guid>https://efcl.info/2026/12/31/open-source-in-2026/</guid>
+            <pubDate>Thu, 31 Dec 2026 08:00:00 GMT</pubDate>
+            <description><![CDATA[2026年のオープンソース活動の振り返りとGitHub Sponsorsでの収入をまとめた記事です。今年はtextlint、secretlint、HonKitをそれぞれメジャーアップデートして、パフォーマンスも大きく改善しました。macOSのアプリもたくさん作りました。活動の仕方では、変わったことが2つあります。1つは、話すことで作業を進めるようになり、話したことを記録するようにしたことです。もう]]></description>
+            <content:encoded><![CDATA[2026年のオープンソース活動の振り返りとGitHub Sponsorsでの収入をまとめた記事です。今年はtextlint、secretlint、HonKitをそれぞれメジャーアップデートして、パフォーマンスも大きく改善しました。macOSのアプリもたくさん作りました。活動の仕方では、変わったことが2つあります。1つは、話すことで作業を進めるようになり、話したことを記録するようにしたことです。もう1つは、クラウドのマシン上で動くエージェントを使うようになり、ローカルのターミナルをあまり使わなくなったことです。今までの振り返り2014年: https://efcl.info/2014/12/31/oss-in-2014/2015年: https://efcl.info/2015/12/31/oss-in-2015/2016年: https://efcl.info/2016/12/31/oss-in-2016/2017年: https://efcl.info/2017/12/30/oss-in-2017/2018年: https://efcl.info/2018/12/31/oss-in-]]></content:encoded>
+            <enclosure length="0" type="png" url="https://efcl.info/public/favicon.png"/>
+        </item>
+        <item>
+            <title><![CDATA[What's new in Astro - December 2026 | The Astro Blog]]></title>
+            <link>https://astro.build/blog/whats-new-december-2026/</link>
+            <guid>https://astro.build/blog/whats-new-december-2026/</guid>
+            <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[December 2026 - Astro 7.5, and more!]]></description>
+            <content:encoded><![CDATA[December 2026 - Astro 7.5, and more!]]></content:encoded>
+            <enclosure length="0" type="webp" url="https://astro.build/_astro/og.DO42NQOe.webp" alt="What's new in Astro - December 2026"/>
+        </item>
+        <item>
+            <title><![CDATA[Kimi K3.2 Flash now available on Audited ZDR in AI Gateway | Vercel News]]></title>
+            <link>https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-audited-zdr-in-ai-gateway</link>
+            <guid>https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-audited-zdr-in-ai-gateway</guid>
+            <pubDate>Wed, 30 Dec 2026 23:23:00 GMT</pubDate>
+            <description><![CDATA[from Moonshot AI is now available on tier.Kimi K3.2 FlashAI Gateway'sAudited ZDRTeams with Audited ZDR enabled can call in both and modes, and requests will be routed through an audited provider. Requ]]></description>
+            <content:encoded><![CDATA[from Moonshot AI is now available on tier.Kimi K3.2 FlashAI Gateway'sAudited ZDRTeams with Audited ZDR enabled can call in both and modes, and requests will be routed through an audited provider. Requests route and fail over only to providers within the audited tier, with no fallback to non-ZDR endpoints.moonshotai/kimi-k3.2-flashStandardStrictPricing is $0.30 per 1M input tokens, $1.20 per 1M output tokens, and $0.006 per 1M cached input tokens. AI Gateway reflects provider pricing with no mark]]></content:encoded>
+            <enclosure length="0" type="png" url="https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/5MijZGxRiGZhZhuHVC6p30/deab17392d387454667c51a8e0e152fd/kimi-k3-2-flash-audited-zdr-og__1_.png"/>
+        </item>
+        <item>
+            <title><![CDATA[Proxmox VE CVE-2026-157312: Console Flaw Lets Container Users Run Commands as Root on the Host | Step Security Blog]]></title>
+            <link>https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root</link>
+            <guid>https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root</guid>
+            <pubDate>Wed, 30 Dec 2026 21:14:41 GMT</pubDate>
+            <description><![CDATA[spiceterm 3.4.3 fixes a Proxmox VE console flaw that lets a user with access to one container run commands as root on the host. See what we reproduced, what the fix changes, and how to find, patch and]]></description>
+            <content:encoded><![CDATA[spiceterm 3.4.3 fixes a Proxmox VE console flaw that lets a user with access to one container run commands as root on the host. See what we reproduced, what the fix changes, and how to find, patch and hunt for it.]]></content:encoded>
+            <enclosure length="0" type="png" url="https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b2cefd792fabb0f07da7750_6b2ceed6546054dde6a84bef_cve-2026-157312-cover.png"/>
+        </item>
+        <item>
+            <title><![CDATA[CISOs need to be technical and business-savvy. So why does this debate keep coming back?  | Aikido Security's Blog]]></title>
+            <link>https://www.aikido.dev/blog/technical-ciso-debate</link>
+            <guid>https://www.aikido.dev/blog/technical-ciso-debate</guid>
+            <pubDate>Wed, 30 Dec 2026 19:50:00 GMT</pubDate>
+            <description><![CDATA[Should a CISO be technical or business-savvy? What "technical" should actually mean for the role, and why the right balance depends on the company.Category: News]]></description>
+            <content:encoded><![CDATA[Should a CISO be technical or business-savvy? What "technical" should actually mean for the role, and why the right balance depends on the company.Category: News]]></content:encoded>
+            <enclosure length="0" type="jpg" url="https://cdn.prod.website-files.com/642adcaf364024654c71df23/6b3560a378bbcc7f8dfdffd6_CISOs-need-to-be-tech-savvy_OG.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Break or die | Farid Zakaria’s Blog]]></title>
+            <link>https://fzakaria.com/2026/12/30/break-or-die</link>
+            <guid>https://fzakaria.com/2026/12/30/break-or-die</guid>
+            <pubDate>Wed, 30 Dec 2026 18:00:00 GMT</pubDate>
+            <description><![CDATA[I cannot stop thinking about an idea: backwards compatibility is no longer a prized virtue in programming languages.]]></description>
+            <content:encoded><![CDATA[I cannot stop thinking about an idea: backwards compatibility is no longer a prized virtue in programming languages.]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[Coding agents, automation, and Git under the hood: Top blog posts of 2026 | The GitHub Blog]]></title>
+            <link>https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/</link>
+            <guid>https://github.blog/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026</guid>
+            <pubDate>Wed, 30 Dec 2026 16:00:00 GMT</pubDate>
+            <description><![CDATA[Revisit the stories GitHub Blog readers turned to for building with agents and automating the busywork.The post Coding agents, automation, and Git under the hood: Top blog posts of 2026 appeared first]]></description>
+            <content:encoded><![CDATA[Revisit the stories GitHub Blog readers turned to for building with agents and automating the busywork.The post Coding agents, automation, and Git under the hood: Top blog posts of 2026 appeared first on The GitHub Blog.]]></content:encoded>
+            <category>AI &amp;amp; ML</category>
+            <category>Generative AI</category>
+            <category>agentic AI</category>
+            <category>GitHub Copilot</category>
+            <category>Git</category>
+            <enclosure length="0" type="image/png" url="https://blog.github.com/media/blog/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/header.png"/>
+        </item>
+        <item>
+            <title><![CDATA[Node.js 27.0.0-alpha.0.6.0 (Alpha) | Node.js Blog]]></title>
+            <link>https://nodejs.org/en/blog/release/v27.0.0-alpha.0.6.0</link>
+            <guid>/blog/release/v27.0.0-alpha.0.6.0?1798639215949</guid>
+            <pubDate>Wed, 30 Dec 2026 14:00:15 GMT</pubDate>
+            <enclosure length="0" type="image/0%20(Alpha)" url="https://nodejs.org/en/next-data/og/release/Node.js%20%E2%80%94%20Node.js%2027.0.0-alpha.0.6.0%20(Alpha)"/>
+        </item>
+        <item>
+            <title><![CDATA[Announcing Rspack 2.4 | Rspack Blog]]></title>
+            <link>https://rspack.rs/blog/announcing-2-4</link>
+            <guid>/blog/announcing-2-4</guid>
+            <pubDate>Wed, 30 Dec 2026 14:00:00 GMT</pubDate>
+            <description><![CDATA[Rspack 2.4 speeds up builds with lazy barrels, improves tree shaking for ESM namespaces, and reduces bundle size with compact-hashed IDs and smaller function calls.]]></description>
+            <content:encoded><![CDATA[Rspack 2.4 speeds up builds with lazy barrels, improves tree shaking for ESM namespaces, and reduces bundle size with compact-hashed IDs and smaller function calls.]]></content:encoded>
+            <enclosure length="0" type="png" url="https://assets.rspack.rs/rspack/assets/rspack-og-image-v2-4.png"/>
+        </item>
+        <item>
+            <title><![CDATA[Creating Realistic Shadows When Elements Overlap | Master.dev Blog RSS Feed]]></title>
+            <link>https://blog.master.dev/creating-realistic-shadows-when-elements-overlap/</link>
+            <guid>https://blog.master.dev/?p=12651</guid>
+            <pubDate>Wed, 30 Dec 2026 13:26:30 GMT</pubDate>
+            <description><![CDATA[A single box-shadow per elevation level looks wrong when one elevated element's shadow falls partly onto another elevated element. Let's fix it.The post Creating Realistic Shadows When Elements Overla]]></description>
+            <content:encoded><![CDATA[A single box-shadow per elevation level looks wrong when one elevated element's shadow falls partly onto another elevated element. Let's fix it.The post Creating Realistic Shadows When Elements Overlap appeared first on Master.dev Blog.]]></content:encoded>
+            <category>Blog Post</category>
+            <category>box-shadow</category>
+            <category>CSS</category>
+            <category>Design</category>
+            <category>JavaScript</category>
+            <enclosure length="0" type="image//wp-json/social-image-generator/v1/image/12651" height="630" url="https://blog.master.dev/wp-json/social-image-generator/v1/image/12651" width="1200"/>
+        </item>
+        <item>
+            <title><![CDATA[Quoting Helen Toner | Simon Willison's Weblog]]></title>
+            <link>https://simonwillison.net/2026/Dec/30/helen-toner/</link>
+            <guid>https://simonwillison.net/2026/Dec/30/helen-toner/</guid>
+            <pubDate>Wed, 30 Dec 2026 12:44:22 GMT</pubDate>
+            <description><![CDATA[ &amp;lt;blockquote cite="https://twitter.com/hlntnr/status/2138042531569188966"&amp;gt;&amp;lt;p&amp;gt;If Google's model weights were &amp;lt;em&amp;gt;not&amp;lt;/em&amp;gt; stolen, they should make that crystal clear immediately. The current announceme]]></description>
+            <content:encoded><![CDATA[ &amp;lt;blockquote cite="https://twitter.com/hlntnr/status/2138042531569188966"&amp;gt;&amp;lt;p&amp;gt;If Google's model weights were &amp;lt;em&amp;gt;not&amp;lt;/em&amp;gt; stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a leading AI company.&amp;lt;/p&amp;gt;&amp;lt;/blockquote&amp;gt;&amp;lt;p class="cite"&amp;gt;&amp;amp;mdash; &amp;lt;a href="https://twitter.com/hlntnr/status/2138042531569188966"&amp;gt;Helen Toner&amp;lt;/a&amp;gt;, responding to Google's frustratingl]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[Vercel’s response to the NSA guidance on post-quantum cryptography | Vercel News]]></title>
+            <link>https://vercel.com/blog/vercels-response-to-the-nsa-guidance-on-post-quantum-cryptography</link>
+            <guid>https://vercel.com/blog/vercels-response-to-the-nsa-guidance-on-post-quantum-cryptography</guid>
+            <pubDate>Wed, 30 Dec 2026 05:00:00 GMT</pubDate>
+            <description><![CDATA[Update: December 30, 2026On December 30, ODNI, ONCD, NSA, CISA, and NIST published a to their December 2 guidance. The threat assessment hasn't changed, but the agencies now identify two priorities:fo]]></description>
+            <content:encoded><![CDATA[Update: December 30, 2026On December 30, ODNI, ONCD, NSA, CISA, and NIST published a to their December 2 guidance. The threat assessment hasn't changed, but the agencies now identify two priorities:follow-up statementVercel already meets the prioritized standards:On December 2, the NSA to accelerate industry-wide movement to post-quantum cryptography.issued guidanceThe notice was published in response to recent advances in AI’s mathematical and cryptographic capabilities. U.S. agencies emphasize]]></content:encoded>
+            <enclosure length="0" type="png" url="https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/7f3IG5rYXr2Riyf4NTmNQT/c3a54a4d55c0c3c8601c21a5151acea6/post-quantum-cryptography.png"/>
+        </item>
+        <item>
+            <title><![CDATA[Jarvis | Simon Willison's Weblog]]></title>
+            <link>https://simonwillison.net/2026/Dec/30/jarvis/</link>
+            <guid>https://simonwillison.net/2026/Dec/30/jarvis/</guid>
+            <pubDate>Wed, 30 Dec 2026 01:28:11 GMT</pubDate>
+            <description><![CDATA[ &amp;lt;p&amp;gt;Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models &amp;lt;em&amp;gt;and sends to the printer&amp;lt;/em&amp;gt;, is the most Tony Stark Jarvis experie]]></description>
+            <content:encoded><![CDATA[ &amp;lt;p&amp;gt;Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models &amp;lt;em&amp;gt;and sends to the printer&amp;lt;/em&amp;gt;, is the most Tony Stark Jarvis experience I've ever had.&amp;lt;/p&amp;gt; &amp;lt;p&amp;gt;Tags: &amp;lt;a href="https://simonwillison.net/tags/generative-ai"&amp;gt;generative-ai&amp;lt;/a&amp;gt;, &amp;lt;a href="https://simonwillison.net/tags/openai"&amp;gt;openai&amp;lt;/a&amp;gt;, &amp;lt;a href="https://simonwillison.net/tags/3d-printing"&amp;gt;3d-printing&amp;lt;/a&amp;gt;, &amp;lt;a href="https://simonwillison.net/tags/ai"&amp;gt;ai&amp;lt;/a&amp;gt;, &amp;lt;a href="htt]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[Quoting Amos Wenger | Simon Willison's Weblog]]></title>
+            <link>https://simonwillison.net/2026/Dec/30/amos-wenger/</link>
+            <guid>https://simonwillison.net/2026/Dec/30/amos-wenger/</guid>
+            <pubDate>Wed, 30 Dec 2026 01:19:23 GMT</pubDate>
+            <description><![CDATA[ &amp;lt;blockquote cite="https://fasterthanli.me/articles/where-to-find-me-2027"&amp;gt;&amp;lt;p&amp;gt;I did enjoy writing code by hand, just like I enjoyed arguing over the merits of zero-based indexing over one-based indexi]]></description>
+            <content:encoded><![CDATA[ &amp;lt;blockquote cite="https://fasterthanli.me/articles/where-to-find-me-2027"&amp;gt;&amp;lt;p&amp;gt;I did enjoy writing code by hand, just like I enjoyed arguing over the merits of zero-based indexing over one-based indexing, in my twenties. Your mileage may vary: you’re entitled to your own deeply held convictions no matter your age.&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;For me, it feels like I’ve graduated to a new level of agency.&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;I never wanted to be a software engineer, or an artisanal coder.&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;As a kid? I wanted to be an &amp;lt;em&amp;gt;invento]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[Ladybird is now available for Windows | Ladybird Browser Posts]]></title>
+            <link>https://ladybird.org/posts/windows-alpha</link>
+            <guid>https://ladybird.org/posts/windows-alpha</guid>
+            <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Alpha builds of Ladybird are now available for Windows, alongside macOS and Linux.]]></description>
+            <content:encoded><![CDATA[Alpha builds of Ladybird are now available for Windows, alongside macOS and Linux.]]></content:encoded>
+            <category>Announcement</category>
+            <enclosure length="0" type="webp" url="https://ladybird.org/assets/img/logo-new.webp"/>
+        </item>
+        <item>
+            <title><![CDATA[pnpm 11.29.2 | pnpm Blog]]></title>
+            <link>https://pnpm.io/blog/releases/11.29.2</link>
+            <guid>https://pnpm.io/blog/releases/11.29.2</guid>
+            <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[This release carries security fixes. It limits trust in a Node.js release key that may have been stolen, and updates the tar and minimatch packages that ship with pnpm. It also trusts the newest Node.]]></description>
+            <content:encoded><![CDATA[This release carries security fixes. It limits trust in a Node.js release key that may have been stolen, and updates the tar and minimatch packages that ship with pnpm. It also trusts the newest Node.js release key, fixes engineStrict checks for projects that pin Node.js, and uses less memory in...]]></content:encoded>
+            <enclosure length="0" type="png" url="https://pnpm.io/img/ogimage.png"/>
+        </item>
+        <item>
+            <title><![CDATA[Your Webpack Config Got Shorter in 2026 | webpack Blog]]></title>
+            <link>https://webpack.js.org/blog/2026-12-30-webpack-in-2026/</link>
+            <guid>https://webpack.js.org/blog/2026-12-30-webpack-in-2026/</guid>
+            <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[A look back at webpack in 2026, from built-in HTML, CSS and TypeScript to smaller bundles, and what comes next.]]></description>
+            <content:encoded><![CDATA[A look back at webpack in 2026, from built-in HTML, CSS and TypeScript to smaller bundles, and what comes next.]]></content:encoded>
+            <enclosure length="0" type="png" url="https://webpack.js.org/icon-pwa-512x512.934507c816afbcdb.png"/>
+        </item>
+        <item>
+            <title><![CDATA[Datasette video advent calendar retrospective | Simon Willison's Weblog]]></title>
+            <link>https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/</link>
+            <guid>https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/</guid>
+            <pubDate>Tue, 29 Dec 2026 20:24:35 GMT</pubDate>
+            <description><![CDATA[ &amp;lt;p&amp;gt;From December 1st to 25th I published &amp;lt;a href="https://datasette.io/advent#2026"&amp;gt;a short daily video&amp;lt;/a&amp;gt; illustrating one of the features that we added to the Datasette ecosystem of tools over the]]></description>
+            <content:encoded><![CDATA[ &amp;lt;p&amp;gt;From December 1st to 25th I published &amp;lt;a href="https://datasette.io/advent#2026"&amp;gt;a short daily video&amp;lt;/a&amp;gt; illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I recorded 22 of these videos and Alex Garcia made the other 3. Here's a retrospective on the Datasette advent calendar project.&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;&amp;lt;img src="https://static.simonwillison.net/static/2026/datasette-advent-grid.webp" alt="A grid of 25 video thumbnails - day one is Large CSV imports]]></content:encoded>
+            <enclosure length="0" type="webp" url="https://static.simonwillison.net/static/2026/datasette-advent-grid.webp"/>
+        </item>
+        <item>
+            <title><![CDATA[The Nix store is an effect | Farid Zakaria’s Blog]]></title>
+            <link>https://fzakaria.com/2026/12/29/the-nix-store-is-an-effect</link>
+            <guid>https://fzakaria.com/2026/12/29/the-nix-store-is-an-effect</guid>
+            <pubDate>Tue, 29 Dec 2026 18:00:00 GMT</pubDate>
+            <description><![CDATA[Blood is “cool”. 🩸 Everyone is jumping on the bandwagon with its whimsical name, fast compile times, and effect-aware type system. There has been a few packages already bringing Blood into the Nix eco]]></description>
+            <content:encoded><![CDATA[Blood is “cool”. 🩸 Everyone is jumping on the bandwagon with its whimsical name, fast compile times, and effect-aware type system. There has been a few packages already bringing Blood into the Nix ecosystem but no one seemed to have integrated it with the Nix store as an effect.]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[最近の趣味開発の様子 (VJアプリ編) | Object.create(null)]]></title>
+            <link>https://susisu.hatenablog.com/entry/2026/12/30/020800</link>
+            <guid>https://susisu.hatenablog.com/entry/2026/12/30/020800</guid>
+            <pubDate>Tue, 29 Dec 2026 17:08:00 GMT</pubDate>
+            <description><![CDATA[先日の仲間内のイベントで VJ をしたので, そこで作った &amp;amp; 使った VJ アプリのご紹介です. イベントというのはこちら: なんかみんな示し合わせたように VJ アプリ作っててそういう会になっていました. モチベーション イベント駆動開発 昔からこういうところがある. というかこうでもしないと何も作らないので, イベントは非常にありがたいものである WebGPU と HTML in Canva]]></description>
+            <content:encoded><![CDATA[先日の仲間内のイベントで VJ をしたので, そこで作った &amp;amp; 使った VJ アプリのご紹介です. イベントというのはこちら: なんかみんな示し合わせたように VJ アプリ作っててそういう会になっていました. モチベーション イベント駆動開発 昔からこういうところがある. というかこうでもしないと何も作らないので, イベントは非常にありがたいものである WebGPU と HTML in Canvas でどんなことができるか知っておきたい 面白全部. Flash 出身なのでブラウザでこういうのが動くだけで大喜びしてしまう. 技術的な妥当性はない 開発の流れ コーディングは Claude Code…]]></content:encoded>
+            <enclosure length="0" type="image//8454420450093413037/14729835035361540854/1798594504" url="https://ogimage.blog.st-hatena.com/8454420450093413037/14729835035361540854/1798594504" alt="最近の趣味開発の様子 (VJアプリ編) - Object.create(null)"/>
+        </item>
+        <item>
+            <title><![CDATA[Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong | The GitHub Blog]]></title>
+            <link>https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/</link>
+            <guid>https://github.blog/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong</guid>
+            <pubDate>Tue, 29 Dec 2026 16:00:00 GMT</pubDate>
+            <description><![CDATA[The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge.The post Niels Provos]]></description>
+            <content:encoded><![CDATA[The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge.The post Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong appeared first on The GitHub Blog.]]></content:encoded>
+            <category>Security</category>
+            <enclosure length="0" type="image/png" url="https://blog.github.com/media/blog/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/header.png"/>
+        </item>
+        <item>
+            <title><![CDATA[The little detail that makes your website feel like an app | Master.dev Blog RSS Feed]]></title>
+            <link>https://blog.master.dev/the-little-detail-that-makes-your-website-feel-like-an-app/</link>
+            <guid>https://blog.master.dev/?p=12653</guid>
+            <pubDate>Tue, 29 Dec 2026 14:29:40 GMT</pubDate>
+            <description><![CDATA[Nice reminder from Marina Aísa that View Transitions are a “little detail”, but perhaps the top thing that elevate an otherwise static site: When you switch screens, some elements move from one screen]]></description>
+            <content:encoded><![CDATA[Nice reminder from Marina Aísa that View Transitions are a “little detail”, but perhaps the top thing that elevate an otherwise static site: When you switch screens, some elements move from one screen to the next. You can follow them with your eyes, even as they change position or size. That little detail makes the […]The post The little detail that makes your website feel like an app appeared first on Master.dev Blog.]]></content:encoded>
+            <category>The Beat</category>
+            <category>CSS</category>
+            <category>View Transitions</category>
+            <enclosure length="0" type="image//wp-json/social-image-generator/v1/image/12653" height="630" url="https://blog.master.dev/wp-json/social-image-generator/v1/image/12653" width="1200"/>
+        </item>
+        <item>
+            <title><![CDATA[Manual Vs. Automated Accessibility Testing: Where Each One Failed Me | Articles on Smashing Magazine — For Web Designers And Developers]]></title>
+            <link>https://smashingmagazine.com/2026/12/manual-vs-automated-accessibility-testing/</link>
+            <guid>https://smashingmagazine.com/2026/12/manual-vs-automated-accessibility-testing/</guid>
+            <pubDate>Tue, 29 Dec 2026 10:00:00 GMT</pubDate>
+            <description><![CDATA[Prioritizing accessibility benefits everyone, from people with and without disabilities to businesses and the wider community. Testing plays a key role in making that happen. Here’s what manual and au]]></description>
+            <content:encoded><![CDATA[Prioritizing accessibility benefits everyone, from people with and without disabilities to businesses and the wider community. Testing plays a key role in making that happen. Here’s what manual and automated accessibility testing can do, where each falls short, and why combining the two helps uncover more accessibility issues.]]></content:encoded>
+            <enclosure length="0" type="jpg" url="https://files.smashing.media/articles/manual-vs-automated-accessibility-testing/manual-vs-automated-accessibility-testing.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Ansible Galaxy Compromise: What We Verified Across 1,026 Collection Versions, and How to Check Your Exposure | Step Security Blog]]></title>
+            <link>https://www.stepsecurity.io/blog/ansible-galaxy-compromise-what-we-verified-how-to-check-exposure</link>
+            <guid>https://www.stepsecurity.io/blog/ansible-galaxy-compromise-what-we-verified-how-to-check-exposure</guid>
+            <pubDate>Mon, 28 Dec 2026 21:39:48 GMT</pubDate>
+            <description><![CDATA[We recovered the Ansible Galaxy attacker's uploads, found they targeted Galaxy credentials and users' GitHub OAuth tokens, and verified 1,026 collection versions. How to check your exposure.]]></description>
+            <content:encoded><![CDATA[We recovered the Ansible Galaxy attacker's uploads, found they targeted Galaxy credentials and users' GitHub OAuth tokens, and verified 1,026 collection versions. How to check your exposure.]]></content:encoded>
+            <enclosure length="0" type="png" url="https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b32d44828cd6112ba2e0464_6b32d3d3788d43c34085d689_ansible-galaxy-incident-hero.png"/>
+        </item>
+        <item>
+            <title><![CDATA[Re-architecting GitHub’s DNS: Building a simpler, more resilient stack | The GitHub Blog]]></title>
+            <link>https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/</link>
+            <guid>https://github.blog/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack</guid>
+            <pubDate>Mon, 28 Dec 2026 16:00:00 GMT</pubDate>
+            <description><![CDATA[When an internal DNS lookup failed at GitHub, identifying the root cause wasn't always straightforward. A problem in the resolver, authoritative DNS server, or record synchronization system could pro…]]></description>
+            <content:encoded><![CDATA[When an internal DNS lookup failed at GitHub, identifying the root cause wasn't always straightforward. A problem in the resolver, authoritative DNS server, or record synchronization system could pro…The post Re-architecting GitHub’s DNS: Building a simpler, more resilient stack appeared first on The GitHub Blog.]]></content:encoded>
+            <category>Engineering</category>
+            <category>Architecture &amp;amp; optimization</category>
+            <enclosure length="0" type="image/png" url="https://blog.github.com/media/blog/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/header.png"/>
+        </item>
+        <item>
+            <title><![CDATA[これがフロントエンドで話題になった記事！ ICS MEDIAの2026年 | ICS MEDIA]]></title>
+            <link>https://ics.media/entry/261229/</link>
+            <guid>https://ics.media/entry/261229/</guid>
+            <pubDate>Mon, 28 Dec 2026 15:00:00 GMT</pubDate>
+            <description><![CDATA[記事は ics.media へアクセスしてご覧ください。]]></description>
+            <content:encoded><![CDATA[記事は ics.media へアクセスしてご覧ください。]]></content:encoded>
+            <enclosure length="0" type="jpg" url="https://ics.media/entry/261229/images/eyecatch_261229.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Why Rex is Useful &amp;amp; Popular | Master.dev Blog RSS Feed]]></title>
+            <link>https://blog.master.dev/why-rex-is-useful-popular/</link>
+            <guid>https://blog.master.dev/?p=12569</guid>
+            <pubDate>Mon, 28 Dec 2026 13:25:04 GMT</pubDate>
+            <description><![CDATA[Rex is an awfully nice terminal app. If you ever work across computers, it's extra nice for that, and sets you up for a multiplexing future.The post Why Rex is Useful &amp;amp; Popular appeared first on Maste]]></description>
+            <content:encoded><![CDATA[Rex is an awfully nice terminal app. If you ever work across computers, it's extra nice for that, and sets you up for a multiplexing future.The post Why Rex is Useful &amp;amp; Popular appeared first on Master.dev Blog.]]></content:encoded>
+            <category>Blog Post</category>
+            <category>AI</category>
+            <category>CLI</category>
+            <category>Multiplexing</category>
+            <category>Rex</category>
+            <category>Terminals</category>
+            <enclosure length="0" type="image//wp-json/social-image-generator/v1/image/12569" height="630" url="https://blog.master.dev/wp-json/social-image-generator/v1/image/12569" width="1200"/>
+        </item>
+        <item>
+            <title><![CDATA[0chain CI Incident: Secret Dumping Workflows Targeted Self Hosted Runners Across 13 Repositories | Step Security Blog]]></title>
+            <link>https://www.stepsecurity.io/blog/0chain-ci-incident-self-hosted-runner-secrets</link>
+            <guid>https://www.stepsecurity.io/blog/0chain-ci-incident-self-hosted-runner-secrets</guid>
+            <pubDate>Mon, 28 Dec 2026 05:36:46 GMT</pubDate>
+            <description><![CDATA[17 GitHub Actions jobs in 13 0chain repositories wrote CI secrets to files on self hosted runners, followed by two attempts to plant SSH keys.]]></description>
+            <content:encoded><![CDATA[17 GitHub Actions jobs in 13 0chain repositories wrote CI secrets to files on self hosted runners, followed by two attempts to plant SSH keys.]]></content:encoded>
+            <enclosure length="0" type="png" url="https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b31f28eab685349a2b237ca_6b31f27cb43244cf8995a23b_0chain-ci-incident-cover.png"/>
+        </item>
+        <item>
+            <title><![CDATA[Open Mercato CI Incident: A Compromised Maintainer Account and a GitHub App Targeted Seven Repositories, Exposing npm and Signing Secrets | Step Security Blog]]></title>
+            <link>https://www.stepsecurity.io/blog/open-mercato-ci-incident-maintainer-account-ci-secrets-npm</link>
+            <guid>https://www.stepsecurity.io/blog/open-mercato-ci-incident-maintainer-account-ci-secrets-npm</guid>
+            <pubDate>Mon, 28 Dec 2026 00:30:42 GMT</pubDate>
+            <description><![CDATA[A compromised maintainer account and an Open Mercato GitHub App printed CI secrets, including npm tokens and signing keys, into public GitHub Actions logs across seven repositories. Who is exposed and]]></description>
+            <content:encoded><![CDATA[A compromised maintainer account and an Open Mercato GitHub App printed CI secrets, including npm tokens and signing keys, into public GitHub Actions logs across seven repositories. Who is exposed and what to do.]]></content:encoded>
+            <enclosure length="0" type="png" url="https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b306217f1f39e05f7dfbe46_6b306178f1f39e05f7dfa6c0_open-mercato-ci-incident-hero.png"/>
+        </item>
+        <item>
+            <title><![CDATA[How to prevent OpenAI Codex from accessing .env | Jad Joubran]]></title>
+            <link>https://jadjoubran.io/blog/prevent-codex-env</link>
+            <guid>https://jadjoubran.io/blog/prevent-codex-env</guid>
+            <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[How to deny OpenAI Codex access to your .env files with a permission profile, how to verify it worked, and why it's only a temporary fix.]]></description>
+            <content:encoded><![CDATA[How to deny OpenAI Codex access to your .env files with a permission profile, how to verify it worked, and why it's only a temporary fix.]]></content:encoded>
+            <enclosure length="0" type="png" url="https://res.cloudinary.com/dbfn5lnvx/image/upload/q_auto:good/v1756892934/jadjoubran.io/v2/share.png"/>
+        </item>
+        <item>
+            <title><![CDATA[moonrepo GitHub organization has been renamed to titon (in progress) | moonrepo Blog]]></title>
+            <link>https://moonrepo.dev/blog/titon-github-rename</link>
+            <guid>https://moonrepo.dev/blog/titon-github-rename</guid>
+            <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[As part of our move from moonrepo to Titon, our GitHub organization is now]]></description>
+            <content:encoded><![CDATA[As part of our move from moonrepo to Titon, our GitHub organization is now]]></content:encoded>
+            <category>titon</category>
+            <category>rename</category>
+            <category>github</category>
+            <enclosure length="0" type="jpg" url="https://moonrepo.dev/img/hero/slate-bg.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[A Year of Upstream Performance PRs | James Ross]]></title>
+            <link>https://jross.me/a-year-of-upstream-performance-prs/</link>
+            <guid>https://jross.me/a-year-of-upstream-performance-prs/</guid>
+            <pubDate>Sun, 27 Dec 2026 21:00:00 GMT</pubDate>
+            <description><![CDATA[I spent a lot of 2026 profiling our builds, and sending what I found back to the open source tools we rely on. Here's what got faster, and what I learned.]]></description>
+            <content:encoded><![CDATA[I spent a lot of 2026 profiling our builds, and sending what I found back to the open source tools we rely on. Here's what got faster, and what I learned.]]></content:encoded>
+            <category>Performance</category>
+            <category>Open Source</category>
+            <enclosure length="0" type="png" url="https://jross.me/og/a-year-of-upstream-performance-prs.png" alt="A Year of Upstream Performance PRs"/>
+        </item>
+        <item>
+            <title><![CDATA[Publishing Git repos with a static site generator | Simon Willison's Weblog]]></title>
+            <link>https://simonwillison.net/2026/Dec/27/git-repos-static/</link>
+            <guid>https://simonwillison.net/2026/Dec/27/git-repos-static/</guid>
+            <pubDate>Sun, 27 Dec 2026 12:25:25 GMT</pubDate>
+            <description><![CDATA[ &amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;&amp;lt;a href="https://alexwlchan.net/2026/static-git/"&amp;gt;Publishing Git repos with a static site generator&amp;lt;/a&amp;gt;&amp;lt;/strong&amp;gt;&amp;lt;/p&amp;gt;Lovely piece of work by Alex Chan, who migrated &amp;lt;a href="https://alexwlc]]></description>
+            <content:encoded><![CDATA[ &amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;&amp;lt;a href="https://alexwlchan.net/2026/static-git/"&amp;gt;Publishing Git repos with a static site generator&amp;lt;/a&amp;gt;&amp;lt;/strong&amp;gt;&amp;lt;/p&amp;gt;Lovely piece of work by Alex Chan, who migrated &amp;lt;a href="https://alexwlchan.net/projects/"&amp;gt;their public projects&amp;lt;/a&amp;gt; from GitHub to their own static hosting by taking advantage of Git's "&amp;lt;a href="https://git-scm.com/book/en/v2/Git-Internals-Transfer-Protocols#_the_dumb_protocol"&amp;gt;dumb protocol&amp;lt;/a&amp;gt;", which supports serving a read-only copy of a repository using static fil]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[Endings and Beginnings | Simon Willison's Weblog]]></title>
+            <link>https://simonwillison.net/2026/Dec/27/endings-and-beginnings/</link>
+            <guid>https://simonwillison.net/2026/Dec/27/endings-and-beginnings/</guid>
+            <pubDate>Sun, 27 Dec 2026 11:54:04 GMT</pubDate>
+            <description><![CDATA[ &amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;&amp;lt;a href="https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/"&amp;gt;Endings and Beginnings&amp;lt;/a&amp;gt;&amp;lt;/strong&amp;gt;&amp;lt;/p&amp;gt;Armin Ronacher's end-of-year review of the current state of agentic engineering]]></description>
+            <content:encoded><![CDATA[ &amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;&amp;lt;a href="https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/"&amp;gt;Endings and Beginnings&amp;lt;/a&amp;gt;&amp;lt;/strong&amp;gt;&amp;lt;/p&amp;gt;Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one.&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;I share Armin's concern that the people who have opted out of this new world are the people who's voices and experience are most needed to help guide us all in the right direction:&amp;lt;/p&amp;gt;&amp;lt;blockquote&amp;gt;&amp;lt;p&amp;gt;Many of the people I wo]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[You Can't Force People to Fix Things: An Interview with Colin Percival | Simon Willison's Weblog]]></title>
+            <link>https://simonwillison.net/2026/Dec/27/hn-51072289/</link>
+            <guid>https://simonwillison.net/2026/Dec/27/hn-51072289/</guid>
+            <pubDate>Sun, 27 Dec 2026 10:05:56 GMT</pubDate>
+            <description><![CDATA[ &amp;lt;p&amp;gt;&amp;lt;a href="https://news.ycombinator.com/item?id=51035138#51072289"&amp;gt;My comment&amp;lt;/a&amp;gt; on &amp;lt;a href="https://news.ycombinator.com/item?id=51035138"&amp;gt;You Can&amp;amp;#x27;t Force People to Fix Things: An Interview w]]></description>
+            <content:encoded><![CDATA[ &amp;lt;p&amp;gt;&amp;lt;a href="https://news.ycombinator.com/item?id=51035138#51072289"&amp;gt;My comment&amp;lt;/a&amp;gt; on &amp;lt;a href="https://news.ycombinator.com/item?id=51035138"&amp;gt;You Can&amp;amp;#x27;t Force People to Fix Things: An Interview with Colin Percival&amp;lt;/a&amp;gt; &amp;amp;mdash; Hacker News.&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down.&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;It used to be that taking on technical debt was a development time trade off: the whole point of accumulating it was for a s]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[FireBreached - How Google's Jules Could Have Caused a Supply Chain Disaster | Adnan Khan's Security Research Blog]]></title>
+            <link>https://adnanthekhan.com/posts/firebreached/</link>
+            <guid>https://adnanthekhan.com/posts/firebreached/</guid>
+            <pubDate>Sun, 27 Dec 2026 10:00:00 GMT</pubDate>
+            <category>cicd</category>
+            <category>ai</category>
+            <enclosure length="0" type="png" url="https://adnanthekhan.com/_astro/images/cover.ChOIhSIO.png"/>
+        </item>
+        <item>
+            <title><![CDATA[Auto Routing is now available on AI Gateway | Vercel News]]></title>
+            <link>https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway</link>
+            <guid>https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway</guid>
+            <pubDate>Sat, 26 Dec 2026 23:44:00 GMT</pubDate>
+            <description><![CDATA[is now available in public beta on . Auto RoutingAI GatewayAuto Routing routes across a curated, benchmark-scored model lineup that updates as labs ship, preserves warm prompt caches to avoid cache-mi]]></description>
+            <content:encoded><![CDATA[is now available in public beta on . Auto RoutingAI GatewayAuto Routing routes across a curated, benchmark-scored model lineup that updates as labs ship, preserves warm prompt caches to avoid cache-miss costs, and logs every routing decision so your team can track spend and quality consistently.You can enable Auto Routing automatically balance quality with cost and stay up to date with the latest models on the pareto frontier. When you use Auto Routing, AI Gateway's decision model, , rates the r]]></content:encoded>
+            <enclosure length="0" type="png" url="https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/Wc7wNlfz5AEp9cvoSpejG/4dd140cb00e8f0d4709a521f1384a50d/ai-gateway-auto-routing-og.png"/>
+        </item>
+        <item>
+            <title><![CDATA[Quoting Sholto Douglas, Anthropic | Simon Willison's Weblog]]></title>
+            <link>https://simonwillison.net/2026/Dec/26/sholto-douglas/</link>
+            <guid>https://simonwillison.net/2026/Dec/26/sholto-douglas/</guid>
+            <pubDate>Sat, 26 Dec 2026 05:10:47 GMT</pubDate>
+            <description><![CDATA[ &amp;lt;blockquote cite="https://twitter.com/_sholtodouglas/status/2136543791209455758"&amp;gt;&amp;lt;p&amp;gt;5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. Th]]></description>
+            <content:encoded><![CDATA[ &amp;lt;blockquote cite="https://twitter.com/_sholtodouglas/status/2136543791209455758"&amp;gt;&amp;lt;p&amp;gt;5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see &amp;lt;a href="https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/#agent-ensembles-act-paranoid-about-rules-checks-and-overseers-and-often-seem-focused-on-appearing-compliant-rather-than-underlying-intent"&amp;gt;p]]></content:encoded>
+        </item>
+    </channel>
+</rss>
